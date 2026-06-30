@@ -1,0 +1,6 @@
+.env
+.omo/
+SYNTHETIC_PHR_MEDICAL_v4_FINAL_KR_HEADER.csv
+*.log
+__pycache__/
+*.pyc

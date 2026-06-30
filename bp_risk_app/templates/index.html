@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>혈압 위험 예측 시스템</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+    <style>
+        :root {
+            --primary: #4f46e5;
+            --danger: #ef4444;
+            --success: #22c55e;
+            --warning: #f59e0b;
+            --dark: #1e293b;
+        }
+        body { background: #f1f5f9; font-family: 'Segoe UI', system-ui, sans-serif; }
+        .navbar-brand { font-weight: 700; font-size: 1.3rem; }
+        .card { border: none; border-radius: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.08); transition: .2s; }
+        .card:hover { box-shadow: 0 4px 12px rgba(0,0,0,.12); }
+        .stat-card { background: linear-gradient(135deg, var(--primary), #818cf8); color: #fff; }
+        .stat-card-danger { background: linear-gradient(135deg, var(--danger), #f87171); }
+        .stat-card-success { background: linear-gradient(135deg, var(--success), #4ade80); }
+        .stat-card-warning { background: linear-gradient(135deg, var(--warning), #fbbf24); }
+        .stat-number { font-size: 2rem; font-weight: 700; }
+        .result-box { border-radius: 16px; padding: 2rem; display: none; }
+        .result-low { background: #dcfce7; border: 2px solid var(--success); }
+        .result-risk { background: #fee2e2; border: 2px solid var(--danger); }
+        .result-warning { background: #fef3c7; border: 2px solid var(--warning); }
+        .gauge-container { position: relative; width: 200px; height: 100px; margin: 0 auto; overflow: hidden; }
+        .gauge-bg { width: 200px; height: 100px; background: #e2e8f0; border-radius: 100px 100px 0 0; position: relative; }
+        .gauge-fill { position: absolute; top: 0; left: 0; width: 200px; height: 100px; border-radius: 100px 100px 0 0; transform-origin: bottom center; transform: rotate(0deg); transition: transform 1s ease; background: conic-gradient(from 180deg, var(--success) 0%, var(--warning) 50%, var(--danger) 100%); }
+        .gauge-cover { position: absolute; top: 20px; left: 20px; width: 160px; height: 80px; background: #fff; border-radius: 80px 80px 0 0; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; font-weight: 700; }
+        #featureChart { max-height: 400px; }
+        .form-label { font-weight: 600; font-size: .85rem; color: #475569; }
+        .form-control, .form-select { border-radius: 10px; border: 1.5px solid #e2e8f0; padding: .6rem .9rem; font-size: .9rem; }
+        .form-control:focus, .form-select:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(79,70,229,.15); }
+        .btn-predict { background: var(--primary); color: #fff; border: none; border-radius: 12px; padding: .8rem 2rem; font-weight: 600; font-size: 1.1rem; transition: .2s; }
+        .btn-predict:hover { background: #4338ca; transform: translateY(-1px); box-shadow: 0 4px 12px rgba(79,70,229,.4); }
+        .loading { display: none; }
+        .section-title { font-weight: 700; color: var(--dark); margin-bottom: 1.5rem; padding-bottom: .5rem; border-bottom: 3px solid var(--primary); display: inline-block; }
+        .feature-bar { height: 20px; border-radius: 10px; background: linear-gradient(90deg, var(--primary), #818cf8); }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-dark bg-dark shadow-sm mb-4">
+        <div class="container">
+            <span class="navbar-brand">혈압 위험 예측 시스템</span>
+            <span class="text-light small">PHR 데이터 기반 머신러닝</span>
+        </div>
+    </nav>
+
+    <div class="container pb-5">
+        <div class="row g-4 mb-4" id="statCards"></div>
+
+        <div class="row g-4">
+            <div class="col-lg-5">
+                <div class="card p-4">
+                    <h5 class="section-title">개인 건강 정보 입력</h5>
+                    <form id="predictForm" autocomplete="off">
+                        <div class="row g-3">
+                            <div class="col-6">
+                                <label class="form-label">나이</label>
+                                <input class="form-control" name="AGE" type="number" value="50" min="20" max="90">
+                            </div>
+                            <div class="col-6">
+                                <label class="form-label">성별</label>
+                                <select class="form-select" name="SEX"><option>남성</option><option selected>여성</option></select>
+                            </div>
+                            <div class="col-6">
+                                <label class="form-label">흡연</label>
+                                <select class="form-select" name="SMOKING"><option selected>비흡연</option><option>과거흡연</option><option>현재흡연</option></select>
+                            </div>
+                            <div class="col-6">
+                                <label class="form-label">음주</label>
+                                <select class="form-select" name="DRINKING"><option selected>안함</option><option>주1~2회</option><option>주1~4회</option><option>주3회 이상</option></select>
+                            </div>
+                            <div class="col-6">
+                                <label class="form-label">운동</label>
+                                <select class="form-select" name="EXERCISE"><option>안함</option><option selected>주1~2회</option><option>주3~4회</option><option>주5회 이상</option></select>
+                            </div>
+                            <div class="col-6">
+                                <label class="form-label">수면(시간)</label>
+                                <input class="form-control" name="SLEEP_HOURS" type="number" step="0.1" value="7">
+                            </div>
+                            <div class="col-6">
+                                <label class="form-label">스트레스</label>
+                                <select class="form-select" name="STRESS_LEVEL"><option>낮음</option><option selected>보통</option><option>높음</option><option>매우 높음</option></select>
+                            </div>
+                            <div class="col-6">
+                                <label class="form-label">주관적 건강</label>
+                                <select class="form-select" name="SUBJECTIVE_HEALTH"><option>나쁨</option><option selected>보통</option><option>좋음</option><option>매우 좋음</option></select>
+                            </div>
+                            <div class="col-4">
+                                <label class="form-label">BMI</label>
+                                <input class="form-control" name="BMI" type="number" step="0.1" value="24">
+                            </div>
+                            <div class="col-4">
+                                <label class="form-label">허리둘레(cm)</label>
+                                <input class="form-control" name="WAIST" type="number" step="0.1" value="83">
+                            </div>
+                            <div class="col-4">
+                                <label class="form-label">생활습관점수</label>
+                                <input class="form-control" name="LIFESTYLE_RISK_SCORE" type="number" step="0.1" value="1">
+                            </div>
+                            <div class="col-6">
+                                <label class="form-label">수축기혈압(SBP)</label>
+                                <input class="form-control" name="SBP" type="number" value="120">
+                            </div>
+                            <div class="col-6">
+                                <label class="form-label">이완기혈압(DBP)</label>
+                                <input class="form-control" name="DBP" type="number" value="80">
+                            </div>
+                            <div class="col-6">
+                                <label class="form-label">혈당(GLUCOSE)</label>
+                                <input class="form-control" name="GLUCOSE" type="number" value="95">
+                            </div>
+                            <div class="col-6">
+                                <label class="form-label">중성지방</label>
+                                <input class="form-control" name="TRIGLYCERIDE" type="number" value="120">
+                            </div>
+                            <div class="col-6">
+                                <label class="form-label">HDL(좋은 콜레스테롤)</label>
+                                <input class="form-control" name="HDL" type="number" value="60">
+                            </div>
+                            <div class="col-6">
+                                <label class="form-label">LDL(나쁜 콜레스테롤)</label>
+                                <input class="form-control" name="LDL" type="number" value="110">
+                            </div>
+                            <div class="col-6">
+                                <label class="form-label">가족력</label>
+                                <select class="form-select" name="FAMILY_HISTORY"><option selected>없음</option><option>있음</option></select>
+                            </div>
+                            <div class="col-6">
+                                <label class="form-label">약물복용</label>
+                                <select class="form-select" name="MEDICATION"><option selected>없음</option><option>있음</option></select>
+                            </div>
+                        </div>
+                        <div class="text-center mt-4">
+                            <button type="submit" class="btn-predict">
+                                <span class="loading spinner-border spinner-border-sm me-2"></span>
+                                예측하기
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="card p-4 mb-4" id="resultCard" style="display:none">
+                    <h5 class="section-title">예측 결과</h5>
+                    <div id="resultBox" class="result-box text-center"></div>
+                </div>
+
+                <div class="card p-4 mb-4">
+                    <h5 class="section-title">데이터 통계</h5>
+                    <div class="row g-3 mb-3" id="distStats"></div>
+                    <canvas id="featureChart"></canvas>
+                </div>
+
+                <div class="card p-4">
+                    <h5 class="section-title">특성 중요도</h5>
+                    <div id="featureImportance"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let featureChart = null;
+
+        async function loadStats() {
+            const res = await fetch('/api/stats');
+            const stats = await res.json();
+
+            const cards = [
+                { label: '전체 데이터', value: stats.total_samples.toLocaleString(), cls: 'stat-card' },
+                { label: '고혈압/전단계', value: (stats.hypertension_dist?.[1] || 0) + (stats.hypertension_dist?.[2] || 0), cls: 'stat-card-danger' },
+                { label: '정상', value: stats.hypertension_dist?.[0] || 0, cls: 'stat-card-success' },
+                { label: '모델 정확도', value: (stats.model_accuracy * 100).toFixed(1) + '%', cls: 'stat-card-warning' },
+            ];
+            document.getElementById('statCards').innerHTML = cards.map(c =>
+                `<div class="col-md-3 col-6"><div class="card ${c.cls} p-3 text-center">
+                    <div class="stat-number">${c.value}</div>
+                    <div class="small opacity-75">${c.label}</div>
+                </div></div>`
+            ).join('');
+
+            const htnKeys = Object.keys(stats.hypertension_dist || {});
+            const htnLabels = ['정상', '고혈압 전단계', '고혈압'];
+            const htnValues = [0, 0, 0];
+            Object.entries(stats.hypertension_dist).forEach(([k, v]) => {
+                const idx = parseInt(k);
+                if (idx < 3) htnValues[idx] = v;
+            });
+            document.getElementById('distStats').innerHTML =
+                `<div class="col-12"><canvas id="distChart" height="80"></canvas></div>`;
+            new Chart(document.getElementById('distChart'), {
+                type: 'bar',
+                data: {
+                    labels: htnLabels,
+                    datasets: [{
+                        label: '환자 수',
+                        data: htnValues,
+                        backgroundColor: ['#22c55e', '#f59e0b', '#ef4444'],
+                        borderRadius: 8,
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    plugins: { legend: { display: false } },
+                    scales: {
+                        y: { beginAtZero: true, grid: { display: false } },
+                        x: { grid: { display: false } }
+                    }
+                }
+            });
+
+            const feats = stats.feature_importance || [];
+            const topFeats = feats.slice(0, 10);
+            document.getElementById('featureImportance').innerHTML =
+                topFeats.map((f, i) => {
+                    const pct = (f.importance * 100).toFixed(1);
+                    return `<div class="d-flex align-items-center mb-2">
+                        <span class="text-muted small me-2" style="width:20px">${i+1}</span>
+                        <span style="width:130px;font-size:.85rem">${f.feature}</span>
+                        <div class="flex-grow-1" style="height:20px;background:#e2e8f0;border-radius:10px">
+                            <div class="feature-bar" style="width:${pct}%;height:20px;border-radius:10px"></div>
+                        </div>
+                        <span class="ms-2 small fw-bold" style="width:45px">${pct}%</span>
+                    </div>`;
+                }).join('');
+
+            if (featureChart) featureChart.destroy();
+            const ctx = document.getElementById('featureChart').getContext('2d');
+            featureChart = new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: topFeats.map(f => f.feature).reverse(),
+                    datasets: [{
+                        label: '중요도',
+                        data: topFeats.map(f => +(f.importance * 100).toFixed(1)).reverse(),
+                        backgroundColor: '#4f46e5',
+                        borderRadius: 6,
+                    }]
+                },
+                options: {
+                    indexAxis: 'y',
+                    responsive: true,
+                    plugins: { legend: { display: false } },
+                    scales: {
+                        x: { beginAtZero: true, grid: { display: false } },
+                        y: { grid: { display: false } }
+                    }
+                }
+            });
+        }
+
+        document.getElementById('predictForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const btn = document.querySelector('.btn-predict');
+            const loading = document.querySelector('.loading');
+            loading.style.display = 'inline-block';
+            btn.disabled = true;
+
+            const form = e.target;
+            const data = {};
+            form.querySelectorAll('[name]').forEach(el => {
+                let val = el.value;
+                if (el.type === 'number') val = parseFloat(val) || 0;
+                data[el.name] = val;
+            });
+
+            try {
+                const res = await fetch('/api/predict', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(data),
+                });
+                const result = await res.json();
+
+                const box = document.getElementById('resultBox');
+                const card = document.getElementById('resultCard');
+                card.style.display = 'block';
+
+                const riskColor = result.risk_level === '낮음' ? '#22c55e' :
+                    result.risk_level === '경계' ? '#f59e0b' : '#ef4444';
+                const clsMap = { '낮음': 'result-low', '경계': 'result-warning', '높은 위험': 'result-risk' };
+                box.className = `result-box text-center ${clsMap[result.risk_level] || 'result-low'}`;
+
+                box.innerHTML = `
+                    <div class="mb-3">
+                        <div style="font-size:4rem;font-weight:700;color:${riskColor}">
+                            ${(result.probability * 100).toFixed(1)}%
+                        </div>
+                        <div style="font-size:1.3rem;font-weight:600;color:${riskColor}">
+                            ${result.risk_level === '낮음' ? '🟢' : result.risk_level === '경계' ? '🟡' : '🔴'} ${result.risk_level}
+                        </div>
+                    </div>
+                    <div style="width:100%;height:10px;background:#e2e8f0;border-radius:5px;overflow:hidden;max-width:400px;margin:0 auto">
+                        <div style="height:100%;width:${(result.probability * 100).toFixed(0)}%;background:${riskColor};border-radius:5px;transition:width 1s"></div>
+                    </div>
+                    <div class="mt-3 ${result.prediction === 0 ? 'text-success' : 'text-danger'} fw-bold">
+                        ${result.message}
+                    </div>
+                    <div class="mt-2 small text-muted">
+                        예측 점수: ${result.probability.toFixed(4)} | 임계값: 0.3 이상 시 경계
+                    </div>
+                `;
+            } catch (err) {
+                const box = document.getElementById('resultBox');
+                box.className = 'result-box text-center result-risk';
+                box.style.display = 'block';
+                box.innerHTML = `<div class="text-danger fw-bold">❌ 오류 발생: ${err.message}</div>`;
+            } finally {
+                loading.style.display = 'none';
+                btn.disabled = false;
+            }
+        });
+
+        loadStats();
+    </script>
+</body>
+</html>
