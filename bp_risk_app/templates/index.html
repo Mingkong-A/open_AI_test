@@ -3,322 +3,311 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>혈압 위험 예측 시스템</title>
+    <title>환자 건강 평가 대시보드</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
     <style>
         :root {
-            --primary: #4f46e5;
-            --danger: #ef4444;
-            --success: #22c55e;
-            --warning: #f59e0b;
-            --dark: #1e293b;
+            --primary: #4f46e5; --primary-light: #818cf8;
+            --danger: #ef4444; --success: #22c55e; --warning: #f59e0b;
+            --dark: #1e293b; --gray: #64748b; --bg: #f0f2f5;
         }
-        body { background: #f1f5f9; font-family: 'Segoe UI', system-ui, sans-serif; }
-        .navbar-brand { font-weight: 700; font-size: 1.3rem; }
-        .card { border: none; border-radius: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.08); transition: .2s; }
-        .card:hover { box-shadow: 0 4px 12px rgba(0,0,0,.12); }
-        .stat-card { background: linear-gradient(135deg, var(--primary), #818cf8); color: #fff; }
-        .stat-card-danger { background: linear-gradient(135deg, var(--danger), #f87171); }
-        .stat-card-success { background: linear-gradient(135deg, var(--success), #4ade80); }
-        .stat-card-warning { background: linear-gradient(135deg, var(--warning), #fbbf24); }
-        .stat-number { font-size: 2rem; font-weight: 700; }
-        .result-box { border-radius: 16px; padding: 2rem; display: none; }
-        .result-low { background: #dcfce7; border: 2px solid var(--success); }
-        .result-risk { background: #fee2e2; border: 2px solid var(--danger); }
-        .result-warning { background: #fef3c7; border: 2px solid var(--warning); }
-        .gauge-container { position: relative; width: 200px; height: 100px; margin: 0 auto; overflow: hidden; }
-        .gauge-bg { width: 200px; height: 100px; background: #e2e8f0; border-radius: 100px 100px 0 0; position: relative; }
-        .gauge-fill { position: absolute; top: 0; left: 0; width: 200px; height: 100px; border-radius: 100px 100px 0 0; transform-origin: bottom center; transform: rotate(0deg); transition: transform 1s ease; background: conic-gradient(from 180deg, var(--success) 0%, var(--warning) 50%, var(--danger) 100%); }
-        .gauge-cover { position: absolute; top: 20px; left: 20px; width: 160px; height: 80px; background: #fff; border-radius: 80px 80px 0 0; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; font-weight: 700; }
-        #featureChart { max-height: 400px; }
-        .form-label { font-weight: 600; font-size: .85rem; color: #475569; }
-        .form-control, .form-select { border-radius: 10px; border: 1.5px solid #e2e8f0; padding: .6rem .9rem; font-size: .9rem; }
-        .form-control:focus, .form-select:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(79,70,229,.15); }
-        .btn-predict { background: var(--primary); color: #fff; border: none; border-radius: 12px; padding: .8rem 2rem; font-weight: 600; font-size: 1.1rem; transition: .2s; }
-        .btn-predict:hover { background: #4338ca; transform: translateY(-1px); box-shadow: 0 4px 12px rgba(79,70,229,.4); }
-        .loading { display: none; }
-        .section-title { font-weight: 700; color: var(--dark); margin-bottom: 1.5rem; padding-bottom: .5rem; border-bottom: 3px solid var(--primary); display: inline-block; }
-        .feature-bar { height: 20px; border-radius: 10px; background: linear-gradient(90deg, var(--primary), #818cf8); }
+        body { background: var(--bg); font-family: 'Segoe UI', system-ui, sans-serif; }
+        .card { border: none; border-radius: 16px; box-shadow: 0 1px 4px rgba(0,0,0,.06); transition: .2s; }
+
+        .score-ring { width: 220px; height: 220px; margin: 0 auto; position: relative; }
+        .score-ring svg { transform: rotate(-90deg); }
+        .score-ring .bg { fill: none; stroke: #e2e8f0; stroke-width: 10; }
+        .score-ring .progress { fill: none; stroke: var(--primary); stroke-width: 10; stroke-linecap: round; stroke-dasharray: 565.48; transition: stroke-dashoffset 1s ease; }
+        .score-label { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); text-align: center; }
+        .score-label .num { font-size: 3.2rem; font-weight: 800; line-height: 1; }
+        .score-label .grade { font-size: 1rem; font-weight: 600; margin-top: 2px; }
+        .score-label .sub { font-size: .75rem; color: var(--gray); margin-top: 2px; }
+
+        .dim-card { text-align: center; padding: 1rem; border-radius: 12px; }
+        .dim-card .dim-score { font-size: 1.6rem; font-weight: 700; }
+        .dim-card .dim-label { font-size: .75rem; color: var(--gray); margin-top: 2px; }
+
+        .metric-row { display: flex; align-items: center; padding: .5rem 0; border-bottom: 1px solid #f1f5f9; }
+        .metric-row:last-child { border: none; }
+        .metric-label { width: 130px; font-size: .82rem; color: #475569; }
+        .metric-bar-bg { flex: 1; height: 8px; background: #e2e8f0; border-radius: 4px; margin: 0 10px; }
+        .metric-bar-fill { height: 8px; border-radius: 4px; transition: width .8s ease; }
+        .metric-val { width: 55px; text-align: right; font-weight: 600; font-size: .85rem; }
+
+        .patient-select { border-radius: 12px; border: 2px solid #e2e8f0; padding: .6rem 1rem; font-size: .9rem; }
+        .patient-select:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(79,70,229,.15); }
+
+        .info-badge { display: inline-block; padding: .2rem .6rem; border-radius: 20px; font-size: .75rem; font-weight: 600; }
+        .badge-a { background: #dcfce7; color: #166534; }
+        .badge-b { background: #dbeafe; color: #1e40af; }
+        .badge-c { background: #fef3c7; color: #92400e; }
+        .badge-d { background: #fee2e2; color: #991b1b; }
+
+        #radarChart { max-height: 280px; max-width: 280px; margin: 0 auto; }
+
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        .fade-in { animation: fadeIn .5s ease forwards; }
+
+        .search-box { position: relative; }
+        .search-box .clear-btn { position: absolute; right: 10px; top: 50%; transform: translateY(-50%); background: none; border: none; color: var(--gray); cursor: pointer; }
+        .patient-list { max-height: 300px; overflow-y: auto; }
+        .patient-list .list-item { cursor: pointer; padding: .5rem .8rem; border-radius: 8px; transition: .15s; font-size: .85rem; }
+        .patient-list .list-item:hover { background: #eef2ff; }
+        .patient-list .list-item.active { background: #eef2ff; font-weight: 600; }
     </style>
 </head>
 <body>
     <nav class="navbar navbar-dark bg-dark shadow-sm mb-4">
         <div class="container">
-            <span class="navbar-brand">혈압 위험 예측 시스템</span>
-            <span class="text-light small">PHR 데이터 기반 머신러닝</span>
+            <span class="navbar-brand">환자 건강 평가 대시보드</span>
+            <span class="text-light small" id="patientCount"></span>
         </div>
     </nav>
 
     <div class="container pb-5">
-        <div class="row g-4 mb-4" id="statCards"></div>
-
-        <div class="row g-4">
-            <div class="col-lg-5">
-                <div class="card p-4">
-                    <h5 class="section-title">개인 건강 정보 입력</h5>
-                    <form id="predictForm" autocomplete="off">
-                        <div class="row g-3">
-                            <div class="col-6">
-                                <label class="form-label">나이</label>
-                                <input class="form-control" name="AGE" type="number" value="50" min="20" max="90">
+        <div id="dashboard" style="display:none">
+            <div class="row g-4 mb-4">
+                <div class="col-md-8">
+                    <div class="card p-3">
+                        <div class="row g-2 align-items-center">
+                            <div class="col-md-6">
+                                <input class="form-control patient-select" id="searchInput" placeholder="검색 (나이, 성별, 혈압...)">
                             </div>
-                            <div class="col-6">
-                                <label class="form-label">성별</label>
-                                <select class="form-select" name="SEX"><option>남성</option><option selected>여성</option></select>
+                            <div class="col-md-4">
+                                <select class="form-select patient-select" id="patientSelect"></select>
                             </div>
-                            <div class="col-6">
-                                <label class="form-label">흡연</label>
-                                <select class="form-select" name="SMOKING"><option selected>비흡연</option><option>과거흡연</option><option>현재흡연</option></select>
-                            </div>
-                            <div class="col-6">
-                                <label class="form-label">음주</label>
-                                <select class="form-select" name="DRINKING"><option selected>안함</option><option>주1~2회</option><option>주1~4회</option><option>주3회 이상</option></select>
-                            </div>
-                            <div class="col-6">
-                                <label class="form-label">운동</label>
-                                <select class="form-select" name="EXERCISE"><option>안함</option><option selected>주1~2회</option><option>주3~4회</option><option>주5회 이상</option></select>
-                            </div>
-                            <div class="col-6">
-                                <label class="form-label">수면(시간)</label>
-                                <input class="form-control" name="SLEEP_HOURS" type="number" step="0.1" value="7">
-                            </div>
-                            <div class="col-6">
-                                <label class="form-label">스트레스</label>
-                                <select class="form-select" name="STRESS_LEVEL"><option>낮음</option><option selected>보통</option><option>높음</option><option>매우 높음</option></select>
-                            </div>
-                            <div class="col-6">
-                                <label class="form-label">주관적 건강</label>
-                                <select class="form-select" name="SUBJECTIVE_HEALTH"><option>나쁨</option><option selected>보통</option><option>좋음</option><option>매우 좋음</option></select>
-                            </div>
-                            <div class="col-4">
-                                <label class="form-label">BMI</label>
-                                <input class="form-control" name="BMI" type="number" step="0.1" value="24">
-                            </div>
-                            <div class="col-4">
-                                <label class="form-label">허리둘레(cm)</label>
-                                <input class="form-control" name="WAIST" type="number" step="0.1" value="83">
-                            </div>
-                            <div class="col-4">
-                                <label class="form-label">생활습관점수</label>
-                                <input class="form-control" name="LIFESTYLE_RISK_SCORE" type="number" step="0.1" value="1">
-                            </div>
-                            <div class="col-6">
-                                <label class="form-label">수축기혈압(SBP)</label>
-                                <input class="form-control" name="SBP" type="number" value="120">
-                            </div>
-                            <div class="col-6">
-                                <label class="form-label">이완기혈압(DBP)</label>
-                                <input class="form-control" name="DBP" type="number" value="80">
-                            </div>
-                            <div class="col-6">
-                                <label class="form-label">혈당(GLUCOSE)</label>
-                                <input class="form-control" name="GLUCOSE" type="number" value="95">
-                            </div>
-                            <div class="col-6">
-                                <label class="form-label">중성지방</label>
-                                <input class="form-control" name="TRIGLYCERIDE" type="number" value="120">
-                            </div>
-                            <div class="col-6">
-                                <label class="form-label">HDL(좋은 콜레스테롤)</label>
-                                <input class="form-control" name="HDL" type="number" value="60">
-                            </div>
-                            <div class="col-6">
-                                <label class="form-label">LDL(나쁜 콜레스테롤)</label>
-                                <input class="form-control" name="LDL" type="number" value="110">
-                            </div>
-                            <div class="col-6">
-                                <label class="form-label">가족력</label>
-                                <select class="form-select" name="FAMILY_HISTORY"><option selected>없음</option><option>있음</option></select>
-                            </div>
-                            <div class="col-6">
-                                <label class="form-label">약물복용</label>
-                                <select class="form-select" name="MEDICATION"><option selected>없음</option><option>있음</option></select>
+                            <div class="col-md-2 text-end">
+                                <span id="navInfo" class="text-muted small"></span>
                             </div>
                         </div>
-                        <div class="text-center mt-4">
-                            <button type="submit" class="btn-predict">
-                                <span class="loading spinner-border spinner-border-sm me-2"></span>
-                                예측하기
-                            </button>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card p-3 text-center" id="patientInfoCard">
+                        <div id="patientBasic">
+                            <strong id="pAge" style="font-size:1.1rem">-</strong>
+                            <span class="text-muted mx-1">|</span>
+                            <span id="pSex">-</span>
                         </div>
-                    </form>
+                        <div class="mt-1 small text-muted" id="pDiagnosis"></div>
+                    </div>
                 </div>
             </div>
 
-            <div class="col-lg-7">
-                <div class="card p-4 mb-4" id="resultCard" style="display:none">
-                    <h5 class="section-title">예측 결과</h5>
-                    <div id="resultBox" class="result-box text-center"></div>
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="card p-4 text-center fade-in">
+                        <h6 class="text-muted mb-3" style="font-weight:600;letter-spacing:.5px">종합 건강 점수</h6>
+                        <div class="score-ring">
+                            <svg width="220" height="220" viewBox="0 0 190 190">
+                                <circle class="bg" cx="95" cy="95" r="90"/>
+                                <circle class="progress" id="scoreArc" cx="95" cy="95" r="90" stroke-dashoffset="565.48"/>
+                            </svg>
+                            <div class="score-label">
+                                <div class="num" id="scoreNum">-</div>
+                                <div class="grade"><span class="info-badge" id="scoreBadge">-</span></div>
+                                <div class="sub">100점 만점</div>
+                            </div>
+                        </div>
+
+                        <hr class="my-3">
+                        <h6 class="text-muted mb-2" style="font-weight:600;font-size:.8rem">6대 건강 차원</h6>
+                        <div class="row g-1" id="dimCards"></div>
+                    </div>
                 </div>
 
-                <div class="card p-4 mb-4">
-                    <h5 class="section-title">데이터 통계</h5>
-                    <div class="row g-3 mb-3" id="distStats"></div>
-                    <canvas id="featureChart"></canvas>
+                <div class="col-lg-4">
+                    <div class="card p-4 fade-in">
+                        <h6 class="text-muted mb-2" style="font-weight:600;letter-spacing:.5px">건강 프로필</h6>
+                        <canvas id="radarChart"></canvas>
+                    </div>
                 </div>
 
-                <div class="card p-4">
-                    <h5 class="section-title">특성 중요도</h5>
-                    <div id="featureImportance"></div>
+                <div class="col-lg-4">
+                    <div class="card p-4 fade-in">
+                        <h6 class="text-muted mb-3" style="font-weight:600;letter-spacing:.5px">세부 측정값</h6>
+                        <div id="metricDetails"></div>
+                    </div>
                 </div>
             </div>
+
+            <div class="row g-4 mt-2">
+                <div class="col-lg-6">
+                    <div class="card p-4 fade-in">
+                        <h6 class="text-muted mb-3" style="font-weight:600;letter-spacing:.5px">진단 및 위험도</h6>
+                        <div class="row g-3" id="diagnosisCards"></div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card p-4 fade-in">
+                        <h6 class="text-muted mb-3" style="font-weight:600;letter-spacing:.5px">생활 습관</h6>
+                        <div class="row g-3" id="lifestyleCards"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="emptyState" class="text-center py-5">
+            <div style="font-size:3rem;color:#cbd5e1">👤</div>
+            <div class="text-muted mt-2">환자를 선택하면 건강 상태를 분석해드립니다.</div>
         </div>
     </div>
 
     <script>
-        let featureChart = null;
+        let radarChart = null, allPatients = [], currentId = null;
 
-        async function loadStats() {
-            const res = await fetch('/api/stats');
-            const stats = await res.json();
-
-            const cards = [
-                { label: '전체 데이터', value: stats.total_samples.toLocaleString(), cls: 'stat-card' },
-                { label: '고혈압/전단계', value: (stats.hypertension_dist?.[1] || 0) + (stats.hypertension_dist?.[2] || 0), cls: 'stat-card-danger' },
-                { label: '정상', value: stats.hypertension_dist?.[0] || 0, cls: 'stat-card-success' },
-                { label: '모델 정확도', value: (stats.model_accuracy * 100).toFixed(1) + '%', cls: 'stat-card-warning' },
-            ];
-            document.getElementById('statCards').innerHTML = cards.map(c =>
-                `<div class="col-md-3 col-6"><div class="card ${c.cls} p-3 text-center">
-                    <div class="stat-number">${c.value}</div>
-                    <div class="small opacity-75">${c.label}</div>
-                </div></div>`
+        async function loadPatients() {
+            const res = await fetch('/api/patients?per_page=200');
+            const data = await res.json();
+            allPatients = data.items;
+            document.getElementById('patientCount').textContent = `총 ${data.total}명`;
+            const sel = document.getElementById('patientSelect');
+            sel.innerHTML = allPatients.map(p =>
+                `<option value="${p.id}">#${p.id} · ${p.sex} · ${p.age}세 · SBP ${p.sbp} · 점수 ${p.health_score}</option>`
             ).join('');
-
-            const htnKeys = Object.keys(stats.hypertension_dist || {});
-            const htnLabels = ['정상', '고혈압 전단계', '고혈압'];
-            const htnValues = [0, 0, 0];
-            Object.entries(stats.hypertension_dist).forEach(([k, v]) => {
-                const idx = parseInt(k);
-                if (idx < 3) htnValues[idx] = v;
-            });
-            document.getElementById('distStats').innerHTML =
-                `<div class="col-12"><canvas id="distChart" height="80"></canvas></div>`;
-            new Chart(document.getElementById('distChart'), {
-                type: 'bar',
-                data: {
-                    labels: htnLabels,
-                    datasets: [{
-                        label: '환자 수',
-                        data: htnValues,
-                        backgroundColor: ['#22c55e', '#f59e0b', '#ef4444'],
-                        borderRadius: 8,
-                    }]
-                },
-                options: {
-                    responsive: true,
-                    plugins: { legend: { display: false } },
-                    scales: {
-                        y: { beginAtZero: true, grid: { display: false } },
-                        x: { grid: { display: false } }
-                    }
-                }
-            });
-
-            const feats = stats.feature_importance || [];
-            const topFeats = feats.slice(0, 10);
-            document.getElementById('featureImportance').innerHTML =
-                topFeats.map((f, i) => {
-                    const pct = (f.importance * 100).toFixed(1);
-                    return `<div class="d-flex align-items-center mb-2">
-                        <span class="text-muted small me-2" style="width:20px">${i+1}</span>
-                        <span style="width:130px;font-size:.85rem">${f.feature}</span>
-                        <div class="flex-grow-1" style="height:20px;background:#e2e8f0;border-radius:10px">
-                            <div class="feature-bar" style="width:${pct}%;height:20px;border-radius:10px"></div>
-                        </div>
-                        <span class="ms-2 small fw-bold" style="width:45px">${pct}%</span>
-                    </div>`;
-                }).join('');
-
-            if (featureChart) featureChart.destroy();
-            const ctx = document.getElementById('featureChart').getContext('2d');
-            featureChart = new Chart(ctx, {
-                type: 'bar',
-                data: {
-                    labels: topFeats.map(f => f.feature).reverse(),
-                    datasets: [{
-                        label: '중요도',
-                        data: topFeats.map(f => +(f.importance * 100).toFixed(1)).reverse(),
-                        backgroundColor: '#4f46e5',
-                        borderRadius: 6,
-                    }]
-                },
-                options: {
-                    indexAxis: 'y',
-                    responsive: true,
-                    plugins: { legend: { display: false } },
-                    scales: {
-                        x: { beginAtZero: true, grid: { display: false } },
-                        y: { grid: { display: false } }
-                    }
-                }
-            });
+            if (allPatients.length > 0) selectPatient(allPatients[0].id);
         }
 
-        document.getElementById('predictForm').addEventListener('submit', async (e) => {
-            e.preventDefault();
-            const btn = document.querySelector('.btn-predict');
-            const loading = document.querySelector('.loading');
-            loading.style.display = 'inline-block';
-            btn.disabled = true;
-
-            const form = e.target;
-            const data = {};
-            form.querySelectorAll('[name]').forEach(el => {
-                let val = el.value;
-                if (el.type === 'number') val = parseFloat(val) || 0;
-                data[el.name] = val;
-            });
-
-            try {
-                const res = await fetch('/api/predict', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify(data),
-                });
-                const result = await res.json();
-
-                const box = document.getElementById('resultBox');
-                const card = document.getElementById('resultCard');
-                card.style.display = 'block';
-
-                const riskColor = result.risk_level === '낮음' ? '#22c55e' :
-                    result.risk_level === '경계' ? '#f59e0b' : '#ef4444';
-                const clsMap = { '낮음': 'result-low', '경계': 'result-warning', '높은 위험': 'result-risk' };
-                box.className = `result-box text-center ${clsMap[result.risk_level] || 'result-low'}`;
-
-                box.innerHTML = `
-                    <div class="mb-3">
-                        <div style="font-size:4rem;font-weight:700;color:${riskColor}">
-                            ${(result.probability * 100).toFixed(1)}%
-                        </div>
-                        <div style="font-size:1.3rem;font-weight:600;color:${riskColor}">
-                            ${result.risk_level === '낮음' ? '🟢' : result.risk_level === '경계' ? '🟡' : '🔴'} ${result.risk_level}
-                        </div>
-                    </div>
-                    <div style="width:100%;height:10px;background:#e2e8f0;border-radius:5px;overflow:hidden;max-width:400px;margin:0 auto">
-                        <div style="height:100%;width:${(result.probability * 100).toFixed(0)}%;background:${riskColor};border-radius:5px;transition:width 1s"></div>
-                    </div>
-                    <div class="mt-3 ${result.prediction === 0 ? 'text-success' : 'text-danger'} fw-bold">
-                        ${result.message}
-                    </div>
-                    <div class="mt-2 small text-muted">
-                        예측 점수: ${result.probability.toFixed(4)} | 임계값: 0.3 이상 시 경계
-                    </div>
-                `;
-            } catch (err) {
-                const box = document.getElementById('resultBox');
-                box.className = 'result-box text-center result-risk';
-                box.style.display = 'block';
-                box.innerHTML = `<div class="text-danger fw-bold">❌ 오류 발생: ${err.message}</div>`;
-            } finally {
-                loading.style.display = 'none';
-                btn.disabled = false;
-            }
+        document.getElementById('patientSelect').addEventListener('change', e => {
+            selectPatient(parseInt(e.target.value));
         });
 
-        loadStats();
+        document.getElementById('searchInput').addEventListener('input', function() {
+            const q = this.value.toLowerCase();
+            const sel = document.getElementById('patientSelect');
+            const filtered = allPatients.filter(p =>
+                p.id.toString().includes(q) || p.sex.includes(q) || p.age.toString().includes(q) ||
+                p.sbp.toString().includes(q) || p.dbp.toString().includes(q) ||
+                p.hypertension.includes(q)
+            );
+            sel.innerHTML = filtered.map(p =>
+                `<option value="${p.id}">#${p.id} · ${p.sex} · ${p.age}세 · SBP ${p.sbp} · 점수 ${p.health_score}</option>`
+            ).join('');
+            document.getElementById('navInfo').textContent = `${filtered.length}명 검색됨`;
+            if (filtered.length > 0) selectPatient(filtered[0].id);
+        });
+
+        async function selectPatient(id) {
+            currentId = id;
+            document.getElementById('patientSelect').value = id;
+            document.getElementById('emptyState').style.display = 'none';
+            document.getElementById('dashboard').style.display = 'block';
+
+            const res = await fetch(`/api/patients/${id}`);
+            const p = await res.json();
+
+            document.getElementById('pAge').textContent = `${p.age}세`;
+            document.getElementById('pSex').textContent = p.sex;
+            document.getElementById('pDiagnosis').textContent =
+                `고혈압: ${p.hypertension} · 당뇨: ${p.diabetes} · 심혈관: ${p.cardio_risk}`;
+
+            const s = p.health_score;
+            document.getElementById('scoreNum').textContent = s.total;
+            const badge = document.getElementById('scoreBadge');
+            const clsMap = {A:'badge-a',B:'badge-b',C:'badge-c',D:'badge-d'};
+            badge.className = `info-badge ${clsMap[s.grade] || 'badge-d'}`;
+            badge.textContent = `${s.grade}등급`;
+
+            const circumference = 565.48;
+            const offset = circumference - (s.total / 100) * circumference;
+            document.getElementById('scoreArc').style.strokeDashoffset = offset;
+            const color = s.total >= 75 ? '#22c55e' : s.total >= 55 ? '#f59e0b' : '#ef4444';
+            document.getElementById('scoreArc').style.stroke = color;
+
+            document.getElementById('dimCards').innerHTML = [
+                {label:'혈압', key:'blood_pressure', icon:'❤️'},
+                {label:'체성분', key:'bmi', icon:'⚖️'},
+                {label:'혈당', key:'blood_sugar', icon:'🩸'},
+                {label:'콜레스테롤', key:'cholesterol', icon:'🧬'},
+                {label:'생활습관', key:'lifestyle', icon:'🏃'},
+                {label:'연령', key:'age_risk', icon:'📅'}
+            ].map(d => {
+                const v = s[d.key];
+                const c = v >= 75 ? '#22c55e' : v >= 55 ? '#f59e0b' : '#ef4444';
+                return `<div class="col-4"><div class="dim-card">
+                    <div style="font-size:1.2rem">${d.icon}</div>
+                    <div class="dim-score" style="color:${c}">${v}</div>
+                    <div class="dim-label">${d.label}</div>
+                </div></div>`;
+            }).join('');
+
+            const radarLabels = ['혈압','체성분','혈당','콜레스테롤','생활습관','연령'];
+            const radarData = [s.blood_pressure, s.bmi, s.blood_sugar, s.cholesterol, s.lifestyle, s.age_risk];
+            if (radarChart) radarChart.destroy();
+            const rctx = document.getElementById('radarChart').getContext('2d');
+            radarChart = new Chart(rctx, {
+                type: 'radar',
+                data: {
+                    labels: radarLabels,
+                    datasets: [{
+                        label: '건강 점수',
+                        data: radarData,
+                        backgroundColor: 'rgba(79,70,229,.15)',
+                        borderColor: '#4f46e5',
+                        borderWidth: 2,
+                        pointBackgroundColor: '#4f46e5',
+                        pointRadius: 3,
+                    }]
+                },
+                options: {
+                    responsive: true, maintainAspectRatio: true,
+                    scales: { r: { min: 0, max: 100, ticks: { stepSize: 20, font: {size:10} }, grid: {color:'#e2e8f0'} } },
+                    plugins: { legend: { display: false } }
+                }
+            });
+
+            document.getElementById('metricDetails').innerHTML = [
+                {label:'수축기혈압', val:`${p.sbp} mmHg`, pct: Math.min(100, Math.max(0, 100 - Math.abs(p.sbp-120)*1.2)), ideal:'120'},
+                {label:'이완기혈압', val:`${p.dbp} mmHg`, pct: Math.min(100, Math.max(0, 100 - Math.abs(p.dbp-80)*1.8)), ideal:'80'},
+                {label:'BMI', val:p.bmi, pct: Math.min(100, Math.max(0, p.bmi >= 18.5 && p.bmi <= 23 ? 100 : p.bmi < 18.5 ? 100-(18.5-p.bmi)*12 : p.bmi <= 25 ? 80-(p.bmi-23)*10 : p.bmi <= 30 ? 50-(p.bmi-25)*6 : 0)), ideal:'18.5~23'},
+                {label:'혈당', val:`${p.glucose} mg/dL`, pct: Math.min(100, Math.max(0, p.glucose >= 70 && p.glucose <= 100 ? 100 : 70-(p.glucose-100)*1.15)), ideal:'70~100'},
+                {label:'HDL', val:`${p.hdl} mg/dL`, pct: Math.min(100, Math.max(0, p.hdl >= 60 ? 100 : 100-(60-p.hdl)*2.5)), ideal:'≥ 60'},
+                {label:'LDL', val:`${p.ldl} mg/dL`, pct: Math.min(100, Math.max(0, p.ldl <= 100 ? 100 : 100-(p.ldl-100)*0.6)), ideal:'≤ 100'},
+                {label:'중성지방', val:`${p.triglyceride} mg/dL`, pct: Math.min(100, Math.max(0, p.triglyceride <= 150 ? 100 : 100-(p.triglyceride-150)*0.3)), ideal:'≤ 150'},
+                {label:'수면', val:`${p.sleep_hours}시간`, pct: p.sleep_hours >= 7 && p.sleep_hours <= 8 ? 100 : p.sleep_hours < 5 ? 40 : p.sleep_hours < 6 ? 60 : p.sleep_hours > 9 ? 50 : 85, ideal:'7~8'},
+                {label:'허리둘레', val:`${p.waist} cm`, pct: p.sex === '남성' ? (p.waist <= 90 ? 100 : Math.max(0, 100-(p.waist-90)*3)) : (p.waist <= 85 ? 100 : Math.max(0, 100-(p.waist-85)*3)), ideal:'M≤90 / F≤85'},
+            ].map(m => {
+                const c = m.pct >= 75 ? '#22c55e' : m.pct >= 50 ? '#f59e0b' : '#ef4444';
+                return `<div class="metric-row">
+                    <span class="metric-label">${m.label}</span>
+                    <div class="metric-bar-bg"><div class="metric-bar-fill" style="width:${m.pct}%;background:${c}"></div></div>
+                    <span class="metric-val" style="color:${c}">${m.val}</span>
+                </div>`;
+            }).join('');
+
+            document.getElementById('diagnosisCards').innerHTML = [
+                {label:'고혈압', val:p.hypertension, color: p.hypertension === '정상' ? '#22c55e' : p.hypertension === '고혈압' ? '#ef4444' : '#f59e0b'},
+                {label:'당뇨병', val:p.diabetes, color: p.diabetes === '정상' ? '#22c55e' : p.diabetes === '당뇨병' ? '#ef4444' : '#f59e0b'},
+                {label:'이상지질혈증', val:p.dyslipidemia, color: p.dyslipidemia === '정상' ? '#22c55e' : p.dyslipidemia === '이상지질혈증' ? '#ef4444' : '#f59e0b'},
+                {label:'대사증후군', val:p.metabolic_syndrome, color: p.metabolic_syndrome === '아니요' ? '#22c55e' : '#ef4444'},
+                {label:'심혈관 위험', val:p.cardio_risk, color: p.cardio_risk === 'LOW' ? '#22c55e' : p.cardio_risk === 'MEDIUM' ? '#f59e0b' : '#ef4444'},
+                {label:'ASCVD 위험', val:p.ascvd_risk_level, color: p.ascvd_risk_level === 'LOW' ? '#22c55e' : p.ascvd_risk_level === 'MODERATE' ? '#f59e0b' : '#ef4444'},
+            ].map(d => {
+                const c = d.val === '정상' || d.val === '아니요' || d.val === 'LOW' ? '#22c55e' : d.val === '고혈압' || d.val === '당뇨병' || d.val === 'HIGH' || d.val === 'VERY_HIGH' ? '#ef4444' : '#f59e0b';
+                return `<div class="col-6"><div class="d-flex justify-content-between align-items-center p-2" style="background:#f8fafc;border-radius:8px">
+                    <span style="font-size:.82rem;color:#475569">${d.label}</span>
+                    <span class="info-badge" style="background:${c}22;color:${c}">${d.val}</span>
+                </div></div>`;
+            }).join('');
+
+            document.getElementById('lifestyleCards').innerHTML = [
+                {icon:'🚬', label:'흡연', val:p.smoking, good:['비흡연']},
+                {icon:'🍷', label:'음주', val:p.drinking, good:['안함']},
+                {icon:'🏋️', label:'운동', val:p.exercise, good:['주3~4회','주5회 이상']},
+                {icon:'😌', label:'스트레스', val:p.stress_level, good:['낮음','보통']},
+                {icon:'💊', label:'약물복용', val:p.medication, good:['없음']},
+                {icon:'👨‍👩‍👧', label:'가족력', val:p.family_history, good:['없음']},
+            ].map(d => {
+                const c = d.good.includes(d.val) ? '#22c55e' : '#ef4444';
+                return `<div class="col-6"><div class="d-flex justify-content-between align-items-center p-2" style="background:#f8fafc;border-radius:8px">
+                    <span><span style="font-size:.9rem">${d.icon}</span> <span style="font-size:.82rem;color:#475569">${d.label}</span></span>
+                    <span class="info-badge" style="background:${c}22;color:${c}">${d.val}</span>
+                </div></div>`;
+            }).join('');
+        }
+
+        loadPatients();
     </script>
 </body>
 </html>
