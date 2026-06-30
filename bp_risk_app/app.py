@@ -38,6 +38,24 @@ df = df.dropna().reset_index(drop=True)
 templates = Jinja2Templates(directory=os.path.join(BASE, "templates"))
 app.mount("/static", StaticFiles(directory=os.path.join(BASE, "static")), name="static")
 
+def patient_search_results(query: str, page: int, per_page: int):
+    q = query.lower().strip()
+    if not q:
+        ids = list(range(computed_total_patients))
+    else:
+        ids = [i for i, r in enumerate(SCORE_CACHE) if
+               q in str(r["age"]) or q in r["sex"].lower() or
+               q in str(r["sbp"]) or q in str(r["dbp"]) or
+               q in r["hypertension"].lower() or
+               q in r["cardio_risk"].lower() or
+               q in r["diabetes"].lower() or
+               q in str(r["_score"]["total"])]
+    total = len(ids)
+    start = (page - 1) * per_page
+    end = min(start + per_page, total)
+    page_ids = ids[start:end]
+    return total, page_ids
+
 def clamp(v, lo, hi):
     return max(lo, min(hi, v))
 
@@ -130,64 +148,119 @@ def calc_health_score(row):
         "grade": "A" if total >= 90 else "B" if total >= 75 else "C" if total >= 55 else "D"
     }
 
-def patient_to_dict(idx):
-    row = df.iloc[idx]
-    out = {"id": idx}
-    for c in df.columns:
-        v = row[c]
-        if isinstance(v, (int, np.integer)):
-            out[c.lower()] = int(v)
-        elif isinstance(v, (float, np.floating)):
-            out[c.lower()] = round(float(v), 2)
-        else:
-            out[c.lower()] = str(v)
-    score = calc_health_score(out)
-    out["health_score"] = score
-    return out
+SCORE_CACHE = []
+def build_cache():
+    global SCORE_CACHE
+    cache = []
+    for i in range(len(df)):
+        row = df.iloc[i]
+        r = {
+            "id": i, "age": int(row["AGE"]), "sex": str(row["SEX"]),
+            "sbp": int(row["SBP"]), "dbp": int(row["DBP"]),
+            "bmi": round(float(row["BMI"]), 1),
+            "glucose": int(row["GLUCOSE"]),
+            "hdl": int(row["HDL"]), "ldl": int(row["LDL"]),
+            "triglyceride": int(row["TRIGLYCERIDE"]),
+            "smoking": str(row["SMOKING"]), "drinking": str(row["DRINKING"]),
+            "exercise": str(row["EXERCISE"]),
+            "sleep_hours": round(float(row["SLEEP_HOURS"]), 1),
+            "stress_level": str(row["STRESS_LEVEL"]),
+            "hypertension": str(row["HYPERTENSION"]),
+            "diabetes": str(row["DIABETES"]),
+            "dyslipidemia": str(row["DYSLIPIDEMIA"]),
+            "metabolic_syndrome": str(row["METABOLIC_SYNDROME"]),
+            "cardio_risk": str(row["CARDIO_RISK"]),
+            "ascvd_risk_level": str(row["ASCVD_RISK_LEVEL"]),
+            "waist": round(float(row["WAIST"]), 1),
+            "medication": str(row["MEDICATION"]),
+            "family_history": str(row["FAMILY_HISTORY"])
+        }
+        r["_score"] = calc_health_score({
+            "age": r["age"], "sbp": r["sbp"], "dbp": r["dbp"],
+            "bmi": r["bmi"], "glucose": r["glucose"],
+            "hdl": r["hdl"], "ldl": r["ldl"], "triglyceride": r["triglyceride"],
+            "smoking": r["smoking"], "drinking": r["drinking"],
+            "exercise": r["exercise"], "sleep_hours": r["sleep_hours"],
+            "stress_level": r["stress_level"]
+        })
+        cache.append(r)
+    scores = [c["_score"]["total"] for c in cache]
+    score_buckets = [0] * 101
+    for s in scores:
+        score_buckets[int(s)] += 1
+    SCORE_CACHE = cache
+    return scores, score_buckets
+
+all_scores, score_distribution = build_cache()
+computed_total_patients = len(SCORE_CACHE)
 
 @app.get("/api/stats")
 def get_stats():
-    return stats
+    return {
+        **stats,
+        "score_distribution": score_distribution,
+        "total_patients": computed_total_patients
+    }
 
 @app.get("/api/patients")
 def list_patients(page: int = 1, per_page: int = 50, search: str = ""):
-    total = len(df)
-    mask = range(total)
-    if search:
-        mask = [i for i in range(total) if search.lower() in str(df.iloc[i].values).lower()]
-    total_filtered = len(mask)
-    start = (page - 1) * per_page
-    end = min(start + per_page, total_filtered)
-    page_ids = list(mask)[start:end]
+    total_filtered, page_ids = patient_search_results(search, page, per_page)
     items = []
     for i in page_ids:
-        row = df.iloc[i]
+        r = SCORE_CACHE[i]
+        score = r["_score"]
         items.append({
-            "id": i,
-            "age": int(row["AGE"]),
-            "sex": str(row["SEX"]),
-            "sbp": int(row["SBP"]),
-            "dbp": int(row["DBP"]),
-            "bmi": round(float(row["BMI"]), 1),
-            "hypertension": str(row["HYPERTENSION"]),
-            "cardio_risk": str(row["CARDIO_RISK"]),
-            "health_score": calc_health_score({
-                "age": int(row["AGE"]), "sbp": int(row["SBP"]), "dbp": int(row["DBP"]),
-                "bmi": round(float(row["BMI"]), 1), "glucose": int(row["GLUCOSE"]),
-                "hdl": int(row["HDL"]), "ldl": int(row["LDL"]), "triglyceride": int(row["TRIGLYCERIDE"]),
-                "smoking": str(row["SMOKING"]), "drinking": str(row["DRINKING"]),
-                "exercise": str(row["EXERCISE"]),
-                "sleep_hours": round(float(row["SLEEP_HOURS"]), 1),
-                "stress_level": str(row["STRESS_LEVEL"])
-            })["total"]
+            "id": r["id"],
+            "age": r["age"],
+            "sex": r["sex"],
+            "sbp": r["sbp"],
+            "dbp": r["dbp"],
+            "bmi": r["bmi"],
+            "hypertension": r["hypertension"],
+            "cardio_risk": r["cardio_risk"],
+            "health_score": score["total"]
         })
-    return {"total": total, "total_filtered": total_filtered, "page": page, "per_page": per_page, "items": items}
+    return {"total": computed_total_patients, "total_filtered": total_filtered,
+            "page": page, "per_page": per_page, "items": items}
 
 @app.get("/api/patients/{patient_id}")
 def get_patient(patient_id: int):
-    if patient_id < 0 or patient_id >= len(df):
+    if patient_id < 0 or patient_id >= computed_total_patients:
         raise HTTPException(404, "환자를 찾을 수 없습니다")
-    return patient_to_dict(patient_id)
+    r = SCORE_CACHE[patient_id]
+    score = r["_score"]
+
+    rank = 1
+    for other in SCORE_CACHE:
+        if other["_score"]["total"] > score["total"]:
+            rank += 1
+    percentile = round((rank / computed_total_patients) * 100, 1)
+
+    return {
+        "id": r["id"],
+        "age": r["age"],
+        "sex": r["sex"],
+        "sbp": r["sbp"], "dbp": r["dbp"],
+        "bmi": r["bmi"],
+        "glucose": r["glucose"],
+        "hdl": r["hdl"], "ldl": r["ldl"], "triglyceride": r["triglyceride"],
+        "smoking": r["smoking"], "drinking": r["drinking"],
+        "exercise": r["exercise"],
+        "sleep_hours": r["sleep_hours"],
+        "stress_level": r["stress_level"],
+        "hypertension": r["hypertension"],
+        "diabetes": r["diabetes"],
+        "dyslipidemia": r["dyslipidemia"],
+        "metabolic_syndrome": r["metabolic_syndrome"],
+        "cardio_risk": r["cardio_risk"],
+        "ascvd_risk_level": r["ascvd_risk_level"],
+        "waist": r["waist"],
+        "medication": r["medication"],
+        "family_history": r["family_history"],
+        "health_score": score,
+        "rank": rank,
+        "percentile": percentile
+    }
 
 @app.get("/", response_class=HTMLResponse)
 def index(request: Request):
