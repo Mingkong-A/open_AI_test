@@ -1,0 +1,50 @@
+{
+  "SHAP_feature_importance": [
+    {
+      "feature": "indoor",
+      "importance": 2.391913414001465
+    },
+    {
+      "feature": "gender",
+      "importance": 0.996351420879364
+    },
+    {
+      "feature": "exercise",
+      "importance": 0.7094505429267883
+    },
+    {
+      "feature": "bmi",
+      "importance": 0.649016261100769
+    },
+    {
+      "feature": "sleep",
+      "importance": 0.2741944193840027
+    },
+    {
+      "feature": "age",
+      "importance": 0.22648783028125763
+    },
+    {
+      "feature": "stress",
+      "importance": 0.19374698400497437
+    },
+    {
+      "feature": "smoking",
+      "importance": 0.044230867177248
+    }
+  ],
+  "results": {
+    "vitamin_d": {
+      "mae": 3.14,
+      "r2": 0.359
+    },
+    "iron": {
+      "mae": 10.39,
+      "r2": 0.467
+    },
+    "hdl": {
+      "mae": 6.38,
+      "r2": 0.233
+    }
+  }
+}

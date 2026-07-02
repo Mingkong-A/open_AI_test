@@ -1,6 +1,12 @@
-.env
+﻿.env
 .omo/
-SYNTHETIC_PHR_MEDICAL_v4_FINAL_KR_HEADER.csv
+.codegraph/
 *.log
 __pycache__/
 *.pyc
+*.pkl
+*.db
+*.db-shm
+*.db-wal
+*.joblib
+SYNTHETIC_PHR_MEDICAL_v4_FINAL_KR_HEADER.csv

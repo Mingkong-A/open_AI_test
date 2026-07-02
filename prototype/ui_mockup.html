@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nutri.Me UI Mockup</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { 
+    font-family: 'Segoe UI', -apple-system, sans-serif;
+    background: #f0f2f5; display: flex; flex-wrap: wrap; justify-content: center; 
+    padding: 40px 20px; gap: 30px;
+  }
+  .device {
+    width: 420px; background: white; border-radius: 40px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+    overflow: hidden; position: relative;
+  }
+  .device-header {
+    background: #1a1a2e; color: white; padding: 20px 20px 12px;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .device-header .title { font-size: 18px; font-weight: 700; }
+  .device-header .sub { font-size: 11px; color: #888; }
+  .device-header .icon { font-size: 20px; cursor: pointer; }
+  .screen { padding: 16px 20px; min-height: 700px; }
+  .badge {
+    background: #FFF3E0; color: #E65100; padding: 8px 12px; border-radius: 8px;
+    font-size: 12px; margin-bottom: 12px; line-height: 1.4;
+  }
+  .score-card {
+    background: linear-gradient(135deg, #4A90D9, #357ABD); color: white;
+    padding: 20px; border-radius: 16px; margin-bottom: 16px; text-align: center;
+  }
+  .score-card .number { font-size: 42px; font-weight: 800; }
+  .score-bar { background: rgba(255,255,255,0.3); height: 10px; border-radius: 5px; margin: 8px 0; overflow: hidden; }
+  .score-bar .fill { height: 100%; background: white; border-radius: 5px; }
+  .menu-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 16px; }
+  .menu-item { background: #f5f5f5; border-radius: 12px; padding: 14px 8px; text-align: center; cursor: pointer; font-size: 12px; font-weight: 600; color: #333; }
+  .menu-item .icon { font-size: 24px; margin-bottom: 4px; }
+  .card { background: #f8f9fa; border-radius: 12px; padding: 14px; margin-bottom: 10px; cursor: pointer; border: 1px solid #eee; }
+  .card .row { display: flex; justify-content: space-between; align-items: center; }
+  .card .label { font-size: 13px; color: #888; }
+  .card .value { font-size: 14px; font-weight: 600; color: #1a1a1a; }
+  .card .value.high { color: #F44336; }
+  .card .value.mid { color: #FF9800; }
+  .card .value.ok { color: #4CAF50; }
+  .btn { display: block; width: 100%; padding: 14px; border-radius: 12px; border: none; font-size: 16px; font-weight: 600; cursor: pointer; text-align: center; margin-bottom: 8px; }
+  .btn-primary { background: #4A90D9; color: white; }
+  .btn-primary-green { background: #2E7D6F; color: white; }
+  .btn-outline { background: white; color: #666; border: 1px solid #ddd; }
+  .btn-danger { background: white; color: #F44336; border: 1px solid #F44336; }
+  .section-title { font-size: 14px; font-weight: 700; color: #1a1a1a; margin: 16px 0 8px; display: flex; align-items: center; gap: 8px; }
+  .pharmacist .device-header { background: #2E7D6F; }
+  .pharmacist .btn-primary { background: #2E7D6F; }
+  .pharmacist .score-card { background: linear-gradient(135deg, #2E7D6F, #1B5E4A); }
+  .tab-bar { display: flex; border-top: 1px solid #eee; padding: 8px 0; position: sticky; bottom: 0; background: white; }
+  .tab-item { flex: 1; text-align: center; font-size: 11px; color: #888; cursor: pointer; padding: 4px 0; }
+  .tab-item.active { color: #4A90D9; }
+  .tab-item .icon { font-size: 20px; }
+  .pill { display: inline-block; padding: 4px 12px; border-radius: 20px; font-size: 11px; font-weight: 600; }
+  .pill-green { background: #E8F5E9; color: #2E7D32; }
+  .pill-orange { background: #FFF3E0; color: #E65100; }
+  .pill-red { background: #FFEBEE; color: #C62828; }
+  .pill-blue { background: #E3F2FD; color: #1565C0; }
+  .pill-purple { background: #F3E5F5; color: #7B1FA2; }
+  .sync-badge { display: inline-flex; align-items: center; gap: 4px; background: #E8F5E9; color: #2E7D32; padding: 2px 10px; border-radius: 12px; font-size: 11px; font-weight: 600; }
+  .device-label { text-align: center; margin-top: 8px; font-size: 13px; font-weight: 600; color: #333; }
+
+  /* ML 분석 결과 전용 카드 */
+  .ml-card {
+    border-radius: 12px; padding: 14px; margin-bottom: 10px;
+    border-left: 4px solid;
+  }
+  .ml-card.priority-1 { background: #FFF3E0; border-color: #FF9800; }
+  .ml-card.priority-2 { background: #FFF8E1; border-color: #FFC107; }
+  .ml-card.priority-3 { background: #E8F5E9; border-color: #8BC34A; }
+  .ml-card .nutrient-name { font-weight: 700; font-size: 15px; }
+  .ml-card .status-label { font-size: 12px; }
+  .ml-card .detail-row { display: flex; justify-content: space-between; font-size: 13px; color: #555; margin-top: 6px; padding: 2px 0; border-bottom: 1px dashed #eee; }
+  .ml-card .detail-row:last-child { border: none; }
+  .ml-card .confidence { font-size: 11px; color: #888; margin-top: 6px; }
+  .ml-card .action-btn { display: inline-block; padding: 4px 14px; border-radius: 16px; border: 1px solid; font-size: 12px; cursor: pointer; margin-top: 6px; }
+
+  progress { width: 100%; height: 8px; border-radius: 4px; margin: 4px 0; }
+  progress::-webkit-progress-bar { background: #eee; border-radius: 4px; }
+  progress::-webkit-progress-value { border-radius: 4px; }
+</style>
+</head>
+<body>
+
+<!-- ===== 사용자 앱 ===== -->
+<div>
+  <div class="device" id="userApp">
+    <div class="device-header">
+      <div><div class="title">💊 Nutri.Me</div><div class="sub">사용자 앱</div></div>
+      <span class="icon">👤</span>
+    </div>
+
+    <!-- 홈 -->
+    <div id="userHome" class="screen">
+      <div style="font-size:13px;color:#888;margin-bottom:4px;">수진님, 오늘 영양 건강 점수는</div>
+      <div class="score-card">
+        <div style="font-size:14px;opacity:0.8;">종합 영양 점수</div>
+        <div class="number">64</div>
+        <div style="font-size:16px;">/ 100</div>
+        <div class="score-bar"><div class="fill" style="width:64%"></div></div>
+        <div style="font-size:13px;opacity:0.8;">3개월 전보다 -5점 · 비타민D 집중 관리 필요</div>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-item" onclick="showScreen('userHome','userBlood')"><div class="icon">🩸</div>혈액 측정</div>
+        <div class="menu-item" onclick="showScreen('userHome','userCheckup')"><div class="icon">🏥</div>검진 결과</div>
+        <div class="menu-item" onclick="showScreen('userHome','userReport')"><div class="icon">📊</div>AI 분석</div>
+      </div>
+      <div class="section-title">📋 최근 AI 분석 리포트</div>
+      <div class="card" onclick="showScreen('userHome','userReport')">
+        <div class="row">
+          <div><span class="pill pill-orange">⚡ 개선 필요 2개 성분</span></div>
+          <span style="color:#888;">▶</span>
+        </div>
+        <div style="font-size:12px;color:#888;margin-top:4px;">6월 28일 · 비타민D · 마그네슘 개선 필요</div>
+      </div>
+      <div class="card" onclick="showScreen('userHome','userReport')">
+        <div class="row">
+          <div><span class="pill pill-green">✅ 정상 5개 성분</span></div>
+          <span style="color:#888;">▶</span>
+        </div>
+        <div style="font-size:12px;color:#888;margin-top:4px;">3월 15일 · 대부분 정상 범위</div>
+      </div>
+      <div class="section-title">🏪 내 약국</div>
+      <div class="card">
+        <div class="row">
+          <div><b>XX약국</b><br><span style="font-size:12px;color:#888;">서울시 강남구 · 200m</span></div>
+          <span style="color:#4CAF50;font-size:12px;font-weight:600;">영업중</span>
+        </div>
+      </div>
+      <div class="tab-bar">
+        <div class="tab-item active"><div class="icon">🏠</div>홈</div>
+        <div class="tab-item"><div class="icon">📊</div>분석</div>
+        <div class="tab-item"><div class="icon">💊</div>추천</div>
+        <div class="tab-item"><div class="icon">👤</div>MY</div>
+      </div>
+    </div>
+
+    <!-- AI 분석 리포트 (ML 기반 상세 분석) -->
+    <div id="userReport" class="screen" style="display:none;">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;">
+        <span style="cursor:pointer;font-size:20px;" onclick="showScreen('userReport','userHome')">←</span>
+        <div><b style="font-size:16px;">AI 영양 분석 리포트</b></div>
+      </div>
+      <div class="badge">⚠️ 이 리포트는 의학적 진단이 아닙니다. 필요시 의사와 상담하세요.</div>
+      <div style="font-size:12px;color:#888;margin-bottom:8px;">
+        수진님 · 42세 · 여성 · 2026.07.01 기준
+        <span style="float:right;" class="sync-badge">🧠 KNHANES ML v2.1</span>
+      </div>
+
+      <!-- 종합 점수 -->
+      <div style="background:#f0f4f8;padding:14px;border-radius:12px;margin-bottom:14px;">
+        <div style="font-size:13px;color:#888;">ML 분석 종합</div>
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <div>
+            <span style="font-size:32px;font-weight:800;color:#FF9800;">64</span><span style="font-size:14px;color:#888;">/100</span>
+            <span style="font-size:12px;color:#888;margin-left:8px;">🔻 3개월 전 69</span>
+          </div>
+          <div style="text-align:right;">
+            <span style="font-size:12px;color:#888;">ML 예측 정확도</span><br>
+            <span style="font-size:16px;font-weight:700;color:#4A90D9;">84%</span>
+          </div>
+        </div>
+        <div style="font-size:12px;color:#888;margin-top:4px;">🧠 XGBoost 모델 · SHAP 분석 기반 · KNHANES 10만 건 학습</div>
+      </div>
+
+      <!-- ML 분석 결과: 성분별 상세 -->
+      <div class="section-title">🔬 ML 분석 · 성분별 개선 필요도</div>
+
+      <!-- 비타민D -->
+      <div class="ml-card priority-1">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <div>
+            <span class="nutrient-name">🥇 비타민D</span>
+            <span class="pill pill-orange" style="margin-left:6px;">최우선 개선</span>
+          </div>
+          <span style="font-size:20px;font-weight:700;color:#FF9800;">18%</span>
+        </div>
+        <div class="detail-row"><span>현재 혈중 농도</span><span><b>18 ng/mL</b> (정상: 30~100)</span></div>
+        <div class="detail-row"><span>SHAP 영향도</span><span style="color:#FF9800;font-weight:600;">🔺 23.4% (가장 높음)</span></div>
+        <div class="detail-row"><span>1일 권장 보충량</span><span><b>1,000~2,000 IU</b></span></div>
+        <div class="detail-row"><span>예상 정상 도달</span><span>8~12주</span></div>
+        <div class="detail-row"><span>ML 추천 신뢰도</span><span>92%</span></div>
+        <progress value="18" max="100" style="color:#FF9800;"></progress>
+        <div style="display:flex;gap:8px;margin-top:6px;">
+          <span class="action-btn" style="border-color:#FF9800;color:#FF9800;">🏪 약국 제품 보기</span>
+          <span class="action-btn" style="border-color:#4A90D9;color:#4A90D9;">📋 상세 리포트</span>
+        </div>
+        <div class="confidence">💡 SHAP 분석: 생활습관 중 실내 활동 시간이 가장 큰 영향 요인으로 분석됨</div>
+      </div>
+
+      <!-- 마그네슘 -->
+      <div class="ml-card priority-2">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <div>
+            <span class="nutrient-name">🥈 마그네슘</span>
+            <span class="pill pill-orange" style="margin-left:6px;">개선 권장</span>
+          </div>
+          <span style="font-size:20px;font-weight:700;color:#FFC107;">42%</span>
+        </div>
+        <div class="detail-row"><span>추정 섭취 상태</span><span><b>스트레스 ↑ 소비 증가</b></span></div>
+        <div class="detail-row"><span>SHAP 영향도</span><span style="color:#FF9800;font-weight:600;">🔺 15.7%</span></div>
+        <div class="detail-row"><span>1일 권장 보충량</span><span><b>250~350 mg</b></span></div>
+        <div class="detail-row"><span>※ 혈중 마그네슘은 건강검진에 포함되지 않음</span><span style="color:#888;font-size:11px;">ML 추정</span></div>
+        <progress value="42" max="100" style="color:#FFC107;"></progress>
+        <div style="display:flex;gap:8px;margin-top:6px;">
+          <span class="action-btn" style="border-color:#FFC107;color:#E65100;">🏪 약국 제품 보기</span>
+        </div>
+        <div class="confidence">💡 생활습관 분석: 스트레스 7/10, 수면 5시간 → 마그네슘 소비 증가 추정</div>
+      </div>
+
+      <!-- 오메가3 -->
+      <div class="ml-card priority-3">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <div>
+            <span class="nutrient-name">🥉 오메가3</span>
+            <span class="pill pill-blue" style="margin-left:6px;">보조 개선</span>
+          </div>
+          <span style="font-size:20px;font-weight:700;color:#8BC34A;">65%</span>
+        </div>
+        <div class="detail-row"><span>중성지방 수치</span><span><b>170 mg/dL</b> (정상: 150 미만)</span></div>
+        <div class="detail-row"><span>SHAP 영향도</span><span style="color:#4CAF50;font-weight:600;">🔺 8.2%</span></div>
+        <div class="detail-row"><span>1일 권장 보충량</span><span><b>1,000~2,000 mg</b></span></div>
+        <progress value="65" max="100" style="color:#8BC34A;"></progress>
+        <div style="display:flex;gap:8px;margin-top:6px;">
+          <span class="action-btn" style="border-color:#8BC34A;color:#33691E;">🏪 약국 제품 보기</span>
+        </div>
+      </div>
+
+      <!-- 영양제 추천 버튼 -->
+      <button class="btn btn-primary" onclick="showScreen('userReport','userSupplement')" style="margin-top:8px;">💊 맞춤 영양제 추천 받기</button>
+
+      <div class="tab-bar">
+        <div class="tab-item" onclick="showScreen('userReport','userHome')"><div class="icon">🏠</div>홈</div>
+        <div class="tab-item active"><div class="icon">📊</div>분석</div>
+        <div class="tab-item"><div class="icon">💊</div>추천</div>
+        <div class="tab-item" onclick="showScreen('userReport','userMyPage')"><div class="icon">👤</div>MY</div>
+      </div>
+    </div>
+
+    <!-- 영양제 추천 (ML 기반) -->
+    <div id="userSupplement" class="screen" style="display:none;">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;">
+        <span style="cursor:pointer;font-size:20px;" onclick="showScreen('userSupplement','userReport')">←</span>
+        <div><b style="font-size:16px;">맞춤 영양제 추천</b></div>
+      </div>
+      <div style="font-size:12px;color:#888;margin-bottom:12px;">ML 분석 기반 · 수진님 맞춤 · XX약국 기준</div>
+
+      <div style="background:#E3F2FD;padding:12px;border-radius:10px;margin-bottom:12px;font-size:13px;color:#1565C0;">
+        🧠 ML 분석 결과 비타민D가 가장 시급합니다. 8~12주 보충 후 재측정을 권장합니다.
+        하루 1,000~2,000IU 용량의 제품을 먼저 시작하세요.
+      </div>
+
+      <!-- 제품 1: 비타민D 강조 -->
+      <div style="border:2px solid #FF9800;border-radius:14px;padding:14px;margin-bottom:10px;background:#FFFCF5;">
+        <div style="display:flex;justify-content:space-between;">
+          <div><span class="pill pill-orange">🥇 최우선</span></div>
+          <span style="font-size:12px;color:#2E7D32;font-weight:600;">✅ 약사 추천</span>
+        </div>
+        <div style="margin-top:8px;">
+          <span style="font-size:18px;font-weight:700;">비타민D 1000IU</span>
+          <span style="font-size:13px;color:#888;">  종근당건강</span>
+        </div>
+        <div style="margin-top:4px;font-size:13px;color:#888;">1일 1캡슐 · 15,000원 (1일 500원) · 상한섭취량 대비 25%</div>
+        <div style="margin-top:6px;background:#FFF3E0;padding:8px;border-radius:8px;font-size:12px;color:#E65100;">
+          ⚠️ 현재 + 비타민C 함께 복용 중. 이상 없음.
+        </div>
+        <div style="display:flex;gap:8px;margin-top:8px;">
+          <button style="flex:1;padding:8px;border-radius:8px;border:1px solid #ddd;background:white;cursor:pointer;">자세히</button>
+          <button style="flex:1;padding:8px;border-radius:8px;border:none;background:#FF9800;color:white;cursor:pointer;font-weight:600;">담기</button>
+        </div>
+      </div>
+
+      <!-- 제품 2 -->
+      <div style="border:1px solid #ddd;border-radius:14px;padding:14px;margin-bottom:10px;">
+        <div style="display:flex;justify-content:space-between;">
+          <div><span class="pill pill-orange">🥈 추천</span></div>
+        </div>
+        <div style="margin-top:8px;">
+          <span style="font-size:18px;font-weight:700;">마그네슘 250mg</span>
+          <span style="font-size:13px;color:#888;">  솔가</span>
+        </div>
+        <div style="margin-top:4px;font-size:13px;color:#888;">1일 1정 · 22,000원 (1일 730원) · 상한섭취량 대비 30%</div>
+        <div style="display:flex;gap:8px;margin-top:8px;">
+          <button style="flex:1;padding:8px;border-radius:8px;border:1px solid #ddd;background:white;cursor:pointer;">자세히</button>
+          <button style="flex:1;padding:8px;border-radius:8px;border:1px solid #4A90D9;background:white;color:#4A90D9;cursor:pointer;">담기</button>
+        </div>
+      </div>
+
+      <!-- 제품 3 -->
+      <div style="border:1px solid #ddd;border-radius:14px;padding:14px;margin-bottom:10px;">
+        <div><span class="pill pill-blue">🥉 보조</span></div>
+        <div style="margin-top:8px;">
+          <span style="font-size:18px;font-weight:700;">오메가3 1000mg</span>
+          <span style="font-size:13px;color:#888;">  종근당건강</span>
+        </div>
+        <div style="margin-top:4px;font-size:13px;color:#888;">1일 2캡슐 · 25,000원 (1일 1,670원)</div>
+        <div style="display:flex;gap:8px;margin-top:8px;">
+          <button style="flex:1;padding:8px;border-radius:8px;border:1px solid #ddd;background:white;cursor:pointer;">자세히</button>
+          <button style="flex:1;padding:8px;border-radius:8px;border:1px solid #4A90D9;background:white;color:#4A90D9;cursor:pointer;">담기</button>
+        </div>
+      </div>
+
+      <button class="btn btn-outline">📋 약사 상담 후 최종 결정하기</button>
+
+      <div class="tab-bar">
+        <div class="tab-item" onclick="showScreen('userSupplement','userHome')"><div class="icon">🏠</div>홈</div>
+        <div class="tab-item"><div class="icon">📊</div>분석</div>
+        <div class="tab-item"><div class="icon">💊</div>추천</div>
+        <div class="tab-item" onclick="showScreen('userSupplement','userMyPage')"><div class="icon">👤</div>MY</div>
+      </div>
+    </div>
+
+    <!-- MY 페이지 (복용약/질환 관리) -->
+    <div id="userMyPage" class="screen" style="display:none;">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;">
+        <span style="cursor:pointer;font-size:20px;" onclick="showScreen('userMyPage','userHome')">←</span>
+        <div><b style="font-size:16px;">마이페이지</b></div>
+        <div style="flex:1;text-align:right;"><span class="sync-badge">✅ 건강공단 연동</span></div>
+      </div>
+
+      <!-- 기본 정보 -->
+      <div class="card" style="background:#f0f4f8;">
+        <div style="font-weight:600;">👤 김수진 · 42세 · 여성</div>
+        <div style="font-size:12px;color:#888;">BMI 22.1 · 키 162cm · 몸무게 58kg</div>
+      </div>
+
+      <!-- 질환 정보 -->
+      <div class="section-title">🏥 보유 질환 <span style="font-size:12px;color:#888;font-weight:400;">건강보험공단 연동</span></div>
+      <div class="card">
+        <div class="row"><span>없음</span><span style="color:#4CAF50;font-size:12px;">✅ 건강공단 확인</span></div>
+      </div>
+      <div style="font-size:11px;color:#888;margin-top:-6px;margin-bottom:8px;">※ 건강보험공단 청구 데이터 기반 자동 연동</div>
+
+      <!-- 복용 약물 -->
+      <div class="section-title">💊 복용 중인 약물</div>
+      <div style="background:#FFF8E1;padding:12px;border-radius:10px;margin-bottom:12px;">
+        <div style="font-size:12px;color:#888;">현재 복용 중인 약물이나 영양제를 등록하세요. 약물-영양제 충돌 분석에 활용됩니다.</div>
+      </div>
+      <div class="card" style="border-left:3px solid #4CAF50;">
+        <div class="row">
+          <div><b>비타민C 1000mg</b><br><span style="font-size:12px;color:#888;">고려은단 · 1일 1정 (아침)</span></div>
+          <span class="pill pill-green">복용 중</span>
+        </div>
+        <div style="font-size:11px;color:#888;margin-top:4px;">✅ 비타민D와 함께 복용 가능</div>
+      </div>
+      <div style="text-align:center;margin:8px 0;">
+        <span style="color:#4A90D9;font-size:13px;cursor:pointer;font-weight:600;">+ 약물 추가하기</span>
+      </div>
+
+      <!-- 알레르기 -->
+      <div class="section-title">⚠️ 알레르기/주의사항</div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px;">
+        <span class="pill pill-orange">유당 불내증</span>
+        <span class="pill pill-blue">없음</span>
+      </div>
+
+      <!-- 생활습관 -->
+      <div class="section-title">🧬 생활습관</div>
+      <div class="card" style="background:#f5f5f5;">
+        <div class="row"><span>식단</span><span>일반식</span></div>
+        <div class="row" style="margin-top:4px;"><span>흡연</span><span>❌ 비흡연</span></div>
+        <div class="row" style="margin-top:4px;"><span>음주</span><span>✅ 주 1~2회</span></div>
+        <div class="row" style="margin-top:4px;"><span>스트레스</span><span>7/10</span></div>
+        <div class="row" style="margin-top:4px;"><span>수면</span><span>평균 5시간</span></div>
+      </div>
+      <div class="tab-bar">
+        <div class="tab-item" onclick="showScreen('userMyPage','userHome')"><div class="icon">🏠</div>홈</div>
+        <div class="tab-item"><div class="icon">📊</div>분석</div>
+        <div class="tab-item"><div class="icon">💊</div>추천</div>
+        <div class="tab-item active"><div class="icon">👤</div>MY</div>
+      </div>
+    </div>
+
+    <!-- 건강검진 결과 -->
+    <div id="userCheckup" class="screen" style="display:none;">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;">
+        <span style="cursor:pointer;font-size:20px;" onclick="showScreen('userCheckup','userHome')">←</span>
+        <div><b style="font-size:16px;">건강검진 결과</b></div>
+      </div>
+      <div style="background:#E8F5E9;padding:14px;border-radius:12px;margin-bottom:16px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <div>
+            <div style="font-weight:600;color:#2E7D32;">✅ 건강보험공단 연동 완료</div>
+            <div style="font-size:12px;color:#666;">2025년 건강검진 · 자동 연동</div>
+          </div>
+          <span style="font-size:24px;">🔗</span>
+        </div>
+      </div>
+      <div class="card"><div class="row"><span class="label">비타민D</span><span class="value mid">18 ng/mL · 기준보다 낮음</span></div></div>
+      <div class="card"><div class="row"><span class="label">철분</span><span class="value mid">55 ug/dL · 기준보다 낮음</span></div></div>
+      <div class="card"><div class="row"><span class="label">AST(GOT)</span><span class="value ok">25 IU/L · 정상</span></div></div>
+      <div class="card"><div class="row"><span class="label">ALT(GPT)</span><span class="value ok">35 IU/L · 정상</span></div></div>
+
+      <div class="section-title">🦴 골밀도</div>
+      <div class="card"><div class="row"><span class="label">T-score</span><span class="value ok">-0.8 · 정상</span></div></div>
+      <div style="font-size:11px;color:#888;margin-top:-6px;margin-bottom:10px;">※ 40세 이상 여성 건강검진 기본 항목</div>
+
+      <div class="section-title">⚖️ 인바디 (체성분)</div>
+      <div class="card"><div class="row"><span class="label">체지방률</span><span class="value ok">24% · 정상 범위</span></div></div>
+      <div class="card"><div class="row"><span class="label">골격근량</span><span class="value ok">22.8kg · 정상</span></div></div>
+      <div class="card"><div class="row"><span class="label">기초대사량</span><span class="value ok">1,218 kcal</span></div></div>
+      <div style="font-size:11px;color:#888;margin-top:-6px;margin-bottom:10px;">※ 인바디 측정기 연동 (약국/헬스장)</div>
+
+      <div style="font-size:12px;color:#888;text-align:center;margin-top:12px;">검진일: 2025.10.15 | 다음 검진: 2026.10.15</div>
+      <div class="tab-bar">
+        <div class="tab-item" onclick="showScreen('userCheckup','userHome')"><div class="icon">🏠</div>홈</div>
+        <div class="tab-item"><div class="icon">📊</div>분석</div>
+        <div class="tab-item"><div class="icon">💊</div>추천</div>
+        <div class="tab-item"><div class="icon">👤</div>MY</div>
+      </div>
+    </div>
+
+    <!-- 혈액 측정 -->
+    <div id="userBlood" class="screen" style="display:none;">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;">
+        <span style="cursor:pointer;font-size:20px;" onclick="showScreen('userBlood','userHome')">←</span>
+        <div><b style="font-size:16px;">혈액 측정</b></div>
+      </div>
+      <div class="card" style="background:#FFF3E0;">
+        <div>🩸 <b>측정 전 안내</b></div>
+        <div style="font-size:12px;color:#666;margin-top:4px;">
+          • 3시간 전 금식 권장<br>• 손가락 한 방울로 3~5분 소요<br>• 비용: 5,000원
+        </div>
+      </div>
+      <div style="font-size:13px;color:#666;margin-bottom:12px;line-height:1.8;">
+        1. 약사에게 측정기 요청<br>2. 앱에서 '측정 시작' 버튼 탭<br>3. 측정기와 앱 자동 연결
+      </div>
+      <button class="btn btn-primary">📷 측정 시작 (QR)</button>
+      <div style="text-align:center;margin:12px 0;color:#888;">또는</div>
+      <button class="btn btn-outline">📝 직접 입력</button>
+    </div>
+  </div>
+  <div class="device-label">📱 사용자 앱</div>
+</div>
+
+<!-- ===== 약사 대시보드 ===== -->
+<div>
+  <div class="device pharmacist" id="pharmApp">
+    <div class="device-header">
+      <div><div class="title">💊 Nutri.Me</div><div class="sub">약사 대시보드</div></div>
+      <span class="icon">👤</span>
+    </div>
+
+    <!-- 약사 홈 -->
+    <div id="pharmHome" class="screen">
+      <div style="display:flex;justify-content:space-between;margin-bottom:4px;">
+        <span style="font-size:13px;color:#888;">XX약점 · 김약사</span>
+        <span style="font-size:12px;color:#888;">2026.07.01</span>
+      </div>
+      <div style="font-size:16px;font-weight:600;margin-bottom:12px;">오늘 방문 고객 3명 · 분석 대기 2건</div>
+
+      <div class="section-title" style="color:#FF9800;">⏳ 대기 중인 ML 분석</div>
+      
+      <div class="card" style="border-left:3px solid #FF9800;">
+        <div class="row">
+          <div><b>김수진</b> · 42세 · 여성</div>
+          <span class="pill pill-orange">분석 완료</span>
+        </div>
+        <div style="font-size:12px;color:#888;">🩸 혈액 + 🏥 건강검진 연동 완료 · ML 분석 완료</div>
+        <div style="display:flex;gap:6px;margin-top:6px;">
+          <span class="pill pill-red">비타민D 🔴</span>
+          <span class="pill pill-orange">마그네슘 🟠</span>
+          <span class="pill pill-blue">오메가3 🔵</span>
+        </div>
+        <button class="btn btn-primary" style="margin-top:8px;padding:10px;font-size:13px;" onclick="showScreen('pharmHome','pharmReview')">📋 ML 분석 리포트 검토</button>
+      </div>
+
+      <div class="card" style="border-left:3px solid #FF9800;">
+        <div class="row">
+          <div><b>박민준</b> · 38세 · 남성</div>
+          <span class="pill pill-orange">분석 완료</span>
+        </div>
+        <div style="font-size:12px;color:#888;">🩸 혈액 측정 완료</div>
+        <div style="display:flex;gap:6px;margin-top:6px;">
+          <span class="pill pill-orange">중성지방 🟠</span>
+          <span class="pill pill-green">HDL ✅</span>
+        </div>
+        <button class="btn btn-primary" style="margin-top:8px;padding:10px;font-size:13px;">📋 ML 분석 리포트 검토</button>
+      </div>
+
+      <div class="section-title">📈 금주 매출 <span style="font-size:12px;color:#4CAF50;font-weight:400;">+12% ↑</span></div>
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;margin-bottom:4px;">
+          <span style="font-size:20px;font-weight:700;">182만 원</span>
+          <span style="font-size:12px;color:#888;">AI 분석 도입 전 대비 +35%</span>
+        </div>
+        <div style="display:flex;gap:4px;height:24px;align-items:end;">
+          <div style="flex:1;background:#2E7D6F;height:18px;border-radius:4px;"></div>
+          <div style="flex:1;background:#2E7D6F;height:24px;border-radius:4px;"></div>
+          <div style="flex:1;background:#2E7D6F;height:16px;border-radius:4px;"></div>
+          <div style="flex:1;background:#2E7D6F;height:22px;border-radius:4px;"></div>
+          <div style="flex:1;background:#2E7D6F;height:14px;border-radius:4px;"></div>
+          <div style="flex:1;background:#2E7D6F;height:20px;border-radius:4px;"></div>
+          <div style="flex:1;background:#2E7D6F;height:10px;border-radius:4px;"></div>
+        </div>
+        <div style="display:flex;font-size:10px;color:#888;margin-top:2px;">
+          <div style="flex:1;text-align:center;">월</div><div style="flex:1;text-align:center;">화</div>
+          <div style="flex:1;text-align:center;">수</div><div style="flex:1;text-align:center;">목</div>
+          <div style="flex:1;text-align:center;">금</div><div style="flex:1;text-align:center;">토</div><div style="flex:1;text-align:center;">일</div>
+        </div>
+      </div>
+      <div class="menu-grid" style="margin-top:8px;">
+        <div class="menu-item" onclick="showScreen('pharmHome','pharmCustomers')"><div class="icon">👥</div>고객</div>
+        <div class="menu-item"><div class="icon">💊</div>재고</div>
+        <div class="menu-item"><div class="icon">📊</div>통계</div>
+      </div>
+    </div>
+
+    <!-- 약사 ML 분석 리포트 검토 -->
+    <div id="pharmReview" class="screen" style="display:none;">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;">
+        <span style="cursor:pointer;font-size:20px;" onclick="showScreen('pharmReview','pharmHome')">←</span>
+        <div><b style="font-size:16px;">ML 분석 리포트 검토</b></div>
+      </div>
+      <div style="font-size:12px;color:#888;margin-bottom:8px;">👤 김수진 · 42세 · 여성 · BMI 22.1</div>
+
+      <!-- 환자 통합 정보 -->
+      <div style="background:#f0f4f8;border-radius:10px;padding:12px;margin-bottom:12px;">
+        <div class="section-title" style="margin:0 0 6px 0;">📋 환자 통합 정보 <span style="font-size:11px;color:#888;font-weight:400;">건강공단 연동 + 사용자 입력</span></div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:13px;">
+          <div><span style="color:#888;">보유 질환</span><br><b>없음</b> <span style="font-size:11px;color:#4CAF50;">✅ 공단 확인</span></div>
+          <div><span style="color:#888;">복용 약물</span><br><b>비타민C</b> 1000mg 1일 1정</div>
+          <div><span style="color:#888;">알레르기</span><br><b>유당 불내증</b></div>
+          <div><span style="color:#888;">기존 영양제</span><br><b>비타민C</b> (아침 복용)</div>
+        </div>
+        <div style="font-size:11px;color:#888;margin-top:6px;background:#E3F2FD;padding:6px 8px;border-radius:6px;">
+          🤖 AI 분석: 현재 복용 약물과 추천 영양제 간 충돌 없음 확인. 유당 불내증 제품 제외 필요.
+        </div>
+        <div style="font-size:11px;color:#888;margin-top:4px;background:#FFF3E0;padding:6px 8px;border-radius:6px;">
+          ⚠️ 마그네슘 제품 중 유당 함유 제품 주의. 무유당 제품으로 선택 필요.
+        </div>
+      </div>
+
+      <!-- ML 분석 요약 -->
+      <div style="background:#f0f4f8;padding:12px;border-radius:10px;margin-bottom:12px;">
+        <div style="display:flex;justify-content:space-between;font-size:13px;">
+          <div><b>🧠 ML 종합 영양 점수</b></div>
+          <div><span style="font-size:24px;font-weight:700;color:#FF9800;">64</span><span style="font-size:12px;color:#888;">/100</span></div>
+        </div>
+        <div style="font-size:12px;color:#888;">KNHANES XGBoost 모델 v2.1 · SHAP 분석 · 예측 정확도 84%</div>
+      </div>
+
+      <!-- 상세 ML 분석 -->
+      <div class="section-title">🥇 최우선 개선 성분</div>
+
+      <div style="background:#FFF3E0;border-radius:12px;padding:14px;margin-bottom:10px;border-left:4px solid #F44336;">
+        <div style="display:flex;justify-content:space-between;">
+          <div><b style="font-size:16px;">비타민D</b> <span class="pill pill-red">심각</span></div>
+          <span style="font-size:13px;color:#888;">SHAP 영향도 23.4%</span>
+        </div>
+        <div style="margin-top:6px;">
+          <div style="display:flex;justify-content:space-between;font-size:13px;"><span>현재 수치</span><span><b>18 ng/mL</b></span></div>
+          <div style="display:flex;justify-content:space-between;font-size:13px;"><span>정상 범위</span><span>30~100 ng/mL</span></div>
+          <div style="display:flex;justify-content:space-between;font-size:13px;"><span>부족량</span><span style="color:#F44336;"><b>-12 ng/mL</b></span></div>
+          <div style="display:flex;justify-content:space-between;font-size:13px;"><span>보충 필요량</span><span><b>1,000~2,000 IU/일</b></span></div>
+          <div style="display:flex;justify-content:space-between;font-size:13px;"><span>예상 정상 도달</span><span>8~12주</span></div>
+          <div style="display:flex;justify-content:space-between;font-size:13px;"><span>기존 복용 영양제</span><span>비타민C ✅ 충돌 없음</span></div>
+          <div style="display:flex;justify-content:space-between;font-size:13px;"><span>권장 용량 대비 안전성</span><span style="color:#4CAF50;">안전 (상한 25%)</span></div>
+        </div>
+        <div style="margin-top:8px;background:#FFEBEE;padding:8px;border-radius:8px;font-size:12px;color:#C62828;">
+          ⚠️ 약사 확인 필요: 3개월 후 재측정 권장. 과다 복용 주의.
+        </div>
+        <div class="confidence" style="margin-top:6px;">💡 ML 근거: 혈액 수치 + 건강검진 + 실내 활동 시간 피처 중요도 1위</div>
+      </div>
+
+      <!-- 마그네슘 -->
+      <div style="background:#FFF8E1;border-radius:12px;padding:14px;margin-bottom:10px;border-left:4px solid #FF9800;">
+        <div style="display:flex;justify-content:space-between;">
+          <div><b style="font-size:16px;">마그네슘</b> <span class="pill pill-orange">관심 필요</span></div>
+          <span style="font-size:13px;color:#888;">SHAP 영향도 15.7%</span>
+        </div>
+        <div style="margin-top:6px;">
+          <div style="display:flex;justify-content:space-between;font-size:13px;"><span>스트레스 지수</span><span><b>7/10</b></span></div>
+          <div style="display:flex;justify-content:space-between;font-size:13px;"><span>수면 시간</span><span><b>5시간</b></span></div>
+          <div style="display:flex;justify-content:space-between;font-size:13px;"><span>보충 권장량</span><span><b>250~350 mg/일</b></span></div>
+        </div>
+        <div class="confidence" style="margin-top:6px;">💡 생활습관 기반 ML 추정. 혈액 검사로 정확도 개선 가능.</div>
+      </div>
+
+      <!-- 약사 확인 -->
+      <div class="section-title">📝 약사 확인 및 메모</div>
+      <div style="background:#f5f5f5;padding:14px;border-radius:10px;margin-bottom:12px;">
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+          <span class="pill pill-green" style="cursor:pointer;padding:6px 16px;">✅ ML 추천 동의</span>
+          <span class="pill pill-orange" style="cursor:pointer;padding:6px 16px;">✏️ 용량 조정</span>
+          <span class="pill pill-red" style="cursor:pointer;padding:6px 16px;">❌ 반려</span>
+        </div>
+        <div style="margin-top:8px;">
+          <div style="font-size:12px;color:#888;margin-bottom:4px;">약사 코멘트 (고객에게 전달)</div>
+          <textarea rows="2" style="width:100%;padding:8px;border-radius:8px;border:1px solid #ddd;font-size:13px;font-family:inherit;" placeholder="예: 비타민D 1000IU로 시작, 2주 후 2000IU로 증량 가능. 3개월 후 재측정 권장."></textarea>
+        </div>
+        <div style="margin-top:8px;">
+          <div style="font-size:12px;color:#888;margin-bottom:4px;">약사 내부 메모</div>
+          <textarea rows="1" style="width:100%;padding:8px;border-radius:8px;border:1px solid #ddd;font-size:13px;font-family:inherit;" placeholder="예: 폐경기 여성, 골밀도 주의"></textarea>
+        </div>
+      </div>
+
+      <button class="btn btn-primary-green" onclick="showScreen('pharmReview','pharmHome')">📋 최종 승인 · 고객에게 리포트 전송</button>
+      <button class="btn btn-danger">❌ 반려 (사유 입력 필요)</button>
+    </div>
+
+    <!-- 고객 관리 -->
+    <div id="pharmCustomers" class="screen" style="display:none;">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;">
+        <span style="cursor:pointer;font-size:20px;" onclick="showScreen('pharmCustomers','pharmHome')">←</span>
+        <div><b style="font-size:16px;">고객 관리</b></div>
+        <div style="flex:1;text-align:right;"><input type="text" placeholder="검색" style="padding:6px 12px;border-radius:8px;border:1px solid #ddd;width:130px;"></div>
+      </div>
+      <div style="display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap;">
+        <span class="pill pill-green" style="cursor:pointer;">전체 83명</span>
+        <span class="pill pill-blue" style="cursor:pointer;">오늘 3명</span>
+        <span class="pill pill-red" style="cursor:pointer;">재방문 필요 12명</span>
+      </div>
+      <div class="card">
+        <div class="row"><div><b>김수진</b> 42세 여성</div><span style="font-size:12px;color:#888;">📅 7/1</span></div>
+        <div style="font-size:12px;color:#888;margin-top:4px;">
+          <span class="pill pill-red">비타민D</span>
+          <span class="pill pill-orange">마그네슘</span>
+          <span class="sync-badge" style="font-size:10px;">✅ ML 분석</span>
+        </div>
+        <div style="font-size:11px;color:#888;margin-top:4px;">ML 추천: 비타민D 1000~2000IU · 마그네슘 250mg</div>
+      </div>
+      <div class="card">
+        <div class="row"><div><b>박민준</b> 38세 남성</div><span style="font-size:12px;color:#888;">📅 6/28</span></div>
+        <div style="font-size:12px;color:#888;margin-top:4px;"><span class="pill pill-green">✅ 분석 완료</span></div>
+      </div>
+      <div class="card">
+        <div class="row"><div><b>이영희</b> 55세 여성</div><span style="font-size:12px;color:#888;">📅 6/15</span></div>
+        <div style="font-size:12px;color:#888;margin-top:4px;"><span class="pill pill-red">콜레스테롤 주의</span><span class="pill pill-blue" style="margin-left:4px;">재측정 2주 후</span></div>
+        <div style="font-size:11px;color:#888;margin-top:4px;">ML 추천: 오메가3 2000mg · 재측정 필요</div>
+      </div>
+      <div class="card">
+        <div class="row"><div><b>최동원</b> 45세 남성</div><span style="font-size:12px;color:#888;">📅 6/10</span></div>
+        <div style="font-size:12px;color:#888;margin-top:4px;"><span class="pill pill-green">정상 범위</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="device-label">💊 약사 대시보드 (약사 전용)</div>
+</div>
+
+<script>
+function showScreen(hideId, showId) {
+  document.getElementById(hideId).style.display = 'none';
+  document.getElementById(showId).style.display = 'block';
+}
+</script>
+</body>
+</html>

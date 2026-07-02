@@ -1,5 +1,6 @@
-{
+﻿{
   "$schema": "https://opencode.ai/config.json",
+  "model": "opencode-go/deepseek-v4-flash",
   "mcp": {
     "filesystem": {
       "type": "local",
@@ -7,7 +8,7 @@
         "npx",
         "-y",
         "@modelcontextprotocol/server-filesystem",
-        "C:/openAI"
+        "D:/openAI"
       ],
       "enabled": true
     },
@@ -24,18 +25,16 @@
       }
     },
 
-    "brave-search": {
+    "exa-search": {
       "type": "local",
       "command": [
         "npx",
         "-y",
-        "@brave/brave-search-mcp-server",
-        "--transport",
-        "stdio"
+        "exa-mcp-server"
       ],
       "enabled": true,
       "environment": {
-        "BRAVE_API_KEY": "{env:BRAVE_API_KEY}"
+        "EXA_API_KEY": "{env:EXA_API_KEY}"
       }
     }
   }
