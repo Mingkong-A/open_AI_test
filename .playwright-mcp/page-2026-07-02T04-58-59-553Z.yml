@@ -1,0 +1,317 @@
+- generic [active] [ref=f3e1]:
+  - generic:
+    - generic:
+      - link "주요 콘텐츠로 이동" [ref=f3e2] [cursor=pointer]
+      - link "접근성 도움말" [ref=f3e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=ko
+  - generic [ref=f3e8]:
+    - search [ref=f3e9]:
+      - generic [ref=f3e11]:
+        - link "Google 홈페이지로 이동" [ref=f3e13] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=ko&sa=X&ved=0ahUKEwj-kuHTmrOVAxUXja8BHTw9CQAQPAgI
+          - img [ref=f3e14]
+        - generic [ref=f3e21]:
+          - generic [ref=f3e22]:
+            - combobox "검색" [ref=f3e25]: aj aj
+            - generic [ref=f3e26]:
+              - button "지우기" [ref=f3e28] [cursor=pointer]:
+                - img [ref=f3e30]
+              - generic [ref=f3e33]:
+                - button "입력 도구" [ref=f3e34] [cursor=pointer]:
+                  - img [ref=f3e36]
+                - button "음성 검색" [ref=f3e38] [cursor=pointer]:
+                  - img [ref=f3e39]
+                - button "이미지로 검색" [ref=f3e41] [cursor=pointer]:
+                  - img [ref=f3e42]
+          - button "검색" [ref=f3e44] [cursor=pointer]:
+            - img [ref=f3e47]
+    - generic [ref=f3e49]:
+      - button "설정" [ref=f3e51] [cursor=pointer]:
+        - img [ref=f3e54]
+      - button "공유" [ref=f3e57] [cursor=pointer]:
+        - img [ref=f3e61]
+      - generic [ref=f3e63]:
+        - button "Google 앱" [ref=f3e65] [cursor=pointer]:
+          - img [ref=f3e66]
+        - link "로그인" [ref=f3e70] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=ko&passive=true&continue=https://www.google.com/search%3Fq%3Daj%26oq%3Daj%26gs_lcrp%3DEgZjaHJvbWUyBggAEEUYOTINCAEQABiDARixAxiABDINCAIQLhiDARixAxiABDINCAMQLhjHARjRAxiABDIHCAQQABiABDIHCAUQABiABDIHCAYQABiABDIHCAcQABiABDIJCAgQABgKGIAEMgkICRAAGAoYgATSAQcyMzRqMGo0qAIAsAIA%26sourceid%3Dchrome%26ie%3DUTF-8%26sei%3DEvBFavbOHIe0vr0P5IehgQo&ec=futura_srp_og_si_72236_p
+  - generic [ref=f3e72]:
+    - navigation [ref=f3e78]:
+      - generic [ref=f3e84]:
+        - list [ref=f3e85]:
+          - listitem [ref=f3e86]:
+            - link "AI 모드" [ref=f3e89] [cursor=pointer]:
+              - /url: /search?q=aj&sca_esv=47fdd52eba661d26&udm=50&fbs=ABfTbFUgt-aXEFkBhPo84x72c1XoLHFs6TcISYM3FayWAWWA7x3ZDrzG9CGSPZ4zI2S4lLgTjQBjLg-w7evwgS4TepviScjIPAMtEaxTh0S1yu9k4UrcQJCgXwHMeBfgxr7xNlXTcEUDkToF09krckB6n6GKq7TrIJDicJJ_biUP-dWYgjxlo7NryNB_8yyk0bJfIMAlSqBjAM1xL2it03_inC28PkXFIjcF1iDcaYhTi-yDq6iQO9Y&aep=1&ntc=1&sa=X&ved=2ahUKEwj-kuHTmrOVAxUXja8BHTw9CQAQ2J8OegQIDxAD
+              - generic [ref=f3e92]: AI 모드
+          - listitem [ref=f3e93]:
+            - link "전체" [disabled] [ref=f3e94]:
+              - generic [ref=f3e96]: 전체
+          - listitem [ref=f3e97]:
+            - link "이미지" [ref=f3e98] [cursor=pointer]:
+              - /url: /search?sca_esv=47fdd52eba661d26&udm=2&fbs=ABfTbFUgt-aXEFkBhPo84x72c1XoLHFs6TcISYM3FayWAWWA7x3ZDrzG9CGSPZ4zI2S4lLgTjQBjLg-w7evwgS4TepviScjIPAMtEaxTh0S1yu9k4UrcQJCgXwHMeBfgxr7xNlXTcEUDkToF09krckB6n6GKq7TrIJDicJJ_biUP-dWYgjxlo7NryNB_8yyk0bJfIMAlSqBjAM1xL2it03_inC28PkXFIjcF1iDcaYhTi-yDq6iQO9Y&q=aj&sa=X&ved=2ahUKEwj-kuHTmrOVAxUXja8BHTw9CQAQtKgLegQIFhAB
+              - generic [ref=f3e100]: 이미지
+          - listitem [ref=f3e101]:
+            - link "동영상" [ref=f3e102] [cursor=pointer]:
+              - /url: /search?sca_esv=47fdd52eba661d26&udm=7&fbs=ABfTbFUgt-aXEFkBhPo84x72c1XoLHFs6TcISYM3FayWAWWA7x3ZDrzG9CGSPZ4zI2S4lLgTjQBjLg-w7evwgS4TepviScjIPAMtEaxTh0S1yu9k4UrcQJCgXwHMeBfgxr7xNlXTcEUDkToF09krckB6n6GKq7TrIJDicJJ_biUP-dWYgjxlo7NryNB_8yyk0bJfIMAlSqBjAM1xL2it03_inC28PkXFIjcF1iDcaYhTi-yDq6iQO9Y&q=aj&sa=X&ved=2ahUKEwj-kuHTmrOVAxUXja8BHTw9CQAQtKgLegQIFRAB
+              - generic [ref=f3e104]: 동영상
+          - listitem [ref=f3e105]:
+            - link "뉴스" [ref=f3e106] [cursor=pointer]:
+              - /url: /search?sca_esv=47fdd52eba661d26&q=aj&tbm=nws&source=lnms&fbs=ABfTbFUgt-aXEFkBhPo84x72c1XoLHFs6TcISYM3FayWAWWA7x3ZDrzG9CGSPZ4zI2S4lLgTjQBjLg-w7evwgS4TepviScjIPAMtEaxTh0S1yu9k4UrcQJCgXwHMeBfgxr7xNlXTcEUDkToF09krckB6n6GKq7TrIJDicJJ_biUP-dWYgjxlo7NryNB_8yyk0bJfIMAlSqBjAM1xL2it03_inC28PkXFIjcF1iDcaYhTi-yDq6iQO9Y&sa=X&ved=2ahUKEwj-kuHTmrOVAxUXja8BHTw9CQAQ0pQJegQIFBAB
+              - generic [ref=f3e108]: 뉴스
+          - listitem [ref=f3e109]:
+            - link "쇼핑" [ref=f3e110] [cursor=pointer]:
+              - /url: /search?sca_esv=47fdd52eba661d26&udm=28&fbs=ABfTbFUgt-aXEFkBhPo84x72c1XoLHFs6TcISYM3FayWAWWA7x3ZDrzG9CGSPZ4zI2S4lLgTjQBjLg-w7evwgS4TepviScjIPAMtEaxTh0S1yu9k4UrcQJCgXwHMeBfgxr7xNlXTcEUDkToF09krckB6n6GKq7TrIJDicJJ_biUP-dWYgjxlo7NryNB_8yyk0bJfIMAlSqBjAM1xL2it03_inC28PkXFIjcF1iDcaYhTi-yDq6iQO9Y&q=aj&ved=1t:220175&ictx=111
+              - generic [ref=f3e112]: 쇼핑
+          - listitem [ref=f3e113]:
+            - link "짧은 동영상" [ref=f3e114] [cursor=pointer]:
+              - /url: /search?sca_esv=47fdd52eba661d26&udm=39&fbs=ABfTbFUgt-aXEFkBhPo84x72c1XoLHFs6TcISYM3FayWAWWA7x3ZDrzG9CGSPZ4zI2S4lLgTjQBjLg-w7evwgS4TepviScjIPAMtEaxTh0S1yu9k4UrcQJCgXwHMeBfgxr7xNlXTcEUDkToF09krckB6n6GKq7TrIJDicJJ_biUP-dWYgjxlo7NryNB_8yyk0bJfIMAlSqBjAM1xL2it03_inC28PkXFIjcF1iDcaYhTi-yDq6iQO9Y&q=aj&sa=X&ved=2ahUKEwj-kuHTmrOVAxUXja8BHTw9CQAQs6gLegQIERAB
+              - generic [ref=f3e116]: 짧은 동영상
+          - listitem [ref=f3e117]:
+            - button "필터 더보기" [ref=f3e118] [cursor=pointer]:
+              - generic "필터 더보기" [ref=f3e119]:
+                - generic [ref=f3e120]:
+                  - generic [ref=f3e121]: 더보기
+                  - img [ref=f3e123]
+        - button "도구" [ref=f3e126] [cursor=pointer]:
+          - generic [ref=f3e128]:
+            - generic [ref=f3e129]: 도구
+            - img [ref=f3e131]
+    - heading "검색결과" [level=1] [ref=f3e133]
+    - main [ref=f3e139]:
+      - generic [ref=f3e143]:
+        - generic [ref=f3e148]:
+          - generic [ref=f3e149]:
+            - heading "번역 결과" [level=2] [ref=f3e150]
+            - generic [ref=f3e152]:
+              - generic [ref=f3e153]:
+                - button "영어, 출발어 선택" [ref=f3e156] [cursor=pointer]:
+                  - generic [ref=f3e157]: 영어
+                  - img [ref=f3e159]
+                - button "언어 전환" [ref=f3e161] [cursor=pointer]:
+                  - generic "언어 전환" [ref=f3e162]:
+                    - img [ref=f3e163]
+                - button "텍스트를 한국어로 번역" [ref=f3e166] [cursor=pointer]:
+                  - text: 한국어
+                  - img [ref=f3e168]
+              - generic [ref=f3e170]:
+                - generic [ref=f3e171]:
+                  - 'generic "Source Text: aj" [ref=f3e173]':
+                    - textbox "입력, 말하기 또는 사진 촬영" [ref=f3e174]: aj
+                  - button "원문 텍스트 삭제" [ref=f3e175] [cursor=pointer]:
+                    - generic "출발 텍스트 삭제" [ref=f3e176]:
+                      - img [ref=f3e177]
+                - generic [ref=f3e181]:
+                  - 'generic "번역된 텍스트: 에이" [ref=f3e183]': 에이
+                  - generic [ref=f3e185]: ei
+                  - button "번역된 텍스트 복사" [ref=f3e188] [cursor=pointer]:
+                    - img [ref=f3e190]
+          - generic [ref=f3e197]:
+            - link "Google 번역에서 열기" [ref=f3e198] [cursor=pointer]:
+              - /url: https://translate.google.com/?gs_lcrp=EgZjaHJvbWUyBggAEEUYOTINCAEQABiDARixAxiABDINCAIQLhiDARixAxiABDINCAMQLhjHARjRAxiABDIHCAQQABiABDIHCAUQABiABDIHCAYQABiABDIHCAcQABiABDIJCAgQABgKGIAEMgkICRAAGAoYgATSAQcyMzRqMGo0qAIAsAIA&um=1&ie=UTF-8&hl=ko&client=tw-ob#en/ko/aj
+            - generic [ref=f3e199]: •
+            - button "의견" [ref=f3e201] [cursor=pointer]:
+              - generic [ref=f3e203]: 의견
+        - generic [ref=f3e206]:
+          - heading "사이트링크가 있는 웹 검색결과" [level=2] [ref=f3e207]
+          - generic [ref=f3e208]:
+            - generic [ref=f3e212]:
+              - generic [ref=f3e214]:
+                - link "AJ네트웍스 AJ네트웍스 https://ajnetworks.co.kr" [ref=f3e216] [cursor=pointer]:
+                  - /url: https://ajnetworks.co.kr/
+                  - heading "AJ네트웍스" [level=3] [ref=f3e217]
+                  - generic [ref=f3e223]:
+                    - generic [ref=f3e225]: AJ네트웍스
+                    - generic [ref=f3e227]: https://ajnetworks.co.kr
+                - button "검색결과에 관한 정보" [ref=f3e230] [cursor=pointer]:
+                  - img [ref=f3e233]
+              - generic [ref=f3e236]: 코스피상장 국내 최대 B2B렌탈 전문기업, 물류 및 산업 장비, IT솔루션 등 구매, 유통, 자산운영, 처분까지 통합 렌탈 서비스 플랫폼 제공.
+            - group "방문 기록 기반 맞춤형 추천" [ref=f3e237]:
+              - rowgroup [ref=f3e238]:
+                - row "그룹소개 코스피상장 국내 최대 B2B렌탈 전문기업, 물류 및 산업 장비, IT솔루 ..." [ref=f3e239]:
+                  - cell "그룹소개 코스피상장 국내 최대 B2B렌탈 전문기업, 물류 및 산업 장비, IT솔루 ..." [ref=f3e240]:
+                    - generic [ref=f3e246]:
+                      - heading "그룹소개" [level=3] [ref=f3e247]:
+                        - link "그룹소개" [ref=f3e248] [cursor=pointer]:
+                          - /url: https://ajnetworks.co.kr/Company/Group
+                          - text: 그룹소개
+                      - generic [ref=f3e251]: 코스피상장 국내 최대 B2B렌탈 전문기업, 물류 및 산업 장비, IT솔루 ...
+                - row "제품안내 코스피상장 국내 최대 B2B렌탈 전문기업, 물류 및 산업 장비, IT솔루 ..." [ref=f3e252]:
+                  - cell "제품안내 코스피상장 국내 최대 B2B렌탈 전문기업, 물류 및 산업 장비, IT솔루 ..." [ref=f3e253]:
+                    - generic [ref=f3e259]:
+                      - heading "제품안내" [level=3] [ref=f3e260]:
+                        - link "제품안내" [ref=f3e261] [cursor=pointer]:
+                          - /url: https://ajnetworks.co.kr/Product
+                          - text: 제품안내
+                      - generic [ref=f3e264]: 코스피상장 국내 최대 B2B렌탈 전문기업, 물류 및 산업 장비, IT솔루 ...
+                - row "ajnetworks.co.kr 검색결과 더보기 »" [ref=f3e266]:
+                  - cell "ajnetworks.co.kr 검색결과 더보기 »" [ref=f3e267]:
+                    - link "ajnetworks.co.kr 검색결과 더보기 »" [ref=f3e269] [cursor=pointer]:
+                      - /url: /search?q=aj+site:ajnetworks.co.kr&sca_esv=47fdd52eba661d26&sa=X&ved=2ahUKEwj-kuHTmrOVAxUXja8BHTw9CQAQrAN6BAgiEAE
+        - generic [ref=f3e272]:
+          - heading "웹 검색결과" [level=2] [ref=f3e273]
+          - generic [ref=f3e274]:
+            - generic [ref=f3e277]:
+              - link "AJ 나무위키 https://namu.wiki › AJ" [ref=f3e279] [cursor=pointer]:
+                - /url: https://namu.wiki/w/AJ
+                - heading "AJ" [level=3] [ref=f3e280]
+                - generic [ref=f3e286]:
+                  - generic [ref=f3e288]: 나무위키
+                  - generic [ref=f3e290]: https://namu.wiki › AJ
+              - button "검색결과에 관한 정보" [ref=f3e293] [cursor=pointer]:
+                - img [ref=f3e296]
+            - generic [ref=f3e299]:
+              - generic [ref=f3e300]: 2026. 1. 21. —
+              - generic [ref=f3e301]:
+                - text: 1. 개요[편집].
+                - emphasis [ref=f3e302]: 주로 고유명사로 쓰이는 약자
+                - text: 이며, 크게 사람 이름이나 기업 이름(아래 기술됨)으로 쓰이고 있다. 아랍계 방송국인 알자리라 또한 약칭이 ...
+        - generic [ref=f3e306]:
+          - generic [ref=f3e309]:
+            - link "에이제이(AJ) 벅스 https://music.bugs.co.kr › artist" [ref=f3e311] [cursor=pointer]:
+              - /url: https://music.bugs.co.kr/artist/80055001?wl_ref=list_ar_01_ar
+              - heading "에이제이(AJ)" [level=3] [ref=f3e312]
+              - generic [ref=f3e318]:
+                - generic [ref=f3e320]: 벅스
+                - generic [ref=f3e322]: https://music.bugs.co.kr › artist
+            - button "검색결과에 관한 정보" [ref=f3e325] [cursor=pointer]:
+              - img [ref=f3e328]
+          - generic [ref=f3e332]:
+            - emphasis [ref=f3e333]: 아티스트 정보
+            - text: . 유형, 솔로 (남성). 데뷔, 2009. 국적, 대한민국. 장르, 랩/힙합. 인기곡 듣기 라디오 듣기. 좋아140. 좋아를 눌러서 새 소식을 받아보세요! 한마디.
+        - generic [ref=f3e337]:
+          - generic [ref=f3e340]:
+            - link "AJ 채용 | 채용사이트 AJ 채용 https://ajnet.recruiter.co.kr › career" [ref=f3e342] [cursor=pointer]:
+              - /url: https://ajnet.recruiter.co.kr/career/home
+              - heading "AJ 채용 | 채용사이트" [level=3] [ref=f3e343]
+              - generic [ref=f3e349]:
+                - generic [ref=f3e351]: AJ 채용
+                - generic [ref=f3e353]: https://ajnet.recruiter.co.kr › career
+            - button "검색결과에 관한 정보" [ref=f3e356] [cursor=pointer]:
+              - img [ref=f3e359]
+          - generic [ref=f3e363]:
+            - text: 가슴뛰는
+            - emphasis [ref=f3e364]: 행복기업 AJ
+            - text: 단순하고 정직하게, 따뜻하고 재미있게, AJ의 마음입니다.
+        - generic [ref=f3e368]:
+          - generic [ref=f3e371]:
+            - link "AJ ajcc.co.kr https://www.ajcc.co.kr" [ref=f3e373] [cursor=pointer]:
+              - /url: https://www.ajcc.co.kr/
+              - heading "AJ" [level=3] [ref=f3e374]
+              - generic [ref=f3e380]:
+                - generic [ref=f3e382]: ajcc.co.kr
+                - generic [ref=f3e384]: https://www.ajcc.co.kr
+            - button "검색결과에 관한 정보" [ref=f3e387] [cursor=pointer]:
+              - img [ref=f3e390]
+          - generic [ref=f3e394]:
+            - emphasis [ref=f3e395]: 제품 기획부터 생산까지 생산 프로세스의 토탈 솔루션을 제공하는 협업 파트너
+            - text: "입니다. 화살표 · R&D Center: 물티슈부터 위생용품까지 처방, 원재료에 대한"
+        - generic [ref=f3e399]:
+          - generic [ref=f3e402]:
+            - link "AJ장학재단 AJ렌터카 https://www.ajnet.kr › aj-scholarship-foundation" [ref=f3e404] [cursor=pointer]:
+              - /url: https://www.ajnet.kr/aj-scholarship-foundation
+              - heading "AJ장학재단" [level=3] [ref=f3e405]
+              - generic [ref=f3e411]:
+                - generic [ref=f3e413]: AJ렌터카
+                - generic [ref=f3e415]: https://www.ajnet.kr › aj-scholarship-foundation
+            - button "검색결과에 관한 정보" [ref=f3e418] [cursor=pointer]:
+              - img [ref=f3e421]
+          - generic [ref=f3e425]:
+            - emphasis [ref=f3e426]: AJ 장학재단의 모든 지원사업은 '장학금 지원'과 '인성 및 진로 멘토링'을 통합하여 진행
+            - text: 합니다. 이에 AJ 장학재단의 모든 장학생(꿈키움, 예체능)은 AJ 그룹 임직원과 ...
+        - generic [ref=f3e430]:
+          - generic [ref=f3e433]:
+            - link "AJ네트웍스 주가 📈 - 실시간 차트 · 주가 전망 · 투자정보 알파스퀘어 https://alphasquare.co.kr › 홈 › 종목요약" [ref=f3e435] [cursor=pointer]:
+              - /url: https://alphasquare.co.kr/home/stock-summary?code=095570
+              - heading "AJ네트웍스 주가 📈 - 실시간 차트 · 주가 전망 · 투자정보" [level=3] [ref=f3e436]
+              - generic [ref=f3e442]:
+                - generic [ref=f3e444]: 알파스퀘어
+                - generic [ref=f3e446]: https://alphasquare.co.kr › 홈 › 종목요약
+            - button "검색결과에 관한 정보" [ref=f3e449] [cursor=pointer]:
+              - img [ref=f3e452]
+          - generic [ref=f3e456]:
+            - text: 실시간 AJ네트웍스(095570) 주가를 광고 없는 깔끔한 화면에서 확인해보세요!
+            - emphasis [ref=f3e457]: 현재 주가는 4015원
+            - text: 입니다. 실시간 차트, 최신 뉴스, AI 분석 및 더 많은 정보를 알파 ...
+        - generic [ref=f3e461]:
+          - generic [ref=f3e464]:
+            - link "AJ그룹 나무위키 https://namu.wiki › AJ그룹" [ref=f3e466] [cursor=pointer]:
+              - /url: https://namu.wiki/w/AJ%EA%B7%B8%EB%A3%B9
+              - heading "AJ그룹" [level=3] [ref=f3e467]
+              - generic [ref=f3e473]:
+                - generic [ref=f3e475]: 나무위키
+                - generic [ref=f3e477]: https://namu.wiki › AJ그룹
+            - button "검색결과에 관한 정보" [ref=f3e480] [cursor=pointer]:
+              - img [ref=f3e483]
+          - generic [ref=f3e487]:
+            - emphasis [ref=f3e488]: 대한민국의 기업 집단
+            - text: . 1960년에 설립된 아주산업을 전신으로 하고 있으며, 2007년에 아주 그룹에서 계열분리, 2010년에 사명을 AJ로 변경하여 현재에 이른다.
+        - generic [ref=f3e492]:
+          - generic [ref=f3e495]:
+            - 'link "주식회사 하이파킹: Home 주식회사 하이파킹 https://mobile.ajpark.co.kr" [ref=f3e497] [cursor=pointer]':
+              - /url: https://mobile.ajpark.co.kr/home.do
+              - 'heading "주식회사 하이파킹: Home" [level=3] [ref=f3e498]'
+              - generic [ref=f3e504]:
+                - generic [ref=f3e506]: 주식회사 하이파킹
+                - generic [ref=f3e508]: https://mobile.ajpark.co.kr
+            - button "검색결과에 관한 정보" [ref=f3e511] [cursor=pointer]:
+              - img [ref=f3e514]
+          - generic [ref=f3e518]:
+            - emphasis [ref=f3e519]: AJ
+            - text: 파크 · 스마트 주차관제 시스템. 더 스마트하게, 더 세련되게, 더 견고하게. 하이그린파킹의 주차관제시스템은 · 주차장 개발 및 운영. 주차장 개발 및 운영 컨설팅을 통한
+      - navigation [ref=f3e522]:
+        - heading "페이지 탐색" [level=1] [ref=f3e523]
+        - text: "1"
+        - link "Page 2" [ref=f3e526] [cursor=pointer]:
+          - /url: /search?q=aj&sca_esv=47fdd52eba661d26&ei=EvBFav7BJpeavr0PvPok&start=10&sa=N&sstk=AU9db-C9TEaE_FmDPqO6Q8XFQlfNaJMvYFrBwIMiOlGZa9OugxSH7ES5Tn4mrhMYGLLl_5zsUvC7eoe59T00my0LyyGth_ucEvbP_A&ved=2ahUKEwj-kuHTmrOVAxUXja8BHTw9CQAQ8tMDegQIOBAE
+          - text: "2"
+        - link "Page 3" [ref=f3e528] [cursor=pointer]:
+          - /url: /search?q=aj&sca_esv=47fdd52eba661d26&ei=EvBFav7BJpeavr0PvPok&start=20&sa=N&sstk=AU9db-C9TEaE_FmDPqO6Q8XFQlfNaJMvYFrBwIMiOlGZa9OugxSH7ES5Tn4mrhMYGLLl_5zsUvC7eoe59T00my0LyyGth_ucEvbP_A&ved=2ahUKEwj-kuHTmrOVAxUXja8BHTw9CQAQ8tMDegQIOBAG
+          - text: "3"
+        - link "Page 4" [ref=f3e530] [cursor=pointer]:
+          - /url: /search?q=aj&sca_esv=47fdd52eba661d26&ei=EvBFav7BJpeavr0PvPok&start=30&sa=N&sstk=AU9db-C9TEaE_FmDPqO6Q8XFQlfNaJMvYFrBwIMiOlGZa9OugxSH7ES5Tn4mrhMYGLLl_5zsUvC7eoe59T00my0LyyGth_ucEvbP_A&ved=2ahUKEwj-kuHTmrOVAxUXja8BHTw9CQAQ8tMDegQIOBAI
+          - text: "4"
+        - link "Page 5" [ref=f3e532] [cursor=pointer]:
+          - /url: /search?q=aj&sca_esv=47fdd52eba661d26&ei=EvBFav7BJpeavr0PvPok&start=40&sa=N&sstk=AU9db-C9TEaE_FmDPqO6Q8XFQlfNaJMvYFrBwIMiOlGZa9OugxSH7ES5Tn4mrhMYGLLl_5zsUvC7eoe59T00my0LyyGth_ucEvbP_A&ved=2ahUKEwj-kuHTmrOVAxUXja8BHTw9CQAQ8tMDegQIOBAK
+          - text: "5"
+        - link "Page 6" [ref=f3e534] [cursor=pointer]:
+          - /url: /search?q=aj&sca_esv=47fdd52eba661d26&ei=EvBFav7BJpeavr0PvPok&start=50&sa=N&sstk=AU9db-C9TEaE_FmDPqO6Q8XFQlfNaJMvYFrBwIMiOlGZa9OugxSH7ES5Tn4mrhMYGLLl_5zsUvC7eoe59T00my0LyyGth_ucEvbP_A&ved=2ahUKEwj-kuHTmrOVAxUXja8BHTw9CQAQ8tMDegQIOBAM
+          - text: "6"
+        - link "Page 7" [ref=f3e536] [cursor=pointer]:
+          - /url: /search?q=aj&sca_esv=47fdd52eba661d26&ei=EvBFav7BJpeavr0PvPok&start=60&sa=N&sstk=AU9db-C9TEaE_FmDPqO6Q8XFQlfNaJMvYFrBwIMiOlGZa9OugxSH7ES5Tn4mrhMYGLLl_5zsUvC7eoe59T00my0LyyGth_ucEvbP_A&ved=2ahUKEwj-kuHTmrOVAxUXja8BHTw9CQAQ8tMDegQIOBAO
+          - text: "7"
+        - link "Page 8" [ref=f3e538] [cursor=pointer]:
+          - /url: /search?q=aj&sca_esv=47fdd52eba661d26&ei=EvBFav7BJpeavr0PvPok&start=70&sa=N&sstk=AU9db-C9TEaE_FmDPqO6Q8XFQlfNaJMvYFrBwIMiOlGZa9OugxSH7ES5Tn4mrhMYGLLl_5zsUvC7eoe59T00my0LyyGth_ucEvbP_A&ved=2ahUKEwj-kuHTmrOVAxUXja8BHTw9CQAQ8tMDegQIOBAQ
+          - text: "8"
+        - link "Page 9" [ref=f3e540] [cursor=pointer]:
+          - /url: /search?q=aj&sca_esv=47fdd52eba661d26&ei=EvBFav7BJpeavr0PvPok&start=80&sa=N&sstk=AU9db-C9TEaE_FmDPqO6Q8XFQlfNaJMvYFrBwIMiOlGZa9OugxSH7ES5Tn4mrhMYGLLl_5zsUvC7eoe59T00my0LyyGth_ucEvbP_A&ved=2ahUKEwj-kuHTmrOVAxUXja8BHTw9CQAQ8tMDegQIOBAS
+          - text: "9"
+        - link "Page 10" [ref=f3e542] [cursor=pointer]:
+          - /url: /search?q=aj&sca_esv=47fdd52eba661d26&ei=EvBFav7BJpeavr0PvPok&start=90&sa=N&sstk=AU9db-C9TEaE_FmDPqO6Q8XFQlfNaJMvYFrBwIMiOlGZa9OugxSH7ES5Tn4mrhMYGLLl_5zsUvC7eoe59T00my0LyyGth_ucEvbP_A&ved=2ahUKEwj-kuHTmrOVAxUXja8BHTw9CQAQ8tMDegQIOBAU
+          - text: "10"
+        - heading "다음" [level=2] [ref=f3e544]:
+          - link "다음" [ref=f3e545] [cursor=pointer]:
+            - /url: /search?q=aj&sca_esv=47fdd52eba661d26&ei=EvBFav7BJpeavr0PvPok&start=10&sa=N&sstk=AU9db-C9TEaE_FmDPqO6Q8XFQlfNaJMvYFrBwIMiOlGZa9OugxSH7ES5Tn4mrhMYGLLl_5zsUvC7eoe59T00my0LyyGth_ucEvbP_A&ved=2ahUKEwj-kuHTmrOVAxUXja8BHTw9CQAQ8NMDegQIOBAW
+            - generic [ref=f3e547]: 다음
+      - navigation
+    - contentinfo [ref=f3e548]:
+      - heading "바닥글 링크" [level=1] [ref=f3e549]
+      - generic [ref=f3e553]:
+        - generic [ref=f3e555]:
+          - text: 대한민국
+          - generic [ref=f3e557]:
+            - button "북원로 강원특별자치도 원주시 흥업면 - IP 주소 기반" [ref=f3e559] [cursor=pointer]:
+              - generic [ref=f3e560]: 북원로 강원특별자치도 원주시 흥업면
+              - generic [ref=f3e562]:
+                - text: "-"
+                - generic [ref=f3e563]: IP 주소 기반
+            - text: "-"
+            - button "위치 업데이트" [ref=f3e565] [cursor=pointer]: 위치 업데이트
+        - generic [ref=f3e568]:
+          - link "도움말" [ref=f3e569] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=ko&fg=1
+          - link "의견 보내기" [ref=f3e570] [cursor=pointer]:
+            - /url: "#"
+          - link "개인정보처리방침" [ref=f3e571] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=ko&fg=1
+          - link "약관" [ref=f3e572] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=ko&fg=1

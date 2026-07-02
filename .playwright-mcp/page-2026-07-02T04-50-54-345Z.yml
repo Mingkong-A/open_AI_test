@@ -1,0 +1,847 @@
+- generic [active] [ref=f2e1]:
+  - generic:
+    - link "메뉴 영역으로 바로가기" [ref=f2e2] [cursor=pointer]:
+      - /url: "#lnb"
+      - generic [ref=f2e3]: 메뉴 영역으로 바로가기
+    - link "본문 영역으로 바로가기" [ref=f2e4] [cursor=pointer]:
+      - /url: "#content"
+      - generic [ref=f2e5]: 본문 영역으로 바로가기
+  - generic [ref=f2e6]:
+    - generic [ref=f2e8]:
+      - generic [ref=f2e11]:
+        - heading "NAVER" [level=1] [ref=f2e12]:
+          - link "NAVER" [ref=f2e13] [cursor=pointer]:
+            - /url: https://www.naver.com
+            - generic [ref=f2e14]: NAVER
+        - search [ref=f2e15]:
+          - group "검색" [ref=f2e16]:
+            - combobox "검색어를 입력해 주세요." [ref=f2e18]: 핏타민
+            - button "한글 입력기" [ref=f2e20] [cursor=pointer]:
+              - generic [ref=f2e21]: 한글 입력기
+            - button "검색" [ref=f2e22] [cursor=pointer]:
+              - generic [ref=f2e23]: 검색
+      - generic [ref=f2e24]:
+        - generic [ref=f2e26]:
+          - generic [ref=f2e27]:
+            - tab "AI new" [ref=f2e29] [cursor=pointer]:
+              - text: AI
+              - generic [ref=f2e31]: new
+            - tab "이미지" [ref=f2e33] [cursor=pointer]
+            - tab "블로그" [ref=f2e35] [cursor=pointer]
+            - tab "클립" [ref=f2e37] [cursor=pointer]
+            - tab "카페" [ref=f2e39] [cursor=pointer]
+            - tab "지식iN" [ref=f2e41] [cursor=pointer]
+            - tab "동영상" [ref=f2e43] [cursor=pointer]
+            - tab "쇼핑" [ref=f2e45] [cursor=pointer]
+            - tab "뉴스" [ref=f2e47] [cursor=pointer]
+            - tab "어학사전" [ref=f2e49] [cursor=pointer]
+          - button "더보기" [ref=f2e51] [cursor=pointer]:
+            - generic [ref=f2e52]: 더보기
+        - list [ref=f2e54]:
+          - listitem [ref=f2e55]:
+            - button "공유" [ref=f2e56] [cursor=pointer]
+    - main [ref=f2e57]:
+      - generic [ref=f2e58]:
+        - heading "핏타민 검색 결과" [level=1] [ref=f2e59]
+        - generic [ref=f2e60]:
+          - generic [ref=f2e64]:
+            - generic [ref=f2e65]:
+              - generic [ref=f2e66]:
+                - heading "핏타민 관련 광고" [level=2] [ref=f2e67]:
+                  - generic [ref=f2e68]: 핏타민
+                  - generic [ref=f2e69]: 관련 광고
+                - button "이 광고가 표시된 이유" [ref=f2e70] [cursor=pointer]:
+                  - generic [ref=f2e71]: 이 광고가 표시된 이유
+              - link "등록 안내" [ref=f2e73] [cursor=pointer]:
+                - /url: //saedu.naver.com/adbiz/searchad/clickChoice.naver
+            - generic [ref=f2e74]:
+              - list [ref=f2e75]:
+                - listitem [ref=f2e76]:
+                  - link "링크이미지" [ref=f2e77] [cursor=pointer]:
+                    - /url: https://ader.naver.com/v1/X-F4s1o5Da_GDvsgn-Mbi8qPTwJlKlNPnZCFT5AEXdioG8zlwmqoEPFoi-wGV1hCD9yVMoB23sT7jfF_SRhC3WhwzobKsriY6Y83U4t6SK_COKtuFVOgBx-Vdodprev4vxElqw1EiXwcetiYrk5H00rJzTy4uwHt8M4ROtRANKX-mn3OVHhQ1MeytezoFpcNz45q0E7lbDFHDHQRePfMKutJPG9xsPNcqZIV464InPjc8lxc9XtNa9eQnfhux5CiSylenfObVxkayj6M6OkW0-_XPj6W9Db4WJDvdEWXEhtRSpSWvSdW6fkuBFcPLgWxNFd4PF9nzNzLDhMxvHwwXVkZDFJqnDMK03PLs94ehH35EUH9Ojec6hq9cz5FNGYHUdUq5Vd2QsWNZ9sq2XdvRTUnLuiuqw_-COqNQANKFf8Tf5qYJG8OAYO8vwk_NcW4fdApiWjrY8vnO-yKgXbA3UZLkwgPvYHgLB0eB4AXsgZKMYFtOWwb1WYpFiXBgPkw?c=naver.search.pc.plsearch&t=0
+                    - img "링크이미지" [ref=f2e78]
+                  - generic [ref=f2e79]:
+                    - generic [ref=f2e80]:
+                      - generic [ref=f2e81]:
+                        - link "favicon" [ref=f2e82] [cursor=pointer]:
+                          - /url: https://ader.naver.com/v1/4hdEkCe9GqzfRSUxSiF9mdsfrQg6cH15chg52jSTZl-_lNkhjgUJfPQhagtQILSibPnbte7G3DmqUhbXG05WnaOpCQhANaj9irXPwDF5Tx-8VmIJeYPqVFwqaeTVYA_0Ym3HXAZa1Wz7LC_TlD-kw1oKQvtpGLYquZHQO-e_SfFuf2CrzyIylqksvyRoh-54IhmFWeXHotvjsTVCw6RV9OfMTBi7q5m1tR3gBdUvTgGjBY2LJDm0__-X4XX844LFA1ZIIhGqgUr6SmVaiYEBszGQafX8DzONjBg4fqkBe8gNozi6q5e04T_k2LZUskFCTFVe0nuBedmrNLbRcIzhDREbgdLgNLZ2amYKck4kJStvAioTy5x-MQQRoRTYgQY0cU272sFUdWnfWNqsr4jYvpiqBO_UN6yuETO_jvur9X0ezQCwmtj-pOUIMw1R8KNsxDy0EPINfS36Zv-9Qx7I2r4bCici01sPgvN-yg_Ut4pGJciB5wtpx2I-egD3oDmB?c=naver.search.pc.plsearch&t=0
+                          - img "favicon" [ref=f2e83]
+                        - img "광고" [ref=f2e84]:
+                          - img [ref=f2e85]
+                        - link "핏타민" [ref=f2e88] [cursor=pointer]:
+                          - /url: https://ader.naver.com/v1/4hdEkCe9GqzfRSUxSiF9mdsfrQg6cH15chg52jSTZl-_lNkhjgUJfPQhagtQILSibPnbte7G3DmqUhbXG05WnaOpCQhANaj9irXPwDF5Tx-8VmIJeYPqVFwqaeTVYA_0Ym3HXAZa1Wz7LC_TlD-kw1oKQvtpGLYquZHQO-e_SfFuf2CrzyIylqksvyRoh-54IhmFWeXHotvjsTVCw6RV9OfMTBi7q5m1tR3gBdUvTgGjBY2LJDm0__-X4XX844LFA1ZIIhGqgUr6SmVaiYEBszGQafX8DzONjBg4fqkBe8gNozi6q5e04T_k2LZUskFCTFVe0nuBedmrNLbRcIzhDREbgdLgNLZ2amYKck4kJStvAioTy5x-MQQRoRTYgQY0cU272sFUdWnfWNqsr4jYvpiqBO_UN6yuETO_jvur9X0ezQCwmtj-pOUIMw1R8KNsxDy0EPINfS36Zv-9Qx7I2r4bCici01sPgvN-yg_Ut4pGJciB5wtpx2I-egD3oDmB?c=naver.search.pc.plsearch&t=0
+                        - link "fitamin.kr/" [ref=f2e90] [cursor=pointer]:
+                          - /url: https://ader.naver.com/v1/4hdEkCe9GqzfRSUxSiF9mdsfrQg6cH15chg52jSTZl-_lNkhjgUJfPQhagtQILSibPnbte7G3DmqUhbXG05WnaOpCQhANaj9irXPwDF5Tx-8VmIJeYPqVFwqaeTVYA_0Ym3HXAZa1Wz7LC_TlD-kw1oKQvtpGLYquZHQO-e_SfFuf2CrzyIylqksvyRoh-54IhmFWeXHotvjsTVCw6RV9OfMTBi7q5m1tR3gBdUvTgGjBY2LJDm0__-X4XX844LFA1ZIIhGqgUr6SmVaiYEBszGQafX8DzONjBg4fqkBe8gNozi6q5e04T_k2LZUskFCTFVe0nuBedmrNLbRcIzhDREbgdLgNLZ2amYKck4kJStvAioTy5x-MQQRoRTYgQY0cU272sFUdWnfWNqsr4jYvpiqBO_UN6yuETO_jvur9X0ezQCwmtj-pOUIMw1R8KNsxDy0EPINfS36Zv-9Qx7I2r4bCici01sPgvN-yg_Ut4pGJciB5wtpx2I-egD3oDmB?c=naver.search.pc.plsearch&t=0
+                      - link "핏타민 개인 맞춤 영양제 약사 상담 무료" [ref=f2e91] [cursor=pointer]:
+                        - /url: https://ader.naver.com/v1/4hdEkCe9GqzfRSUxSiF9mdsfrQg6cH15chg52jSTZl-_lNkhjgUJfPQhagtQILSibPnbte7G3DmqUhbXG05WnaOpCQhANaj9irXPwDF5Tx-8VmIJeYPqVFwqaeTVYA_0Ym3HXAZa1Wz7LC_TlD-kw1oKQvtpGLYquZHQO-e_SfFuf2CrzyIylqksvyRoh-54IhmFWeXHotvjsTVCw6RV9OfMTBi7q5m1tR3gBdUvTgGjBY2LJDm0__-X4XX844LFA1ZIIhGqgUr6SmVaiYEBszGQafX8DzONjBg4fqkBe8gNozi6q5e04T_k2LZUskFCTFVe0nuBedmrNLbRcIzhDREbgdLgNLZ2amYKck4kJStvAioTy5x-MQQRoRTYgQY0cU272sFUdWnfWNqsr4jYvpiqBO_UN6yuETO_jvur9X0ezQCwmtj-pOUIMw1R8KNsxDy0EPINfS36Zv-9Qx7I2r4bCici01sPgvN-yg_Ut4pGJciB5wtpx2I-egD3oDmB?c=naver.search.pc.plsearch&t=0
+                        - generic [ref=f2e92]:
+                          - strong [ref=f2e93]: 핏타민
+                          - text: 개인 맞춤 영양제
+                        - text: 약사 상담 무료
+                    - link "맞춤 설계 서비스로 나에게 꼭 필요한 영양제를 알아 보세요" [ref=f2e96] [cursor=pointer]:
+                      - /url: https://ader.naver.com/v1/4hdEkCe9GqzfRSUxSiF9mdsfrQg6cH15chg52jSTZl-_lNkhjgUJfPQhagtQILSibPnbte7G3DmqUhbXG05WnaOpCQhANaj9irXPwDF5Tx-8VmIJeYPqVFwqaeTVYA_0Ym3HXAZa1Wz7LC_TlD-kw1oKQvtpGLYquZHQO-e_SfFuf2CrzyIylqksvyRoh-54IhmFWeXHotvjsTVCw6RV9OfMTBi7q5m1tR3gBdUvTgGjBY2LJDm0__-X4XX844LFA1ZIIhGqgUr6SmVaiYEBszGQafX8DzONjBg4fqkBe8gNozi6q5e04T_k2LZUskFCTFVe0nuBedmrNLbRcIzhDREbgdLgNLZ2amYKck4kJStvAioTy5x-MQQRoRTYgQY0cU272sFUdWnfWNqsr4jYvpiqBO_UN6yuETO_jvur9X0ezQCwmtj-pOUIMw1R8KNsxDy0EPINfS36Zv-9Qx7I2r4bCici01sPgvN-yg_Ut4pGJciB5wtpx2I-egD3oDmB?c=naver.search.pc.plsearch&t=0
+                    - list [ref=f2e97]:
+                      - listitem [ref=f2e98]:
+                        - link "전제품 할인" [ref=f2e99] [cursor=pointer]:
+                          - /url: https://ader.naver.com/v1/pxNbk6pI4c6FPHN9l1_TMXwbNXYp1EcsTEU8G-it7_zzWbtl_BVMwcILkZmHz7x5qKZ71QF91bwKxMgphEYfCxVj2OwmGFu656STSjkjGLhYUEJV6RfYR0fM6457cRKvGatGCC6k3PoH53I_NfmLJzP9ioI7mv1e-Irl-S5S51mG40aAcRrDg5pSWNsYlY_KIxgiqdR7PrT6dWa9tO7d3GuUt6h5byxcISJ2SvutE3bXo0i68w6DlcR6dfcXbbI5mXvo1CXrPkSoHnNncLwUF_dQU9pmZQqbSuXTnNc8sP1XHSwM4yyk920aLmfHq7-wfDTR4gFNW18k5QSgphOWI_pcNWoDkkNX24mrT6oBUn4bDGr4P4wOGlqSSRd6dpO-8geSRWIs35jDQBV5cfMv7yGkTwWk7rxNfjbErY7f2yMudpUD4j6U9Isz21Vyc4o8WbBataowiqXsAvKoP8N9UkTd2dtSmjkYtbmr6tdq7z1A40oGR5dPMdVuSoduSbwv?c=naver.search.pc.plsearch&t=0
+                      - listitem [ref=f2e100]:
+                        - link "건강검진분석" [ref=f2e101] [cursor=pointer]:
+                          - /url: https://ader.naver.com/v1/49l5BGK0FecXNdYyszLDqdvZgBd87dyrTR5_LUORBgHdHaSNHw2cAb3Gri1ymbuenoZa02S8pYPugesLI1dyOLaaLZRBXksiHqxswMBVydhpmnGzNKq4US2w7gmNwDF664W0Sdt3923o7JhORrqV1B5xuebl56tg6955G1pkj9VAdIPeLn9duCjCPANmtQVNuM0NN5_IEbKNs-ZhBGuVYqgnZGOJRsgHb4tTWYprTgZzFYAM9OqQh-apuMZVwNcUIYEU186KxMfjM2Nym1p43Vx9uuaAOEDMKbB5zPzbgiPoPmxE9QbAo_ZQ-HHvRae2rwAJ2oooCy-yl0vURbvkzEvwRUMJ8GfOUNBjK0tKYw0rZDBYpOgQD0vtrx24PVAEI9Cmlv8hZGlCmf8FDbABCuFNl0GBjJebdyabzoaMKjz5ByEF0cJ0vkxgo5w6Dc2H?c=naver.search.pc.plsearch&t=0
+                      - listitem [ref=f2e102]:
+                        - link "핏타민더현대" [ref=f2e103] [cursor=pointer]:
+                          - /url: https://ader.naver.com/v1/KFlbmKSGrMNnSEpfg4MMApoRX1B0G9pdZp_pa0F5cOOaDk67d--s6QzMCdhV_P8eo1XfcoCk-o0yo_qFrdxoUIVXRvZtUXKPuVSqfTfCQ1eQanQSs6yvQZeYFw1xnYNywhDkRGvModBqEORCfafiwf4SEZd19HA_XL-wNd3Ag_z5Pdi9RfqKEXHzPu2bIbCzXsE_p_4Ruro9o8yZmM1YFWpOcqkv_9lWVhTBla4oSV7Qbr7WeH4Vjn9DCoM3nlyh0uHTEZZ3TUFYLQh9b57kcuyCNNvo_CsSgvnGdRcuGip8ve6nR72zFPnFH4Ix3YHCUP8hbW9s082q730OpdZwQR7c55krtpu5X36WoUfNo0Jr_vlwWsp6gdHtnOBREPzB5aJfLYMfsmOhWxrOGnIfpryLn26jb8lcwZ2QvIlSZL0DXWesvVWKwMJyURnUSZM0Oq4E-eS555UjHXWyjI_TUfhKCJE180OY-9Q0NCekKQ8mycqZHE_ybveOBQol0I0H?c=naver.search.pc.plsearch&t=0
+                      - listitem [ref=f2e104]:
+                        - link "핏타민이지팩" [ref=f2e105] [cursor=pointer]:
+                          - /url: https://ader.naver.com/v1/MZvmzODNTrxAYH5jJhZWXRPVtJl-eBb4KwAaqoXCzILSjk6YCQTRrrn2uWmWH6sbRiDM4g8UFJru55RdAXlsx58QFku5PZI1245X5RsWeG6h7wYU2rwZrGZ9PXykKP56SLEr_-Ae95fz5fU995U_7AD54VQJKTfmJLg0TbBcycBzQjlWboig1ILOkmY80XKiRMH97kp5CLSxSd-j9HTiAAkQtLVhbzBe8yOyx4YKoR6MobPBaBiwHfeP7Qo3kMAz9Gw3zJYt8xnI-xXg3sowZsBmMuDkkTs-KNQfFUvB20EMq8f3ptQ8i45VBsX3vKygWXCIh8cYgR75zhs6S5KF2MwPvuguvwydixqaF6E-esJsqb43tLYazbB90LyzkvMO7Ern9Pgi8h_A83fPIwl9DSaDxwVOVdDaXNtxAMGLYkjv0jX4FWMEXqB6QtdeciIAQj5iWl_r0VesWSJ9Jc986JossUzNP7epcFnM1Xy4HnU=?c=naver.search.pc.plsearch&t=0
+                - listitem [ref=f2e106]:
+                  - generic [ref=f2e107]:
+                    - generic [ref=f2e108]:
+                      - generic [ref=f2e109]:
+                        - link "favicon" [ref=f2e110] [cursor=pointer]:
+                          - /url: https://ader.naver.com/v1/D6ENcfP7pUUj8tkarUiePICwWS4LAVOhW1AinfU-VHXO6zlh1ZmJ4g9tSLu-SP7y-NOyNE-4Ksn5Ps_FhLytZ53qEdM6KDZkAYZCu07ThvoB4QgqYPBDvYcbdSx9zSGQc-slOv7wjCh6s5hqXK1wMECmOUX7vzqkZUCUOL5ULEoyVNWcuQ1JddO9dpqkV52W4yWoBJA4c9vMD8jls5SyaIKEbN_VYuVKNIIQSWlkyDyj3Am0tdJVeLIqnYkVrXhvmjwzZFoBT8uw78Q0ZqNddZiYQ5eVh6t302vz74Sd2kRXYIlvs9r-heNmhWx3oFJrHmrJpvzv1P-9j18kvAEYIs__4rZrEj_yDOEGkAdJBY8Ee1qIHk9FGtxC9InV3zb6m6CkwtsZ30_XnzQ_lFC8fyLTupH_lrcdnMfqhCGGD2ZYPJkcVhKbopfsTmAqfR8jqtIvT-4nMbebdVtUDUqnumAMVBxAil3nrNMjzDr1-lI=?c=naver.search.pc.plsearch&t=0
+                          - img "favicon" [ref=f2e111]
+                        - img "광고" [ref=f2e112]:
+                          - img [ref=f2e113]
+                        - button "네이버페이" [ref=f2e118]:
+                          - generic [ref=f2e119]: 네이버페이
+                        - link "피토틱스" [ref=f2e120] [cursor=pointer]:
+                          - /url: https://ader.naver.com/v1/D6ENcfP7pUUj8tkarUiePICwWS4LAVOhW1AinfU-VHXO6zlh1ZmJ4g9tSLu-SP7y-NOyNE-4Ksn5Ps_FhLytZ53qEdM6KDZkAYZCu07ThvoB4QgqYPBDvYcbdSx9zSGQc-slOv7wjCh6s5hqXK1wMECmOUX7vzqkZUCUOL5ULEoyVNWcuQ1JddO9dpqkV52W4yWoBJA4c9vMD8jls5SyaIKEbN_VYuVKNIIQSWlkyDyj3Am0tdJVeLIqnYkVrXhvmjwzZFoBT8uw78Q0ZqNddZiYQ5eVh6t302vz74Sd2kRXYIlvs9r-heNmhWx3oFJrHmrJpvzv1P-9j18kvAEYIs__4rZrEj_yDOEGkAdJBY8Ee1qIHk9FGtxC9InV3zb6m6CkwtsZ30_XnzQ_lFC8fyLTupH_lrcdnMfqhCGGD2ZYPJkcVhKbopfsTmAqfR8jqtIvT-4nMbebdVtUDUqnumAMVBxAil3nrNMjzDr1-lI=?c=naver.search.pc.plsearch&t=0
+                        - link "brand.naver.com/phytotics" [ref=f2e122] [cursor=pointer]:
+                          - /url: https://ader.naver.com/v1/D6ENcfP7pUUj8tkarUiePICwWS4LAVOhW1AinfU-VHXO6zlh1ZmJ4g9tSLu-SP7y-NOyNE-4Ksn5Ps_FhLytZ53qEdM6KDZkAYZCu07ThvoB4QgqYPBDvYcbdSx9zSGQc-slOv7wjCh6s5hqXK1wMECmOUX7vzqkZUCUOL5ULEoyVNWcuQ1JddO9dpqkV52W4yWoBJA4c9vMD8jls5SyaIKEbN_VYuVKNIIQSWlkyDyj3Am0tdJVeLIqnYkVrXhvmjwzZFoBT8uw78Q0ZqNddZiYQ5eVh6t302vz74Sd2kRXYIlvs9r-heNmhWx3oFJrHmrJpvzv1P-9j18kvAEYIs__4rZrEj_yDOEGkAdJBY8Ee1qIHk9FGtxC9InV3zb6m6CkwtsZ30_XnzQ_lFC8fyLTupH_lrcdnMfqhCGGD2ZYPJkcVhKbopfsTmAqfR8jqtIvT-4nMbebdVtUDUqnumAMVBxAil3nrNMjzDr1-lI=?c=naver.search.pc.plsearch&t=0
+                      - link "피토틱스 핏타민 이지팩 파우치 타입으로 편리한 보관" [ref=f2e123] [cursor=pointer]:
+                        - /url: https://ader.naver.com/v1/D6ENcfP7pUUj8tkarUiePICwWS4LAVOhW1AinfU-VHXO6zlh1ZmJ4g9tSLu-SP7y-NOyNE-4Ksn5Ps_FhLytZ53qEdM6KDZkAYZCu07ThvoB4QgqYPBDvYcbdSx9zSGQc-slOv7wjCh6s5hqXK1wMECmOUX7vzqkZUCUOL5ULEoyVNWcuQ1JddO9dpqkV52W4yWoBJA4c9vMD8jls5SyaIKEbN_VYuVKNIIQSWlkyDyj3Am0tdJVeLIqnYkVrXhvmjwzZFoBT8uw78Q0ZqNddZiYQ5eVh6t302vz74Sd2kRXYIlvs9r-heNmhWx3oFJrHmrJpvzv1P-9j18kvAEYIs__4rZrEj_yDOEGkAdJBY8Ee1qIHk9FGtxC9InV3zb6m6CkwtsZ30_XnzQ_lFC8fyLTupH_lrcdnMfqhCGGD2ZYPJkcVhKbopfsTmAqfR8jqtIvT-4nMbebdVtUDUqnumAMVBxAil3nrNMjzDr1-lI=?c=naver.search.pc.plsearch&t=0
+                        - generic [ref=f2e124]:
+                          - text: 피토틱스
+                          - strong [ref=f2e125]: 핏타민
+                          - text: 이지팩
+                        - text: 파우치 타입으로 편리한 보관
+                    - link "개인의 건강상태와 라이프스타일에 맞춘 맞춤형 건강기능식품 핏타민" [ref=f2e128] [cursor=pointer]:
+                      - /url: https://ader.naver.com/v1/D6ENcfP7pUUj8tkarUiePICwWS4LAVOhW1AinfU-VHXO6zlh1ZmJ4g9tSLu-SP7y-NOyNE-4Ksn5Ps_FhLytZ53qEdM6KDZkAYZCu07ThvoB4QgqYPBDvYcbdSx9zSGQc-slOv7wjCh6s5hqXK1wMECmOUX7vzqkZUCUOL5ULEoyVNWcuQ1JddO9dpqkV52W4yWoBJA4c9vMD8jls5SyaIKEbN_VYuVKNIIQSWlkyDyj3Am0tdJVeLIqnYkVrXhvmjwzZFoBT8uw78Q0ZqNddZiYQ5eVh6t302vz74Sd2kRXYIlvs9r-heNmhWx3oFJrHmrJpvzv1P-9j18kvAEYIs__4rZrEj_yDOEGkAdJBY8Ee1qIHk9FGtxC9InV3zb6m6CkwtsZ30_XnzQ_lFC8fyLTupH_lrcdnMfqhCGGD2ZYPJkcVhKbopfsTmAqfR8jqtIvT-4nMbebdVtUDUqnumAMVBxAil3nrNMjzDr1-lI=?c=naver.search.pc.plsearch&t=0
+                      - text: 개인의 건강상태와 라이프스타일에 맞춘 맞춤형 건강기능식품
+                      - strong [ref=f2e129]: 핏타민
+                  - generic [ref=f2e130]:
+                    - link "광고 복합미네랄" [ref=f2e131] [cursor=pointer]:
+                      - /url: https://ader.naver.com/v1/2LWDK2wjYLA3GDqR8SvB0x35xUDbOdVmkpfqT8vngK1682doNi9Ar0G3H07WEmHQcSmL3gsMgAHHwNZtBjVOZU-eFFwUAMXJJ50ZgOx9dBQ0N0tDK6O217HDb-qU7GxJUxXmjBrAc6iuO12XWQKlmokkz6fmJ5RwfQy4hm-U3fY2da1kN_YBZzdf7NpB3CPZ8mOmIAYagX-SyuySCeHj5Fy8pjbTwNBokLykoN-_jbO4xQeWWL0f53tlBY3KiayiwahH5-p_RG8_7eZxIUu1rM-49qoeouF_h8Xc-vFyJdGv-F5wuUPDqLMaO3Lz6WHFJhA4aEsvnBHl5NvRLSGMONjUrbD06bbFP9YQXkd6rn-ahEHzzyIyWDVb57OKorxYKKvROtPxP6nQLYdpkZwD2Z2daR56zoy1a8g_kIeNS5O1Rsiwq5Me0l0g5J504ESDcy7hrapjcymrkHDoAf47Gg==?c=naver.search.pc.plsearch&t=0
+                      - img "광고" [ref=f2e133]
+                      - generic [ref=f2e134]: 복합미네랄
+                    - link "광고 rTG오메가" [ref=f2e135] [cursor=pointer]:
+                      - /url: https://ader.naver.com/v1/2LWDK2wjYLA3GDqR8SvB0x35xUDbOdVmkpfqT8vngK1682doNi9Ar0G3H07WEmHQcSmL3gsMgAHHwNZtBjVOZU-eFFwUAMXJJ50ZgOx9dBQ0N0tDK6O217HDb-qU7GxJUxXmjBrAc6iuO12XWQKlmokkz6fmJ5RwfQy4hm-U3fbYBmWxNo5mrUcHwVaqHCWaa_PQlItvTHpbozKhzRHwcEEvyou0dyTXSmAKDG7ue8WjqEisjDsp5ZBG4fYRpZ6lVUldVof2NikBr5mBtu9x2B6JrcnTsI4Gl37peZV4mVZwoEOYBkAo03baovggw0qXMSEP1BaTrb23ujb1kxI7hcaAuaHPJdl_S08k5wBzqXwNvusEiSUvj0_XPphM2qpmRgnKjDvBkez4gB35AnrLY1QMT1ChcUGxbtA6I5QxxY83uJHU0nPj_PCQjSNHx815Uf-NhVAkD5Ai5MtpBZtSMQ==?c=naver.search.pc.plsearch&t=0
+                      - img "광고" [ref=f2e137]
+                      - generic [ref=f2e138]: rTG오메가
+                    - link "광고 멀티비타민" [ref=f2e139] [cursor=pointer]:
+                      - /url: https://ader.naver.com/v1/2LWDK2wjYLA3GDqR8SvB0wqPAwQwemgBdPLJ8CSWq_Uw0188b5uD8nHXunJs3UN0oHwYzNE0X2OzUdx4NOLQlZi-FAApial6x0Iq80gCB5KAWZmJimasab9pVjTWuec2-_bqtuAVwYF5YxkLpU46AUTsji9MgjSjhsxuuNVGif9Dt_IWBUfxdo3TLTV4UVX7cW2TnIufZ8hNSsu6mA9iPbXPLCxds3_2ONUpIDXX-zsPzwLK021CMyxbR6GdbsMjaGZjourmlX6RUUzW0hDQVpopYwLRfRMoi8OoAC5kKt_Hpzt4B5fZiaR3EhXnWndhcHvZNMAr1EXq1iyyMzfjsyNkF1deT9W6Ug8TlNHFV0Fj5GXBH8fEwLh0TbCe7AFMKMOxQKvUFSf6GIGtMz8Rwaha2n846_Rt5OLJDUHyYs83TrSRTp2sHT_9Zm7rnrQzAUSz6QpVIU4LouDVgy-1ww==?c=naver.search.pc.plsearch&t=0
+                      - img "광고" [ref=f2e141]
+                      - generic [ref=f2e142]: 멀티비타민
+                - listitem [ref=f2e143]:
+                  - generic [ref=f2e144]:
+                    - generic [ref=f2e145]:
+                      - generic [ref=f2e146]:
+                        - link "favicon" [ref=f2e147] [cursor=pointer]:
+                          - /url: https://ader.naver.com/v1/nqEkEROv2_7swn3Om6BE1df4W6JwX8naQBlRdrtB6KDVnGyp329jBH4jBvTfwFrd-_2Mnc38OTISsrfXhawTI_1DnnU8szvkH9B2HBdmNq1EcA7ryKFkVBByhd6nvBMEFBnTc7AGLHVsfBHGOZZ1BcpduxEC9J9_KrVuUZZMCwZ9rXMpf1_bhk_gKlYKzy962ztCjDL32tiLZltOCTuLH2-WS4A9ObIc6rOJPSNGPhzlYIOYRGsdjMGCsSdtZEsdcqzvs6x1cPuYieKICnhGGZvFtZfINVETiqifENJlrqku5BDXzNd-rz8Dxy_ag9ZxNPl4_7q8BDH7uT9iRLtL3PhsU2IZDkoBz1EML6kqlx6kS98ZJFEgeyciZo78yggMNG0DfL5RTgoiECg4358TwBxi1UfEY8hypHvcZ1sjimQJEU9rGhGwoqllNE0UX5SJ?c=naver.search.pc.plsearch&t=0
+                          - img "favicon" [ref=f2e148]
+                        - img "광고" [ref=f2e149]:
+                          - img [ref=f2e150]
+                        - link "쿠팡" [ref=f2e153] [cursor=pointer]:
+                          - /url: https://ader.naver.com/v1/nqEkEROv2_7swn3Om6BE1df4W6JwX8naQBlRdrtB6KDVnGyp329jBH4jBvTfwFrd-_2Mnc38OTISsrfXhawTI_1DnnU8szvkH9B2HBdmNq1EcA7ryKFkVBByhd6nvBMEFBnTc7AGLHVsfBHGOZZ1BcpduxEC9J9_KrVuUZZMCwZ9rXMpf1_bhk_gKlYKzy962ztCjDL32tiLZltOCTuLH2-WS4A9ObIc6rOJPSNGPhzlYIOYRGsdjMGCsSdtZEsdcqzvs6x1cPuYieKICnhGGZvFtZfINVETiqifENJlrqku5BDXzNd-rz8Dxy_ag9ZxNPl4_7q8BDH7uT9iRLtL3PhsU2IZDkoBz1EML6kqlx6kS98ZJFEgeyciZo78yggMNG0DfL5RTgoiECg4358TwBxi1UfEY8hypHvcZ1sjimQJEU9rGhGwoqllNE0UX5SJ?c=naver.search.pc.plsearch&t=0
+                        - link "coupang.com" [ref=f2e155] [cursor=pointer]:
+                          - /url: https://ader.naver.com/v1/nqEkEROv2_7swn3Om6BE1df4W6JwX8naQBlRdrtB6KDVnGyp329jBH4jBvTfwFrd-_2Mnc38OTISsrfXhawTI_1DnnU8szvkH9B2HBdmNq1EcA7ryKFkVBByhd6nvBMEFBnTc7AGLHVsfBHGOZZ1BcpduxEC9J9_KrVuUZZMCwZ9rXMpf1_bhk_gKlYKzy962ztCjDL32tiLZltOCTuLH2-WS4A9ObIc6rOJPSNGPhzlYIOYRGsdjMGCsSdtZEsdcqzvs6x1cPuYieKICnhGGZvFtZfINVETiqifENJlrqku5BDXzNd-rz8Dxy_ag9ZxNPl4_7q8BDH7uT9iRLtL3PhsU2IZDkoBz1EML6kqlx6kS98ZJFEgeyciZo78yggMNG0DfL5RTgoiECg4358TwBxi1UfEY8hypHvcZ1sjimQJEU9rGhGwoqllNE0UX5SJ?c=naver.search.pc.plsearch&t=0
+                      - link "FITAMIN 쿠팡 생기를 채워주는 건강 습관 와우회원 무제한 무료배송" [ref=f2e156] [cursor=pointer]:
+                        - /url: https://ader.naver.com/v1/nqEkEROv2_7swn3Om6BE1df4W6JwX8naQBlRdrtB6KDVnGyp329jBH4jBvTfwFrd-_2Mnc38OTISsrfXhawTI_1DnnU8szvkH9B2HBdmNq1EcA7ryKFkVBByhd6nvBMEFBnTc7AGLHVsfBHGOZZ1BcpduxEC9J9_KrVuUZZMCwZ9rXMpf1_bhk_gKlYKzy962ztCjDL32tiLZltOCTuLH2-WS4A9ObIc6rOJPSNGPhzlYIOYRGsdjMGCsSdtZEsdcqzvs6x1cPuYieKICnhGGZvFtZfINVETiqifENJlrqku5BDXzNd-rz8Dxy_ag9ZxNPl4_7q8BDH7uT9iRLtL3PhsU2IZDkoBz1EML6kqlx6kS98ZJFEgeyciZo78yggMNG0DfL5RTgoiECg4358TwBxi1UfEY8hypHvcZ1sjimQJEU9rGhGwoqllNE0UX5SJ?c=naver.search.pc.plsearch&t=0
+                    - link "간편하게 채우는 FITAMIN, 지금 바로 쿠팡에서 만나보세요." [ref=f2e159] [cursor=pointer]:
+                      - /url: https://ader.naver.com/v1/nqEkEROv2_7swn3Om6BE1df4W6JwX8naQBlRdrtB6KDVnGyp329jBH4jBvTfwFrd-_2Mnc38OTISsrfXhawTI_1DnnU8szvkH9B2HBdmNq1EcA7ryKFkVBByhd6nvBMEFBnTc7AGLHVsfBHGOZZ1BcpduxEC9J9_KrVuUZZMCwZ9rXMpf1_bhk_gKlYKzy962ztCjDL32tiLZltOCTuLH2-WS4A9ObIc6rOJPSNGPhzlYIOYRGsdjMGCsSdtZEsdcqzvs6x1cPuYieKICnhGGZvFtZfINVETiqifENJlrqku5BDXzNd-rz8Dxy_ag9ZxNPl4_7q8BDH7uT9iRLtL3PhsU2IZDkoBz1EML6kqlx6kS98ZJFEgeyciZo78yggMNG0DfL5RTgoiECg4358TwBxi1UfEY8hypHvcZ1sjimQJEU9rGhGwoqllNE0UX5SJ?c=naver.search.pc.plsearch&t=0
+                    - list [ref=f2e160]:
+                      - listitem [ref=f2e161]:
+                        - link "와우회원혜택" [ref=f2e162] [cursor=pointer]:
+                          - /url: https://ader.naver.com/v1/tmIqkStUSkDa4gr61UjVymCD1bHPWMNEV4UN5ydC31C4X6By-zzTEhT7iYLB-4iyzZEDKE7dLUpcYGE6kCuQQlu5caWCIy-3WFfKDF5O1GL6Y9i1n71SUF7-hmVB1d8GSCE1OgMVUizbvD-vBp1B_at9fvBySvSPv2NmUcvwhooVef302Erx4TPgX7ED3FP2l-Vhbcn06sNsrXpXJ3Jzl7eWKTSNXYNIvZbl2KIDZc8uEyIuZKSYpo5_MnajOH-X2Zdvyobejl_bUgCYfvn8Qzt_AlNL_diGUpHVxNsatZd4IoKyFQwElRxSZbNhjXwpbKdAIDKEgkQgh47Z5SiZazObW05pwJCG2xG6l4BRNWYgqjzXKtPvOUkL10v4K8THmcHb3olvZLASeL2598aQ1_TyIINgYVrph-RQBOTGiFYQ3bmi9jOzuaJCPDjw-WsBB9LvXg65xEA75QENYBFXiiwHJmYcYUSZq-kouVQoPow=?c=naver.search.pc.plsearch&t=0
+                      - listitem [ref=f2e163]:
+                        - link "첫구매할인" [ref=f2e164] [cursor=pointer]:
+                          - /url: https://ader.naver.com/v1/pbgOy4uPrKUeFhSVqoNo36BYPiC-_dMp84mb94tqQbSKk9sUVTb9LLhNe-aVnQIvaG4sASCJgrdiiM3UgklkSAZ7PLIcQLn_PUz8jIp33A0SnpaGqzh4QSLh2sRAeonn8iljtN_Pr2T6_91GuGkp2X76wisCXUIO44Zh1T7ftsq44EjpcyE85QIFb666wpV-j6Pci3-4Ae1Gq5WTAGZ1nzzwhbi4ZApSUeuuklKzsHEXHbhE9elp5_HW2D5UxSmKyPIK5ZaoI2jKNzi5XTke_eWvo7nUFlSy5W55ewM50x9sqZwBv_1eGBj0KkA65pmdve68psgWy-8BHnAf_FZv0VP0PGW14ni5GEY1-jw8KIfHACr52fXheu1g7Pc9sECiFQp6u0uNXZP48dgACW3Rt70FPJ9qEfk2S4s8pRHOBLP_JmOIyGkfaqrcX2dNmPFeWCm-oRowCuaI16R5TavpgAbrLVTM2NXi73MDq9V-nVw=?c=naver.search.pc.plsearch&t=0
+                      - listitem [ref=f2e165]:
+                        - link "로켓배송" [ref=f2e166] [cursor=pointer]:
+                          - /url: https://ader.naver.com/v1/xSjiFCm1n15zMJgwlYMYlIFddoU16CU184q_BurCdDeYrXUlknuzhktPkssUWTqbRN54qVCcxVKcoknFHbpPyG6nt-5reNG89yu4BF_CRPsLaY_P0Jjl2XjcLlaR4zk2V1VnybItJ-__SlUJe79PZ1JfvQd8FMEDE4X-m38AfK969w9WHCyPLkbtauE49ZCAEEmfGhxECBViYU2nuS1gsjmPmA3L6aF4IRrfpXuT6L0BZTsEuf4Ig72UKqY7VSCDUCbnay9XGMrCUe-dzXRSo5xTfPop-FMoNFKcgippH7gZIaztVMFdI7Thg6JCM0pkBDOCc2YXgFq6a2fuNSd_tHgoXBnS5scmXooEKJau7q70GsQngR6X5nBYXyQtRDV1QNYk_xfU7pDxUVAT4dbXmCEOWFsUEajkBcxPPMpipxxtpzni6Qmn5LVInlo5kYsX68t4rcv1wlXvRe9COZu50g==?c=naver.search.pc.plsearch&t=0
+                      - listitem [ref=f2e167]:
+                        - link "로켓프레시" [ref=f2e168] [cursor=pointer]:
+                          - /url: https://ader.naver.com/v1/BlvPE4fq5CIQIiHt3mNjhHBc592_UIUSyuW6UMHKgS_r5tBbGuL4SyHijZIbNWZvHZs5lybFd-Eq4HpBqDmQmRdOaEGTAVoLK3DsIgTJiSR75GbxopZFB5G99UUuMrcgKRCfnHF4WoLJ6Fe_RhWQMQVB5UwW7XFp-c_wolsMYUpfj5jTnJm_cETnonsLBbfPJzexpCxO9TDjfP_OL1g-5j_Yu3kJNb8UEUE3YebM4O1pJXH6x48hE0CSnMPWnC8DUjcRhe5Y5GfzJp-k-phzslgzaemOcaiRjvp4p7TQLx112G9w2jQRn9lRaxilFCVrL3f57F-FW-DDoBHvgqpzbfKda3eiESBSH4XKCWBuZs9_WuQr36lnXEcvebbWeDgDeRjhSb6Myp2nYZlADfcb4R5VmcCDn6eaaR1yv-e2o7m-jswmZZEYphCO-Ki2EKmbpvtjCHt1P7ttXXHa52RLlcXe0gM7lIEb-lwDfy1zvCo=?c=naver.search.pc.plsearch&t=0
+                - listitem [ref=f2e169]:
+                  - link "링크이미지" [ref=f2e170] [cursor=pointer]:
+                    - /url: https://ader.naver.com/v1/UIZhSdAiFAWLvze5wb4o2CL1uceYYwa7VceBfB03ahovee2XT_xDFj5n4fk0RrmoyW3j8-diRbg-nzDSg--PYTm_dqoFr-vQatEflSW9WWRB6ZrZ9fNm2a00vcz6gPWLCFb8lUKha2EqP0uZw9zWxGEx1oBvMmLqVgYC8h_ctTn6jzWOHYNPaCCFnw_iS3DdM91RyKhOWE6xJzhN-5s1D6zVHO3qrSikuMb8uLV9qnn7ynY686jUauRlrU5ZOrfOuUIEPQcjc1wrdfz3mNxlQUAe3-wHknDKKMSByx03oGtwC0cvCicHGh1CyFHj3X06L9tB7M_SCHDiRlsqtZtT3-F8jUfUqoVcKmCGD77do8O3a396Oh43-zmllYKLUqdhdLurnLXWMlbZ5sBmu7qOVsVkeXFKrVDIKj0gWxvwJYdn2BKHes1rcllTqRB6qdHD4A-OpMsxAIgqDsLz3dhhaAo5nVX2qGpQOkEfnadf-_KJLPVO7lLOTCjQszkBHpHV0Al50qEn9b4cjoHwBOHPSuDBZHb35JiNyqJii5sqsjt3uIp6naS5uqM1OPZQX3tgsRD_a9ywvj8Q3XZc4nZ28w==?c=naver.search.pc.plsearch&t=0
+                    - img "링크이미지" [ref=f2e171]
+                  - generic [ref=f2e172]:
+                    - generic [ref=f2e173]:
+                      - generic [ref=f2e174]:
+                        - link "favicon" [ref=f2e175] [cursor=pointer]:
+                          - /url: https://ader.naver.com/v1/wa2AX-j5Gh3qS0iZ4K6QOq2CRpU2IHDEYPIWPtMDzOqmcMOYz6_qQyuEwJ4wCQZKmSirhvmPHelM_qKN1_dMBiqJcPvUUm2N1At-3LWfr5r6HhMpztAHHpu0m6m9xWZNhG7bER5HFneMjswuxNluG3vILO_bjnTenR65dBD-YDjx_swo92pp2R3-udsmnRWDdSbTPVcXXErRjBHK6NNvyeJ1OthmOSXfy4yZeR-Ed8jodrHpNuMokjAT0FhZe3etPqklRrOQaS9El0175HUlhrkYPi1egXna8WJs4PQMlylNtL4on-_84xaffPvi9CXJgZn74J_25Q9nmInCw7_xVelq_QS_xTt7dCqg9It5CMo2b8c60fQKcf3Zs8dWZBUZ5E-qDYDygzTqqNCx_JpEVOS84DPJ-hazHkPSKygCmqRDsb8GcU4UbUPiV6l-ks_AKu5Uwewfp1MqFDREotVI__R1KT3jcfe0KtvjglLwJLPhJ7epKLep1NZMfH-rJS0PcjNb0B1vHgGAo7MBYFu3cDNWq2PtqfAgj-Hxps_i_zcGPMcYA6knJo_Jfcwj8L0H?c=naver.search.pc.plsearch&t=0
+                          - img "favicon" [ref=f2e176]
+                        - img "광고" [ref=f2e177]:
+                          - img [ref=f2e178]
+                        - link "올리브영" [ref=f2e181] [cursor=pointer]:
+                          - /url: https://ader.naver.com/v1/wa2AX-j5Gh3qS0iZ4K6QOq2CRpU2IHDEYPIWPtMDzOqmcMOYz6_qQyuEwJ4wCQZKmSirhvmPHelM_qKN1_dMBiqJcPvUUm2N1At-3LWfr5r6HhMpztAHHpu0m6m9xWZNhG7bER5HFneMjswuxNluG3vILO_bjnTenR65dBD-YDjx_swo92pp2R3-udsmnRWDdSbTPVcXXErRjBHK6NNvyeJ1OthmOSXfy4yZeR-Ed8jodrHpNuMokjAT0FhZe3etPqklRrOQaS9El0175HUlhrkYPi1egXna8WJs4PQMlylNtL4on-_84xaffPvi9CXJgZn74J_25Q9nmInCw7_xVelq_QS_xTt7dCqg9It5CMo2b8c60fQKcf3Zs8dWZBUZ5E-qDYDygzTqqNCx_JpEVOS84DPJ-hazHkPSKygCmqRDsb8GcU4UbUPiV6l-ks_AKu5Uwewfp1MqFDREotVI__R1KT3jcfe0KtvjglLwJLPhJ7epKLep1NZMfH-rJS0PcjNb0B1vHgGAo7MBYFu3cDNWq2PtqfAgj-Hxps_i_zcGPMcYA6knJo_Jfcwj8L0H?c=naver.search.pc.plsearch&t=0
+                        - link "oliveyoung.co.kr/" [ref=f2e183] [cursor=pointer]:
+                          - /url: https://ader.naver.com/v1/wa2AX-j5Gh3qS0iZ4K6QOq2CRpU2IHDEYPIWPtMDzOqmcMOYz6_qQyuEwJ4wCQZKmSirhvmPHelM_qKN1_dMBiqJcPvUUm2N1At-3LWfr5r6HhMpztAHHpu0m6m9xWZNhG7bER5HFneMjswuxNluG3vILO_bjnTenR65dBD-YDjx_swo92pp2R3-udsmnRWDdSbTPVcXXErRjBHK6NNvyeJ1OthmOSXfy4yZeR-Ed8jodrHpNuMokjAT0FhZe3etPqklRrOQaS9El0175HUlhrkYPi1egXna8WJs4PQMlylNtL4on-_84xaffPvi9CXJgZn74J_25Q9nmInCw7_xVelq_QS_xTt7dCqg9It5CMo2b8c60fQKcf3Zs8dWZBUZ5E-qDYDygzTqqNCx_JpEVOS84DPJ-hazHkPSKygCmqRDsb8GcU4UbUPiV6l-ks_AKu5Uwewfp1MqFDREotVI__R1KT3jcfe0KtvjglLwJLPhJ7epKLep1NZMfH-rJS0PcjNb0B1vHgGAo7MBYFu3cDNWq2PtqfAgj-Hxps_i_zcGPMcYA6knJo_Jfcwj8L0H?c=naver.search.pc.plsearch&t=0
+                      - link "올리브영 X 핏타민 20시 이전 주문은 오늘드림" [ref=f2e184] [cursor=pointer]:
+                        - /url: https://ader.naver.com/v1/wa2AX-j5Gh3qS0iZ4K6QOq2CRpU2IHDEYPIWPtMDzOqmcMOYz6_qQyuEwJ4wCQZKmSirhvmPHelM_qKN1_dMBiqJcPvUUm2N1At-3LWfr5r6HhMpztAHHpu0m6m9xWZNhG7bER5HFneMjswuxNluG3vILO_bjnTenR65dBD-YDjx_swo92pp2R3-udsmnRWDdSbTPVcXXErRjBHK6NNvyeJ1OthmOSXfy4yZeR-Ed8jodrHpNuMokjAT0FhZe3etPqklRrOQaS9El0175HUlhrkYPi1egXna8WJs4PQMlylNtL4on-_84xaffPvi9CXJgZn74J_25Q9nmInCw7_xVelq_QS_xTt7dCqg9It5CMo2b8c60fQKcf3Zs8dWZBUZ5E-qDYDygzTqqNCx_JpEVOS84DPJ-hazHkPSKygCmqRDsb8GcU4UbUPiV6l-ks_AKu5Uwewfp1MqFDREotVI__R1KT3jcfe0KtvjglLwJLPhJ7epKLep1NZMfH-rJS0PcjNb0B1vHgGAo7MBYFu3cDNWq2PtqfAgj-Hxps_i_zcGPMcYA6knJo_Jfcwj8L0H?c=naver.search.pc.plsearch&t=0
+                        - generic [ref=f2e185]:
+                          - text: 올리브영 X
+                          - strong [ref=f2e186]: 핏타민
+                        - text: 20시 이전 주문은 오늘드림
+                    - link "핏타민 특가는 역시 올리브영! 매일 달라지는 오늘의특가와 멤버스 등급별혜택까지" [ref=f2e189] [cursor=pointer]:
+                      - /url: https://ader.naver.com/v1/wa2AX-j5Gh3qS0iZ4K6QOq2CRpU2IHDEYPIWPtMDzOqmcMOYz6_qQyuEwJ4wCQZKmSirhvmPHelM_qKN1_dMBiqJcPvUUm2N1At-3LWfr5r6HhMpztAHHpu0m6m9xWZNhG7bER5HFneMjswuxNluG3vILO_bjnTenR65dBD-YDjx_swo92pp2R3-udsmnRWDdSbTPVcXXErRjBHK6NNvyeJ1OthmOSXfy4yZeR-Ed8jodrHpNuMokjAT0FhZe3etPqklRrOQaS9El0175HUlhrkYPi1egXna8WJs4PQMlylNtL4on-_84xaffPvi9CXJgZn74J_25Q9nmInCw7_xVelq_QS_xTt7dCqg9It5CMo2b8c60fQKcf3Zs8dWZBUZ5E-qDYDygzTqqNCx_JpEVOS84DPJ-hazHkPSKygCmqRDsb8GcU4UbUPiV6l-ks_AKu5Uwewfp1MqFDREotVI__R1KT3jcfe0KtvjglLwJLPhJ7epKLep1NZMfH-rJS0PcjNb0B1vHgGAo7MBYFu3cDNWq2PtqfAgj-Hxps_i_zcGPMcYA6knJo_Jfcwj8L0H?c=naver.search.pc.plsearch&t=0
+                      - strong [ref=f2e190]: 핏타민
+                      - text: 특가는 역시 올리브영! 매일 달라지는 오늘의특가와 멤버스 등급별혜택까지
+                    - list [ref=f2e191]:
+                      - listitem [ref=f2e192]:
+                        - link "오늘의 특가" [ref=f2e193] [cursor=pointer]:
+                          - /url: https://ader.naver.com/v1/3XP52R0FAtA0NGI4HiMmvgjeD3Otkmdypoe04I5M9OKHsj-y6HQEl25gKd7CHx_dK0msWSL76p8sEjsKGfHH6QRAAAwSfLvKaK8PqMfze-5mFL_m2b-cAp5N_VXtzgrtDgH-cegFUcgc5JuUEFOn8qAzALLAHJniM04ids2aBe7uGWUBMYZMvVQ3VW7tbtuy_p8GsGG0efM_9x4qt6c5f7VLeI_kIcmcq20wPzPKIE6-LerQjPC47-0Y-nEAe36KJj8crrNaynkEo1poU3bQb0wp-TKBnBFNd0XTIKCfVbV23bB7v-hwHqmBLjatPC03MLdmY0OqrO7bWk7tmfAc_bZSn_54JhlZqZG4YOBr2VLaddeRlIOc7GushiGqId9ekkHUNjaeu1JeshK8ZsWP9P6p8dQcDQkphvEa3gci6FFyKTzwNe9Pc67RwCSckCoyRwPQ0PJUaiaHsHjrDvuy6kSqabEVr4kPvJw15fV905j6vHKVE6swCjxVeTQrO_2O-nHzLTrxN60MmTlNfJGoI57_JwW9Fs_Yx8v9OwVViYWwK1jzojVycq4sABNuYp3Y?c=naver.search.pc.plsearch&t=0
+                      - listitem [ref=f2e194]:
+                        - link "랭킹" [ref=f2e195] [cursor=pointer]:
+                          - /url: https://ader.naver.com/v1/rZyxCpSWootKuZ36UkhH1RUvyRKjZuoROT-uVSIXZK8OGIjx6nIoHxFHw0Doptm4dbE8ru1Cp7C6f6wmEs7TOmF4netwWn2qo698ck2kqdkZWeSgS5zOjtxI5js2lTZCCgqPzpo1FHMum2gidBJgyOF0xs0iWm6q4vbQOX4W3jSL1kAW-xsvkdzf-8ObNjEJbKEtyjmPKZfJP0iPCZawQyR7hIatZ_5ARCgdABdY7mnlRH1jDAHcyKLvFiYkQb-yLkRrj7VhFAJ5V0JMq16wRQNctHQSJeZvbKpTeIpshMupsqRSE1NuuM5qdPvzr2xhCBdfLqboY4LMhDHk6GRtdFIt_XZ-plehGSI6RUrOGddWZ9wn4Q6i4Sy4jLzD1C1B922Mw6elCxMqIb3mYnu18CG6ZuFQ7brLyIpHM6v5kV_ReY1TpZW70zZzBGsNZ4lelVBuVDS39uL_EyIWbxfFQSc9G9hFALh3XIYnAHFh6ncgRk1O5eWW4ug6ANp3EOSvk_tC9omPG2yJZESgfFVP03s6ZKiy5zvDgGXJR7ys4CcHMbueUH-UgsQsJpY3yLgK?c=naver.search.pc.plsearch&t=0
+                      - listitem [ref=f2e196]:
+                        - link "세일" [ref=f2e197] [cursor=pointer]:
+                          - /url: https://ader.naver.com/v1/voLaUQlhYCyuCn1eaNwqtCGFvJbFjYPl1TkD4m51zLDK9HXsXWU_Z0XcNUx7fCb7mu6lOhQf19fcdJJHzQ04FTdhhSqaE3wdh44Pq_UQc8vQMPNuTbmldQnYdYNcGdZoBm2I62xZTiRTHxmKoLhYCglY-2hHeg4Xry5MCXfk_rSDW7nM9uFOJDnQY3YQeD7ExyL97aPL7B4QuFdHdM7wr9AhSMezLtnEHVYtIDNH2vvXuqvoaDdtWD0mHsKVRn_XxHtv_MhiYLDa3fw0BFGT9rnI66Q7xK8QWbHmzNqWcykXKU1ZLW-Ha16BF3KkloMkRhrADbWsz4x1z5Dpmhz4QQ_a13B-QqDi5b6fhC7GvKwXY7JmZ8l4wVmQvC0vfyX-EjT3PNsZrL2vor391oXzYiHUtZ-vFQwNzZ-Y2f9XP3V0VXTS3gGIT_gic2xGjiUoBRsDL-gXQSBxAIoscOZRuxyGLDKFnuBO1647oYCvSdbH5mhwlsffc7Tcsfw-zv0bwutP1t9JNwhnG5PT1ERyxR_i50G8Z22g11phWOq7y7nSkrEmj8aiBH-d4rrHbxuh?c=naver.search.pc.plsearch&t=0
+                      - listitem [ref=f2e198]:
+                        - link "멤버십&쿠폰" [ref=f2e199] [cursor=pointer]:
+                          - /url: https://ader.naver.com/v1/uDrkhmV2UkyZSH1yxtRJYrrkEk5PWi9JLREeYsYuuufFAnCmxeIIsLJzcpf7Yv5jelc9zsiTpxTOBBU8pFNJjE9wGLlJVXzFo-dTaBAyzSVO1ppTs8LoAashqoy7beM8m7nxl_fCd9Sr7N7QNKWBnpJovpJBIdaTkTOr20BYYNActUWhQ_dK55LgUSK7UqhaCYRnVnwAVcamlbAxKfaC1FKIL9cOJC5yR-alInzsEUci0Mu8T504W_0nm6VDDhoA0LWI8ZDV95xtbvvOF3Lck4A-GGPsZ_g4JttzTl4d2kdQE-Z4jjbPSDwJ4_SaLcMz3VI8cfX2dLHvcBWjHFeIbIkKc5fsuX3lWOrclyJbiiDFD3M2KGEEwd6TvWSHDL7q-xSPETPMw2I_WB6DLeOMnNHbvTgWa2i7Q3TI2I1XWCzw9DtyDlsUez7YaYOPuipL8cwidxLRq-mZXlX9sSeF1VzubNgqsmOT2kJQwCcpspOTQbiLm1dT3bl33fJ-SRBaIZHP86Rty72Q5CtqliiEP9lcecCMbbBCPdVwoxbaRBJnI9828SZBoNOgCwdwXBng?c=naver.search.pc.plsearch&t=0
+              - link "더보기" [ref=f2e201] [cursor=pointer]:
+                - /url: https://ad.search.naver.com/search.naver?where=ad&query=%ED%95%8F%ED%83%80%EB%AF%BC&referenceId=jCUX7sqX5EwssBObwZZ-277564
+                - generic [ref=f2e202]: 더보기
+          - generic [ref=f2e208]:
+            - generic [ref=f2e209]:
+              - generic [ref=f2e210]:
+                - link "핏타민 fitamin.kr" [ref=f2e211] [cursor=pointer]:
+                  - /url: https://fitamin.kr/
+                  - generic [ref=f2e213]:
+                    - generic [ref=f2e218]: 핏타민
+                    - generic [ref=f2e222]: fitamin.kr
+                - button "옵션 메뉴 열기" [ref=f2e224] [cursor=pointer]:
+                  - img [ref=f2e225]
+              - generic [ref=f2e229]:
+                - link "약사가 상담하는 개인 맞춤 영양제 구독 서비스" [ref=f2e231] [cursor=pointer]:
+                  - /url: https://fitamin.kr/
+                  - generic [ref=f2e232]: 약사가 상담하는 개인 맞춤 영양제 구독 서비스
+                - link "약사와 상담하여 맞춤 영양제를 설계하고 섭취 리워드를 통해 꾸준한 섭취 습관을 만들어보세요." [ref=f2e234] [cursor=pointer]:
+                  - /url: https://fitamin.kr/
+                  - generic [ref=f2e235]: 약사와 상담하여 맞춤 영양제를 설계하고 섭취 리워드를 통해 꾸준한 섭취 습관을 만들어보세요.
+            - generic [ref=f2e236]:
+              - generic [ref=f2e238]:
+                - link "약사가 상담하는 개인 맞춤 영양제 구독 서비스의 이미지" [ref=f2e239] [cursor=pointer]:
+                  - /url: https://fitamin.kr/policy/marketing
+                  - img "약사가 상담하는 개인 맞춤 영양제 구독 서비스의 이미지" [ref=f2e241]
+                - link "약사가 상담하는 개인 맞춤 영양제 구독 서비스" [ref=f2e243] [cursor=pointer]:
+                  - /url: https://fitamin.kr/policy/marketing
+                  - generic [ref=f2e244]: 약사가 상담하는 개인 맞춤 영양제 구독 서비스
+                - generic [ref=f2e246]:
+                  - text: 마케팅 정보 수신동의 “
+                  - mark [ref=f2e247]: 핏타민
+                  - text: ”은 회원가입 시 수집된 개인정보를 이용하여 탈퇴 시까지 다음과 같은 목적으로 본인에게 정보, 광고를 문자메세지, 카카오톡, 이메일, 우편, 전화... 마케팅 정보안내 서비스가 제한될 수 있습니다. “
+                  - mark [ref=f2e248]: 핏타민
+                  - text: ”은 의무적으로 안내가 필요한 정보성 내용(회원가입, 예약 내역, 구독, 배송 등)에 대해서는 수신동의 여부와 무관하게 제공합니다.
+              - link "관련문서 더보기" [ref=f2e250] [cursor=pointer]:
+                - /url: "?page=2&query=%ED%95%8F%ED%83%80%EB%AF%BC+site%3Afitamin.kr&qvt=0&where=web"
+                - generic [ref=f2e251]: 관련문서 더보기
+                - img [ref=f2e252]
+          - generic [ref=f2e256]:
+            - generic [ref=f2e258]:
+              - heading "네이버 가격비교" [level=2] [ref=f2e259]
+              - button "이 정보가 표시된 이유" [ref=f2e261] [cursor=pointer]:
+                - generic [ref=f2e262]: 이 정보가 표시된 이유
+                - img [ref=f2e263]
+              - generic [ref=f2e268]:
+                - text: 다른 사이트를 보시려면
+                - link "클릭" [ref=f2e269] [cursor=pointer]:
+                  - /url: https://search.naver.com/search.naver?&sm=tab_clk.shpftc&qvt=0&query=가격비교사이트+nsite%3Anaver.com&where=web
+                - text: 하세요
+            - generic [ref=f2e271]:
+              - generic [ref=f2e272]:
+                - generic [ref=f2e274]:
+                  - checkbox "N배송 빠르게 받기" [ref=f2e275] [cursor=pointer]
+                  - generic [ref=f2e277]: N배송
+                  - generic [ref=f2e278]: 빠르게 받기
+                - generic [ref=f2e281]:
+                  - checkbox "빠른배송" [ref=f2e282] [cursor=pointer]
+                  - generic [ref=f2e283]: 빠른배송
+              - button "배송지 설정 새 창으로 열기" [ref=f2e285] [cursor=pointer]:
+                - text: 배송지 설정
+                - generic [ref=f2e286]: 새 창으로 열기
+            - list [ref=f2e288]:
+              - listitem [ref=f2e289]:
+                - generic [ref=f2e290]:
+                  - link "<mark>핏타민</mark> 이지팩 멀티비타민 15정, 4개 구매 70+" [ref=f2e291] [cursor=pointer]:
+                    - /url: https://ader.naver.com/v1/gPBxQnk17xbtTWkxpPCqqvXVqWooKSGcIJEnxaXcd8qsXIQvW_IEyGDOOkzwoG1VQy0AhLh8MyuNF9TnWlRxujooMC67F55Et1dWF9TbpizOg1oxye79phT8efJCsS-KKvcFqb21UWx0bUj-yrs_ZUhIsv2dw7Yngz82Ed2TbtcXp2xnlcIZbbCrnvQfrbtsGAFsMenNKglVrrBlOhfbhnB7v9LA6Hx1N06adANiI_5CMMCSMWTWqCg0kc79-Ll4ybnhbb_0SjuExgLOiZXnCRKHfDp52ilab10i3Qvu6XE=?c=naver.search.pc.npla&NaPm=1&ui=GUIDE
+                    - img "<mark>핏타민</mark> 이지팩 멀티비타민 15정, 4개" [ref=f2e292]
+                    - generic [ref=f2e293]: 구매 70+
+                  - generic [ref=f2e295]:
+                    - link "핏타민 이지팩 멀티비타민 15정, 4개" [ref=f2e296] [cursor=pointer]:
+                      - /url: https://ader.naver.com/v1/gPBxQnk17xbtTWkxpPCqqvXVqWooKSGcIJEnxaXcd8qsXIQvW_IEyGDOOkzwoG1VQy0AhLh8MyuNF9TnWlRxujooMC67F55Et1dWF9TbpizOg1oxye79phT8efJCsS-KKvcFqb21UWx0bUj-yrs_ZUhIsv2dw7Yngz82Ed2TbtcXp2xnlcIZbbCrnvQfrbtsGAFsMenNKglVrrBlOhfbhnB7v9LA6Hx1N06adANiI_5CMMCSMWTWqCg0kc79-Ll4ybnhbb_0SjuExgLOiZXnCRKHfDp52ilab10i3Qvu6XE=?c=naver.search.pc.npla&NaPm=1&ui=GUIDE
+                      - generic [ref=f2e297]:
+                        - mark [ref=f2e298]: 핏타민
+                        - text: 이지팩 멀티비타민 15정, 4개
+                    - generic [ref=f2e299]:
+                      - generic [ref=f2e300]:
+                        - generic [ref=f2e301]: 33,900원
+                        - generic [ref=f2e302]:
+                          - img [ref=f2e303]
+                          - generic [ref=f2e308]: 배송비
+                          - text: 무료
+                      - generic [ref=f2e309]: (1개입당 565원)
+                    - generic [ref=f2e310]:
+                      - generic [ref=f2e312]: N내일배송
+                      - generic [ref=f2e313]: 7.3.(금) 도착
+                    - generic [ref=f2e314]:
+                      - generic [ref=f2e315]:
+                        - img [ref=f2e316]
+                        - generic [ref=f2e318]: "4.73"
+                        - generic [ref=f2e319]: "55"
+                      - generic [ref=f2e320]: 찜 17
+                    - generic [ref=f2e322]:
+                      - link "피토틱스 공식몰" [ref=f2e323] [cursor=pointer]:
+                        - /url: https://ader.naver.com/v1/gPBxQnk17xbtTWkxpPCqqvXVqWooKSGcIJEnxaXcd8qsXIQvW_IEyGDOOkzwoG1VQy0AhLh8MyuNF9TnWlRxujooMC67F55Et1dWF9TbpizOg1oxye79phT8efJCsS-KKvcFqb21UWx0bUj-yrs_ZUhIsv2dw7Yngz82Ed2TbtcXp2xnlcIZbbCrnvQfrbtsGAFsMenNKglVrrBlOhfbhnB7v9LA6Hx1N06adANiI_5CMMCSMWTWqCg0kc79-Ll4ybnhbb_0SjuExgLOiZXnCRKHfDp52ilab10i3Qvu6XE=?c=naver.search.pc.npla&NaPm=1&ui=GUIDE
+                      - button "광고" [ref=f2e325] [cursor=pointer]:
+                        - generic [ref=f2e326]: 광고
+                        - img [ref=f2e327]
+                      - generic [ref=f2e332]: 공식
+                    - generic [ref=f2e333]:
+                      - generic [ref=f2e335]:
+                        - img [ref=f2e336]
+                        - generic [ref=f2e340]: 네이버페이플러스
+                      - generic [ref=f2e341]: 포인트 최대 678원
+              - listitem [ref=f2e342]:
+                - generic [ref=f2e343]:
+                  - link "<mark>핏타민</mark> 이지팩 멀티비타민 15정, 2개 구매 70+" [ref=f2e344] [cursor=pointer]:
+                    - /url: https://ader.naver.com/v1/gPBxQnk17xbtTWkxpPCqqvXVqWooKSGcIJEnxaXcd8qsXIQvW_IEyGDOOkzwoG1VQy0AhLh8MyuNF9TnWlRxujooMC67F55Et1dWF9Tbpiwg79ZtVaKOI-jnVWY9PpN_Q-SoJppff0UF-aQCL_qC7pXVPSRuggbTtlnfXSNgS6SZTr4Fa_n7e-2lR1pxNHqqNmlIDucz0zYfbjim16npQ0dW8l43B_neEowOoB-mdb1MDta4N97ywQJ2FGAsTECWhVcHZ0rmYqCaCi1r77xk6Oukz0H4J9XDzZ3nq5llhRk=?c=naver.search.pc.npla&NaPm=1&ui=GUIDE
+                    - img "<mark>핏타민</mark> 이지팩 멀티비타민 15정, 2개" [ref=f2e345]
+                    - generic [ref=f2e346]: 구매 70+
+                  - generic [ref=f2e348]:
+                    - link "핏타민 이지팩 멀티비타민 15정, 2개" [ref=f2e349] [cursor=pointer]:
+                      - /url: https://ader.naver.com/v1/gPBxQnk17xbtTWkxpPCqqvXVqWooKSGcIJEnxaXcd8qsXIQvW_IEyGDOOkzwoG1VQy0AhLh8MyuNF9TnWlRxujooMC67F55Et1dWF9Tbpiwg79ZtVaKOI-jnVWY9PpN_Q-SoJppff0UF-aQCL_qC7pXVPSRuggbTtlnfXSNgS6SZTr4Fa_n7e-2lR1pxNHqqNmlIDucz0zYfbjim16npQ0dW8l43B_neEowOoB-mdb1MDta4N97ywQJ2FGAsTECWhVcHZ0rmYqCaCi1r77xk6Oukz0H4J9XDzZ3nq5llhRk=?c=naver.search.pc.npla&NaPm=1&ui=GUIDE
+                      - generic [ref=f2e350]:
+                        - mark [ref=f2e351]: 핏타민
+                        - text: 이지팩 멀티비타민 15정, 2개
+                    - generic [ref=f2e352]:
+                      - generic [ref=f2e353]:
+                        - generic [ref=f2e354]: 24,900원
+                        - generic [ref=f2e355]:
+                          - img [ref=f2e356]
+                          - generic [ref=f2e361]: 배송비
+                          - text: 3,000원
+                      - generic [ref=f2e362]: (1개입당 830원)
+                    - generic [ref=f2e363]:
+                      - generic [ref=f2e365]: N내일배송
+                      - generic [ref=f2e366]: 7.3.(금) 도착
+                    - generic [ref=f2e367]:
+                      - generic [ref=f2e368]:
+                        - img [ref=f2e369]
+                        - generic [ref=f2e371]: "4.73"
+                        - generic [ref=f2e372]: "55"
+                      - generic [ref=f2e373]: 찜 4
+                    - generic [ref=f2e375]:
+                      - link "피토틱스 공식몰" [ref=f2e376] [cursor=pointer]:
+                        - /url: https://ader.naver.com/v1/gPBxQnk17xbtTWkxpPCqqvXVqWooKSGcIJEnxaXcd8qsXIQvW_IEyGDOOkzwoG1VQy0AhLh8MyuNF9TnWlRxujooMC67F55Et1dWF9Tbpiwg79ZtVaKOI-jnVWY9PpN_Q-SoJppff0UF-aQCL_qC7pXVPSRuggbTtlnfXSNgS6SZTr4Fa_n7e-2lR1pxNHqqNmlIDucz0zYfbjim16npQ0dW8l43B_neEowOoB-mdb1MDta4N97ywQJ2FGAsTECWhVcHZ0rmYqCaCi1r77xk6Oukz0H4J9XDzZ3nq5llhRk=?c=naver.search.pc.npla&NaPm=1&ui=GUIDE
+                      - button "광고" [ref=f2e378] [cursor=pointer]:
+                        - generic [ref=f2e379]: 광고
+                        - img [ref=f2e380]
+                      - generic [ref=f2e385]: 공식
+                    - generic [ref=f2e386]:
+                      - generic [ref=f2e388]:
+                        - img [ref=f2e389]
+                        - generic [ref=f2e393]: 네이버페이플러스
+                      - generic [ref=f2e394]: 포인트 최대 498원
+              - listitem [ref=f2e395]:
+                - generic [ref=f2e396]:
+                  - link "<mark>핏타민</mark> 이지팩 멀티비타민 15정, 1개" [ref=f2e397] [cursor=pointer]:
+                    - /url: https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=59019154309&cat_id=50002425&query=%ED%95%8F%ED%83%80%EB%AF%BC&t=mr310vsl&h=edea1ea2df38bb86c052327fc9c3cb87b887e8d2&frm=NVSCPRO
+                    - img "<mark>핏타민</mark> 이지팩 멀티비타민 15정, 1개" [ref=f2e398]
+                  - generic [ref=f2e400]:
+                    - link "핏타민 이지팩 멀티비타민 15정, 1개" [ref=f2e401] [cursor=pointer]:
+                      - /url: https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=59019154309&cat_id=50002425&query=%ED%95%8F%ED%83%80%EB%AF%BC&t=mr310vsl&h=edea1ea2df38bb86c052327fc9c3cb87b887e8d2&frm=NVSCPRO
+                      - generic [ref=f2e402]:
+                        - mark [ref=f2e403]: 핏타민
+                        - text: 이지팩 멀티비타민 15정, 1개
+                    - generic [ref=f2e404]:
+                      - generic [ref=f2e405]:
+                        - generic [ref=f2e406]: 최저6,300원
+                        - generic [ref=f2e407]:
+                          - img [ref=f2e408]
+                          - generic [ref=f2e413]: 배송비
+                          - text: 3,000원
+                      - generic [ref=f2e414]: (1개입당 420원)
+                    - generic [ref=f2e416]:
+                      - img [ref=f2e417]
+                      - generic [ref=f2e419]: "4.86"
+                      - generic [ref=f2e420]: (14)
+                    - generic [ref=f2e422]: 판매처 2
+              - listitem [ref=f2e423]:
+                - generic [ref=f2e424]:
+                  - link "<mark>핏타민</mark> 이지팩 멀티비타민 15정 (15일분)" [ref=f2e425] [cursor=pointer]:
+                    - /url: https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=60146556637&cat_id=50002425&query=%ED%95%8F%ED%83%80%EB%AF%BC&t=mr310vsl&h=3b214ed6999f73e61b5c32794764def1dd7f73d7&frm=NVSCPRO
+                    - img "<mark>핏타민</mark> 이지팩 멀티비타민 15정 (15일분)" [ref=f2e426]
+                  - generic [ref=f2e428]:
+                    - link "핏타민 이지팩 멀티비타민 15정 (15일분)" [ref=f2e429] [cursor=pointer]:
+                      - /url: https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=60146556637&cat_id=50002425&query=%ED%95%8F%ED%83%80%EB%AF%BC&t=mr310vsl&h=3b214ed6999f73e61b5c32794764def1dd7f73d7&frm=NVSCPRO
+                      - generic [ref=f2e430]:
+                        - mark [ref=f2e431]: 핏타민
+                        - text: 이지팩 멀티비타민 15정 (15일분)
+                    - generic [ref=f2e433]:
+                      - generic [ref=f2e434]: 14,190원
+                      - generic [ref=f2e435]:
+                        - img [ref=f2e436]
+                        - generic [ref=f2e441]: 배송비
+                        - text: 무료
+                    - generic [ref=f2e442]:
+                      - generic [ref=f2e443]: 오늘출발
+                      - generic [ref=f2e444]: 09:00까지 주문 시
+                    - link "11번가" [ref=f2e447] [cursor=pointer]:
+                      - /url: http://www.11st.co.kr/connect/Gateway.tmall?method=Xsite&tid=1000000550
+              - listitem [ref=f2e448]:
+                - generic [ref=f2e449]:
+                  - link "<mark>핏타민</mark> 이지팩 멀티비타민 15정, 1개" [ref=f2e450] [cursor=pointer]:
+                    - /url: https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=89855643503&cat_id=50002425&query=%ED%95%8F%ED%83%80%EB%AF%BC&t=mr310vsm&h=06f55b49bcd3f903eaa6ae8efff91a07f527a5f9&frm=NVSCPRO
+                    - img "<mark>핏타민</mark> 이지팩 멀티비타민 15정, 1개" [ref=f2e451]
+                  - generic [ref=f2e453]:
+                    - link "핏타민 이지팩 멀티비타민 15정, 1개" [ref=f2e454] [cursor=pointer]:
+                      - /url: https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=89855643503&cat_id=50002425&query=%ED%95%8F%ED%83%80%EB%AF%BC&t=mr310vsm&h=06f55b49bcd3f903eaa6ae8efff91a07f527a5f9&frm=NVSCPRO
+                      - generic [ref=f2e455]:
+                        - mark [ref=f2e456]: 핏타민
+                        - text: 이지팩 멀티비타민 15정, 1개
+                    - generic [ref=f2e457]:
+                      - generic [ref=f2e458]:
+                        - generic [ref=f2e459]: 14,000원
+                        - generic [ref=f2e460]:
+                          - img [ref=f2e461]
+                          - generic [ref=f2e466]: 배송비
+                          - text: 3,000원
+                      - generic [ref=f2e467]: (1개입당 933원)
+                    - generic [ref=f2e468]:
+                      - generic [ref=f2e470]: N내일배송
+                      - generic [ref=f2e471]: 7.3.(금) 도착
+                    - generic [ref=f2e472]:
+                      - generic [ref=f2e473]:
+                        - img [ref=f2e474]
+                        - generic [ref=f2e476]: "4.73"
+                        - generic [ref=f2e477]: (55)
+                      - generic [ref=f2e478]: 구매 70
+                      - generic [ref=f2e479]: 찜 4
+                    - generic [ref=f2e480]:
+                      - generic [ref=f2e481]:
+                        - link "피토틱스 공식몰" [ref=f2e482] [cursor=pointer]:
+                          - /url: https://smartstore.naver.com/inflow/outlink/url?url=https%3A%2F%2Fsmartstore.naver.com%2Fphytotics%3Fnl-ts-pid%3DjCUX7sqX5EwssBObwZZ-277564%26tr%3Dslsmn
+                        - generic [ref=f2e483]: 공식
+                      - generic [ref=f2e485]:
+                        - img [ref=f2e486]
+                        - generic [ref=f2e490]: 네이버페이플러스
+              - listitem [ref=f2e491]:
+                - generic [ref=f2e492]:
+                  - link "<mark>핏타민</mark> 이지팩 멀티비타민 15정 15일분)" [ref=f2e493] [cursor=pointer]:
+                    - /url: https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=59004190180&cat_id=50002425&query=%ED%95%8F%ED%83%80%EB%AF%BC&t=mr310vsm&h=29cb7509dd01248e85c190c45a6b3f851a68a114&frm=NVSCPRO
+                    - img "<mark>핏타민</mark> 이지팩 멀티비타민 15정 15일분)" [ref=f2e494]
+                  - generic [ref=f2e496]:
+                    - link "핏타민 이지팩 멀티비타민 15정 15일분)" [ref=f2e497] [cursor=pointer]:
+                      - /url: https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=59004190180&cat_id=50002425&query=%ED%95%8F%ED%83%80%EB%AF%BC&t=mr310vsm&h=29cb7509dd01248e85c190c45a6b3f851a68a114&frm=NVSCPRO
+                      - generic [ref=f2e498]:
+                        - mark [ref=f2e499]: 핏타민
+                        - text: 이지팩 멀티비타민 15정 15일분)
+                    - generic [ref=f2e501]:
+                      - generic [ref=f2e502]: 6,510원
+                      - generic [ref=f2e503]:
+                        - img [ref=f2e504]
+                        - generic [ref=f2e509]: 배송비
+                        - text: 3,000원
+                    - link "11번가" [ref=f2e512] [cursor=pointer]:
+                      - /url: http://www.11st.co.kr/connect/Gateway.tmall?method=Xsite&tid=1000000550
+              - listitem [ref=f2e513]:
+                - generic [ref=f2e514]:
+                  - link "<mark>핏타민</mark> 이지팩 멀티비타민" [ref=f2e515] [cursor=pointer]:
+                    - /url: https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=56458132134&cat_id=50002425&query=%ED%95%8F%ED%83%80%EB%AF%BC&t=mr310vsn&h=b818d056e1c97730bbc78f014aaf675c84cd78c0&frm=NVSCPRO
+                    - img "<mark>핏타민</mark> 이지팩 멀티비타민"
+                  - generic [ref=f2e517]:
+                    - link "핏타민 이지팩 멀티비타민" [ref=f2e518] [cursor=pointer]:
+                      - /url: https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=56458132134&cat_id=50002425&query=%ED%95%8F%ED%83%80%EB%AF%BC&t=mr310vsn&h=b818d056e1c97730bbc78f014aaf675c84cd78c0&frm=NVSCPRO
+                      - generic [ref=f2e519]:
+                        - mark [ref=f2e520]: 핏타민
+                        - text: 이지팩 멀티비타민
+                    - generic [ref=f2e522]:
+                      - generic [ref=f2e523]: 14,000원
+                      - generic [ref=f2e524]:
+                        - img [ref=f2e525]
+                        - generic [ref=f2e530]: 배송비
+                        - text: 무료
+                    - generic [ref=f2e532]: 리뷰 4
+                    - generic [ref=f2e534]:
+                      - link "피토틱스PHYTOTICS" [ref=f2e535] [cursor=pointer]:
+                        - /url: http://www.phytotics.co.kr
+                      - generic [ref=f2e536]: 공식
+              - listitem [ref=f2e537]:
+                - generic [ref=f2e538]:
+                  - link "<mark>핏타민</mark> 이지팩 건강 루틴 7종X1팩 SET (미네랄 오메가 글루타치온 바나바리프 비타민 외)" [ref=f2e539] [cursor=pointer]:
+                    - /url: https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=89944661386&cat_id=50002425&query=%ED%95%8F%ED%83%80%EB%AF%BC&t=mr310vsn&h=e835cae4eabadbe60a9a418e35d554f36ef4f302&frm=NVSCPRO
+                    - img "<mark>핏타민</mark> 이지팩 건강 루틴 7종X1팩 SET (미네랄 오메가 글루타치온 바나바리프 비타민 외)"
+                  - generic [ref=f2e541]:
+                    - link "핏타민 이지팩 건강 루틴 7종X1팩 SET (미네랄 오메가 글루타치온 바나바리프 비타민 외)" [ref=f2e542] [cursor=pointer]:
+                      - /url: https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=89944661386&cat_id=50002425&query=%ED%95%8F%ED%83%80%EB%AF%BC&t=mr310vsn&h=e835cae4eabadbe60a9a418e35d554f36ef4f302&frm=NVSCPRO
+                      - generic [ref=f2e543]:
+                        - mark [ref=f2e544]: 핏타민
+                        - text: 이지팩 건강 루틴 7종X1팩 SET (미네랄 오메가 글루타치온 바나바리프 비타민 외)
+                    - generic [ref=f2e546]:
+                      - generic [ref=f2e547]: 49,000원
+                      - generic [ref=f2e548]:
+                        - img [ref=f2e549]
+                        - generic [ref=f2e554]: 배송비
+                        - text: 무료
+                    - generic [ref=f2e555]:
+                      - generic [ref=f2e557]: N내일배송
+                      - generic [ref=f2e558]: 7.3.(금) 도착
+                    - generic [ref=f2e559]:
+                      - generic [ref=f2e560]:
+                        - img [ref=f2e561]
+                        - generic [ref=f2e563]: "4.0"
+                        - generic [ref=f2e564]: (2)
+                      - generic [ref=f2e565]: 구매 1
+                      - generic [ref=f2e566]: 찜 9
+                    - generic [ref=f2e567]:
+                      - generic [ref=f2e568]:
+                        - link "피토틱스 공식몰" [ref=f2e569] [cursor=pointer]:
+                          - /url: https://smartstore.naver.com/inflow/outlink/url?url=https%3A%2F%2Fsmartstore.naver.com%2Fphytotics%3Fnl-ts-pid%3DjCUX7sqX5EwssBObwZZ-277564%26tr%3Dslsmn
+                        - generic [ref=f2e570]: 공식
+                      - generic [ref=f2e572]:
+                        - img [ref=f2e573]
+                        - generic [ref=f2e577]: 네이버페이플러스
+            - generic [ref=f2e578]:
+              - text: 네이버는 상품 판매의 당사자가 아닙니다.
+              - link "법적고지 및 안내" [ref=f2e579] [cursor=pointer]:
+                - /url: https://shopping.naver.com/help/legal-basis
+            - link "네이버 가격비교 더보기" [ref=f2e581] [cursor=pointer]:
+              - /url: https://search.shopping.naver.com/search/all?query=%ED%95%8F%ED%83%80%EB%AF%BC&frm=NVSCPRO&nl-ts-pid=jCUX7sqX5EwssBObwZZ-277564
+              - text: 네이버 가격비교 더보기
+              - img [ref=f2e582]
+          - generic [ref=f2e586]:
+            - generic [ref=f2e587]:
+              - generic [ref=f2e589]:
+                - heading "네이버플러스 스토어" [level=2] [ref=f2e590]
+                - button "이 정보가 표시된 이유" [ref=f2e592] [cursor=pointer]:
+                  - generic [ref=f2e593]: 이 정보가 표시된 이유
+                  - img [ref=f2e594]
+              - link "네이버플러스 멤버십 지금 시작하고 최대 5% 적립을 누려요!" [ref=f2e599] [cursor=pointer]:
+                - /url: https://nid.naver.com/membership/join?dtm_source=naver_plusshoping&dtm_medium=display&dtm_campaign=point
+                - generic [ref=f2e600]: 네이버플러스 멤버십 지금 시작하고 최대 5% 적립을 누려요!
+                - img [ref=f2e601]
+              - list [ref=f2e604]:
+                - listitem [ref=f2e605]:
+                  - link "핏타민 이지팩 멀티비타민 15정, 4개 43% 할인 33,900원 배송비 무료 N내일배송 7.3.(금) 도착 4.73 (55) 피토틱스 공식몰 광고 공식" [ref=f2e606] [cursor=pointer]:
+                    - /url: https://smartstore.naver.com/main/products/12311154104
+                  - img "핏타민 이지팩 멀티비타민 15정, 4개" [ref=f2e608]
+                  - generic [ref=f2e610]:
+                    - link "핏타민 이지팩 멀티비타민 15정, 4개" [ref=f2e611] [cursor=pointer]:
+                      - /url: https://smartstore.naver.com/main/products/12311154104
+                    - generic [ref=f2e614]:
+                      - generic [ref=f2e615]:
+                        - generic [ref=f2e616]:
+                          - text: 43%
+                          - generic [ref=f2e617]: 할인
+                        - text: 33,900원
+                      - generic [ref=f2e618]:
+                        - img [ref=f2e619]
+                        - generic [ref=f2e624]: 배송비
+                        - text: 무료
+                    - generic [ref=f2e625]:
+                      - generic [ref=f2e627]: N내일배송
+                      - generic [ref=f2e628]: 7.3.(금) 도착
+                    - generic [ref=f2e630]:
+                      - img [ref=f2e631]
+                      - generic [ref=f2e633]: "4.73"
+                      - generic [ref=f2e634]: (55)
+                    - generic [ref=f2e635]:
+                      - link "핏타민 이지팩 멀티비타민 15정, 4개 43% 할인 33,900원 배송비 무료 N내일배송 7.3.(금) 도착 4.73 (55) 피토틱스 공식몰 광고 공식" [ref=f2e636] [cursor=pointer]:
+                        - /url: https://smartstore.naver.com/main/products/12311154104
+                        - text: 피토틱스 공식몰
+                      - button "광고" [ref=f2e638] [cursor=pointer]:
+                        - generic [ref=f2e639]: 광고
+                        - img [ref=f2e640]
+                      - generic [ref=f2e645]: 공식
+                      - img [ref=f2e646]
+                - listitem [ref=f2e648]:
+                  - link "핏타민 이지팩 멀티비타민 15정, 1개 58% 할인 6,300원 배송비 3,000원 4.86 (14) 핏타민 온라인 스토어" [ref=f2e649] [cursor=pointer]:
+                    - /url: https://smartstore.naver.com/main/products/11471842430
+                  - generic [ref=f2e650]:
+                    - img "핏타민 이지팩 멀티비타민 15정, 1개"
+                  - generic [ref=f2e652]:
+                    - link "핏타민 이지팩 멀티비타민 15정, 1개" [ref=f2e653] [cursor=pointer]:
+                      - /url: https://smartstore.naver.com/main/products/11471842430
+                    - generic [ref=f2e656]:
+                      - generic [ref=f2e657]:
+                        - generic [ref=f2e658]:
+                          - text: 58%
+                          - generic [ref=f2e659]: 할인
+                        - text: 6,300원
+                      - generic [ref=f2e660]:
+                        - img [ref=f2e661]
+                        - generic [ref=f2e666]: 배송비
+                        - text: 3,000원
+                    - generic [ref=f2e668]:
+                      - img [ref=f2e669]
+                      - generic [ref=f2e671]: "4.86"
+                      - generic [ref=f2e672]: (14)
+                    - link "핏타민 온라인 스토어" [ref=f2e674] [cursor=pointer]:
+                      - /url: https://smartstore.naver.com/inflow/outlink/url?url=https%3A%2F%2Fsmartstore.naver.com%2Ffitamin&tr=nsls&nl-ts-pid=jCUX7sqX5EwssBObwZZ-277564
+                      - generic [ref=f2e675]: 핏타민 온라인 스토어
+                      - img [ref=f2e676]
+                - listitem [ref=f2e678]:
+                  - link "핏타민 이지팩 비타민B컴플렉스 15정, 2개 37% 할인 24,900원 배송비 3,000원 N내일배송 7.3.(금) 도착 5.0 (7) 피토틱스 공식몰 공식" [ref=f2e679] [cursor=pointer]:
+                    - /url: https://smartstore.naver.com/main/products/12311184366
+                  - generic [ref=f2e680]:
+                    - img "핏타민 이지팩 비타민B컴플렉스 15정, 2개"
+                  - generic [ref=f2e682]:
+                    - link "핏타민 이지팩 비타민B컴플렉스 15정, 2개" [ref=f2e683] [cursor=pointer]:
+                      - /url: https://smartstore.naver.com/main/products/12311184366
+                    - generic [ref=f2e686]:
+                      - generic [ref=f2e687]:
+                        - generic [ref=f2e688]:
+                          - text: 37%
+                          - generic [ref=f2e689]: 할인
+                        - text: 24,900원
+                      - generic [ref=f2e690]:
+                        - img [ref=f2e691]
+                        - generic [ref=f2e696]: 배송비
+                        - text: 3,000원
+                    - generic [ref=f2e697]:
+                      - generic [ref=f2e699]: N내일배송
+                      - generic [ref=f2e700]: 7.3.(금) 도착
+                    - generic [ref=f2e702]:
+                      - img [ref=f2e703]
+                      - generic [ref=f2e705]: "5.0"
+                      - generic [ref=f2e706]: (7)
+                    - link "피토틱스 공식몰 공식" [ref=f2e708] [cursor=pointer]:
+                      - /url: https://smartstore.naver.com/inflow/outlink/url?url=https%3A%2F%2Fsmartstore.naver.com%2Fphytotics&tr=nsls&nl-ts-pid=jCUX7sqX5EwssBObwZZ-277564
+                      - generic [ref=f2e709]: 피토틱스 공식몰
+                      - generic [ref=f2e710]: 공식
+                      - img [ref=f2e711]
+                - listitem [ref=f2e713]:
+                  - link "핏타민 이지팩 비타민B 컴플렉스 15정, 1개 33% 할인 10,000원 배송비 3,000원 핏타민 온라인 스토어" [ref=f2e714] [cursor=pointer]:
+                    - /url: https://smartstore.naver.com/main/products/11875868210
+                  - generic [ref=f2e715]:
+                    - img "핏타민 이지팩 비타민B 컴플렉스 15정, 1개"
+                  - generic [ref=f2e717]:
+                    - link "핏타민 이지팩 비타민B 컴플렉스 15정, 1개" [ref=f2e718] [cursor=pointer]:
+                      - /url: https://smartstore.naver.com/main/products/11875868210
+                    - generic [ref=f2e721]:
+                      - generic [ref=f2e722]:
+                        - generic [ref=f2e723]:
+                          - text: 33%
+                          - generic [ref=f2e724]: 할인
+                        - text: 10,000원
+                      - generic [ref=f2e725]:
+                        - img [ref=f2e726]
+                        - generic [ref=f2e731]: 배송비
+                        - text: 3,000원
+                    - link "핏타민 온라인 스토어" [ref=f2e733] [cursor=pointer]:
+                      - /url: https://smartstore.naver.com/inflow/outlink/url?url=https%3A%2F%2Fsmartstore.naver.com%2Ffitamin&tr=nsls&nl-ts-pid=jCUX7sqX5EwssBObwZZ-277564
+                      - generic [ref=f2e734]: 핏타민 온라인 스토어
+                      - img [ref=f2e735]
+              - generic [ref=f2e737]:
+                - text: 네이버는 상품 판매의 당사자가 아닙니다.
+                - link "법적고지 및 안내" [ref=f2e738] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/help/legal-basis
+              - link "네이버플러스 스토어 더보기" [ref=f2e740] [cursor=pointer]:
+                - /url: https://search.shopping.naver.com/ns/search?query=%ED%95%8F%ED%83%80%EB%AF%BC&nl-ts-pid=jCUX7sqX5EwssBObwZZ-277564
+                - text: 네이버플러스 스토어 더보기
+                - img [ref=f2e741]
+            - generic [ref=f2e744]:
+              - generic [ref=f2e745]:
+                - strong [ref=f2e746]: AI로 더 알아보기
+                - paragraph [ref=f2e747]: 딱 맞는 상품을 찾고 구매해보세요.
+              - link [ref=f2e748] [cursor=pointer]:
+                - /url: https://search.naver.com/search.naver?query=%ED%95%8F%ED%83%80%EB%AF%BC&ssc=tab.ait.all&sm=tab_clk.aitabshop&ait_agent_type=shopping&dtm_source=search&dtm_medium=shopping_banner
+          - generic [ref=f2e752]:
+            - generic [ref=f2e754]:
+              - generic [ref=f2e755]:
+                - link "디지털헬스넷 dhnet.kodhia.or.kr›core" [ref=f2e756] [cursor=pointer]:
+                  - /url: https://dhnet.kodhia.or.kr/core/?cid=100&dSeq=94
+                  - generic [ref=f2e758]:
+                    - img [ref=f2e762]
+                    - generic [ref=f2e777]: 디지털헬스넷
+                    - generic [ref=f2e781]: dhnet.kodhia.or.kr›core
+                - button "옵션 메뉴 열기" [ref=f2e783] [cursor=pointer]:
+                  - img [ref=f2e784]
+              - generic [ref=f2e788]:
+                - link "<mark>핏타민</mark> - 디지털헬스넷의 이미지" [ref=f2e789] [cursor=pointer]:
+                  - /url: https://dhnet.kodhia.or.kr/core/?cid=100&dSeq=94
+                  - generic [ref=f2e790]:
+                    - img "<mark>핏타민</mark> - 디지털헬스넷의 이미지" [ref=f2e791]
+                    - img [ref=f2e793]
+                - link "핏타민 - 디지털헬스넷" [ref=f2e796] [cursor=pointer]:
+                  - /url: https://dhnet.kodhia.or.kr/core/?cid=100&dSeq=94
+                  - generic [ref=f2e797]:
+                    - mark [ref=f2e798]: 핏타민
+                    - text: "- 디지털헬스넷"
+                - 'link "서비스 분야 : 건강관리 솔루션 · 건강관리 플랫폼, 서비스 목적 : 예방/증진, 산업분야 : 건강,의료·제약,유통, 사업화 단계 : 서비스 운영 단계" [ref=f2e800] [cursor=pointer]':
+                  - /url: https://dhnet.kodhia.or.kr/core/?cid=100&dSeq=94
+                  - generic [ref=f2e801]: "서비스 분야 : 건강관리 솔루션 · 건강관리 플랫폼, 서비스 목적 : 예방/증진, 산업분야 : 건강,의료·제약,유통, 사업화 단계 : 서비스 운영 단계"
+            - generic [ref=f2e803]:
+              - generic [ref=f2e804]:
+                - generic [ref=f2e805]:
+                  - link "스타트업엔 www.startupn.kr›news" [ref=f2e806] [cursor=pointer]:
+                    - /url: https://www.startupn.kr/news/articleView.html?idxno=34072
+                    - generic [ref=f2e808]:
+                      - generic [ref=f2e813]: 스타트업엔
+                      - generic [ref=f2e817]: www.startupn.kr›news
+                  - button "옵션 메뉴 열기" [ref=f2e819] [cursor=pointer]:
+                    - img [ref=f2e820]
+                - generic [ref=f2e824]:
+                  - link "개인맞춤 헬스케어 <mark>핏타민</mark>, 영양제 섭취 습관 초점 업데이트 단행의 이미지" [ref=f2e825] [cursor=pointer]:
+                    - /url: https://www.startupn.kr/news/articleView.html?idxno=34072
+                    - img "개인맞춤 헬스케어 <mark>핏타민</mark>, 영양제 섭취 습관 초점 업데이트 단행의 이미지" [ref=f2e827]
+                  - link "개인맞춤 헬스케어 핏타민, 영양제 섭취 습관 초점 업데이트 단행" [ref=f2e830] [cursor=pointer]:
+                    - /url: https://www.startupn.kr/news/articleView.html?idxno=34072
+                    - generic [ref=f2e831]:
+                      - text: 개인맞춤 헬스케어
+                      - mark [ref=f2e832]: 핏타민
+                      - text: ", 영양제 섭취 습관 초점 업데이트 단행"
+                  - link "2023.06.01.약사가 상담하고 추천하는 개인 맞춤 영양제 구독서비스 핏타민이 꾸준한 섭취습관 형성을 유도하는 대규모 업데이트에 나선다. 핏타민을 운영하는 헬스케어 스타트업 킥더허들(대표 김태양)은 현대백화점의 전략적 투자에 힘입어 핏타민을 대대적으로 업데이트 한 핏타민2.0을 선보인다고 1일 밝혔다" [ref=f2e834] [cursor=pointer]:
+                    - /url: https://www.startupn.kr/news/articleView.html?idxno=34072
+                    - generic [ref=f2e835]:
+                      - generic [ref=f2e836]: 2023.06.01.
+                      - generic [ref=f2e837]:
+                        - text: 약사가 상담하고 추천하는 개인 맞춤 영양제 구독서비스
+                        - mark [ref=f2e838]: 핏타민
+                        - text: 이 꾸준한 섭취습관 형성을 유도하는 대규모 업데이트에 나선다.
+                        - mark [ref=f2e839]: 핏타민
+                        - text: 을 운영하는 헬스케어 스타트업 킥더허들(대표 김태양)은 현대백화점의 전략적 투자에 힘입어
+                        - mark [ref=f2e840]: 핏타민
+                        - text: 을 대대적으로 업데이트 한
+                        - mark [ref=f2e841]: 핏타민
+                        - text: 2.0을 선보인다고 1일 밝혔다
+              - generic [ref=f2e842]:
+                - generic [ref=f2e844]:
+                  - link "킥더허들, 더현대서울에 ‘<mark>핏타민</mark>’ 정규매장·팝업스토어 17일 동시 오픈의 이미지" [ref=f2e845] [cursor=pointer]:
+                    - /url: https://www.startupn.kr/news/articleView.html?idxno=40932
+                    - img "킥더허들, 더현대서울에 ‘<mark>핏타민</mark>’ 정규매장·팝업스토어 17일 동시 오픈의 이미지" [ref=f2e847]
+                  - link "킥더허들, 더현대서울에 ‘핏타민’ 정규매장·팝업스토어 17일 동시 오픈" [ref=f2e849] [cursor=pointer]:
+                    - /url: https://www.startupn.kr/news/articleView.html?idxno=40932
+                    - generic [ref=f2e850]:
+                      - text: 킥더허들, 더현대서울에 ‘
+                      - mark [ref=f2e851]: 핏타민
+                      - text: ’ 정규매장·팝업스토어 17일 동시 오픈
+                  - generic [ref=f2e853]:
+                    - text: 개인맞춤형 헬스케어 스타트업 킥더허들(대표 김태양)이 서비스하는 건강기능식품 소분판매 서비스 ‘
+                    - mark [ref=f2e854]: 핏타민
+                    - text: ’이 오는 17일 서울 여의도 더현대서울에서 정규 매장과 팝업스토어를 연다.
+                    - mark [ref=f2e855]: 핏타민
+                    - text: 은 2020년 '개인 맞춤형 건강기능식품 소분·판매' 사업의 규제 특례 실증기업으로 선정돼 소분판매를 시
+                - link "관련문서 더보기" [ref=f2e857] [cursor=pointer]:
+                  - /url: "?page=2&query=%ED%95%8F%ED%83%80%EB%AF%BC+site%3Awww.startupn.kr&qvt=0&where=web"
+                  - generic [ref=f2e858]: 관련문서 더보기
+                  - img [ref=f2e859]
+            - generic [ref=f2e862]:
+              - generic [ref=f2e863]:
+                - generic [ref=f2e864]:
+                  - link "참약사 charmacist.co.kr›약사-상담-통한-차별화된-맞춤영양제-서비스-핏타민" [ref=f2e865] [cursor=pointer]:
+                    - /url: https://charmacist.co.kr/archives/media/%EC%95%BD%EC%82%AC-%EC%83%81%EB%8B%B4-%ED%86%B5%ED%95%9C-%EC%B0%A8%EB%B3%84%ED%99%94%EB%90%9C-%EB%A7%9E%EC%B6%A4%EC%98%81%EC%96%91%EC%A0%9C-%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%95%8F%ED%83%80%EB%AF%BC
+                    - generic [ref=f2e867]:
+                      - generic [ref=f2e872]: 참약사
+                      - generic [ref=f2e876]: charmacist.co.kr›약사-상담-통한-차별화된-맞춤영양제-서비스-핏타민
+                  - button "옵션 메뉴 열기" [ref=f2e878] [cursor=pointer]:
+                    - img [ref=f2e879]
+                - generic [ref=f2e883]:
+                  - link "약사 상담 통한 차별화된 맞춤영양제 서비스 ‘핏타민’ 선보인다" [ref=f2e885] [cursor=pointer]:
+                    - /url: https://charmacist.co.kr/archives/media/%EC%95%BD%EC%82%AC-%EC%83%81%EB%8B%B4-%ED%86%B5%ED%95%9C-%EC%B0%A8%EB%B3%84%ED%99%94%EB%90%9C-%EB%A7%9E%EC%B6%A4%EC%98%81%EC%96%91%EC%A0%9C-%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%95%8F%ED%83%80%EB%AF%BC
+                    - generic [ref=f2e886]:
+                      - text: 약사 상담 통한 차별화된 맞춤영양제 서비스 ‘
+                      - mark [ref=f2e887]: 핏타민
+                      - text: ’ 선보인다
+                  - link "최근 건강기능식품 업계에 개인 맞춤 서비스 붐이 일고 있는 가운데, 건강기능식품 전문 기업 ㈜빅썸과 킥더허들이 개인 맞춤형 건강기능식품 추천 서비스 ‘핏타민(fitamin)’을 선보인다고 24일 밝혔다. ‘개인 맞춤형 건강기능식품 추천·판매 서비스’란 건강설문과 약사 상담을 통해 개인의 건강, 생활습관 등을 분석해 건강기능식품을 추천하고 소분하여 판매하는 서비스다..." [ref=f2e889] [cursor=pointer]:
+                    - /url: https://charmacist.co.kr/archives/media/%EC%95%BD%EC%82%AC-%EC%83%81%EB%8B%B4-%ED%86%B5%ED%95%9C-%EC%B0%A8%EB%B3%84%ED%99%94%EB%90%9C-%EB%A7%9E%EC%B6%A4%EC%98%81%EC%96%91%EC%A0%9C-%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%95%8F%ED%83%80%EB%AF%BC
+                    - generic [ref=f2e890]:
+                      - text: 최근 건강기능식품 업계에 개인 맞춤 서비스 붐이 일고 있는 가운데, 건강기능식품 전문 기업 ㈜빅썸과 킥더허들이 개인 맞춤형 건강기능식품 추천 서비스 ‘
+                      - mark [ref=f2e891]: 핏타민
+                      - text: (fitamin)’을 선보인다고 24일 밝혔다. ‘개인 맞춤형 건강기능식품 추천·판매 서비스’란 건강설문과 약사 상담을 통해 개인의 건강, 생활습관 등을 분석해 건강기능식품을 추천하고 소분하여 판매하는 서비스다...
+              - generic [ref=f2e892]:
+                - generic [ref=f2e894]:
+                  - link "맞춤건기식 ‘<mark>핏타민</mark> 구독서비스’, 복지몰 현대이지웰 입점의 이미지" [ref=f2e895] [cursor=pointer]:
+                    - /url: https://charmacist.co.kr/archives/media/%EB%A7%9E%EC%B6%A4%EA%B1%B4%EA%B8%B0%EC%8B%9D-%ED%95%8F%ED%83%80%EB%AF%BC-%EA%B5%AC%EB%8F%85%EC%84%9C%EB%B9%84%EC%8A%A4-%EB%B3%B5%EC%A7%80%EB%AA%B0-%ED%98%84%EB%8C%80%EC%9D%B4%EC%A7%80%EC%9B%B0
+                    - img "맞춤건기식 ‘<mark>핏타민</mark> 구독서비스’, 복지몰 현대이지웰 입점의 이미지" [ref=f2e897]
+                  - link "맞춤건기식 ‘핏타민 구독서비스’, 복지몰 현대이지웰 입점" [ref=f2e899] [cursor=pointer]:
+                    - /url: https://charmacist.co.kr/archives/media/%EB%A7%9E%EC%B6%A4%EA%B1%B4%EA%B8%B0%EC%8B%9D-%ED%95%8F%ED%83%80%EB%AF%BC-%EA%B5%AC%EB%8F%85%EC%84%9C%EB%B9%84%EC%8A%A4-%EB%B3%B5%EC%A7%80%EB%AA%B0-%ED%98%84%EB%8C%80%EC%9D%B4%EC%A7%80%EC%9B%B0
+                    - generic [ref=f2e900]:
+                      - text: 맞춤건기식 ‘
+                      - mark [ref=f2e901]: 핏타민
+                      - text: 구독서비스’, 복지몰 현대이지웰 입점
+                  - generic [ref=f2e903]:
+                    - text: 개인맞춤형 건강기능식품 구독서비스인 ‘
+                    - mark [ref=f2e904]: 핏타민
+                    - text: ’이 최근 대기업·공공기관 임직원 복지몰인 ‘현대 이지웰’에 입점했다고 15일 밝혔다. 사진=
+                    - mark [ref=f2e905]: 핏타민
+                - link "관련문서 더보기" [ref=f2e907] [cursor=pointer]:
+                  - /url: "?page=2&query=%ED%95%8F%ED%83%80%EB%AF%BC+site%3Acharmacist.co.kr&qvt=0&where=web"
+                  - generic [ref=f2e908]: 관련문서 더보기
+                  - img [ref=f2e909]
+          - generic [ref=f2e912]:
+            - generic [ref=f2e914]: 이전
+            - generic [ref=f2e915]:
+              - link "1페이지" [ref=f2e916] [cursor=pointer]:
+                - /url: "?nso=&query=%ED%95%8F%ED%83%80%EB%AF%BC&sm=tab_pge&where=nexearch"
+                - text: "1"
+              - link "2페이지" [ref=f2e917] [cursor=pointer]:
+                - /url: "?nso=&page=2&query=%ED%95%8F%ED%83%80%EB%AF%BC&sm=tab_pge&start=1&where=web"
+                - text: "2"
+              - link "3페이지" [ref=f2e918] [cursor=pointer]:
+                - /url: "?nso=&page=3&query=%ED%95%8F%ED%83%80%EB%AF%BC&sm=tab_pge&start=16&where=web"
+                - text: "3"
+              - link "4페이지" [ref=f2e919] [cursor=pointer]:
+                - /url: "?nso=&page=4&query=%ED%95%8F%ED%83%80%EB%AF%BC&sm=tab_pge&start=31&where=web"
+                - text: "4"
+              - link "5페이지" [ref=f2e920] [cursor=pointer]:
+                - /url: "?nso=&page=5&query=%ED%95%8F%ED%83%80%EB%AF%BC&sm=tab_pge&start=46&where=web"
+                - text: "5"
+              - link "6페이지" [ref=f2e921] [cursor=pointer]:
+                - /url: "?nso=&page=6&query=%ED%95%8F%ED%83%80%EB%AF%BC&sm=tab_pge&start=61&where=web"
+                - text: "6"
+              - link "7페이지" [ref=f2e922] [cursor=pointer]:
+                - /url: "?nso=&page=7&query=%ED%95%8F%ED%83%80%EB%AF%BC&sm=tab_pge&start=76&where=web"
+                - text: "7"
+              - link "8페이지" [ref=f2e923] [cursor=pointer]:
+                - /url: "?nso=&page=8&query=%ED%95%8F%ED%83%80%EB%AF%BC&sm=tab_pge&start=91&where=web"
+                - text: "8"
+              - link "9페이지" [ref=f2e924] [cursor=pointer]:
+                - /url: "?nso=&page=9&query=%ED%95%8F%ED%83%80%EB%AF%BC&sm=tab_pge&start=106&where=web"
+                - text: "9"
+              - link "10페이지" [ref=f2e925] [cursor=pointer]:
+                - /url: "?nso=&page=10&query=%ED%95%8F%ED%83%80%EB%AF%BC&sm=tab_pge&start=121&where=web"
+                - text: "10"
+            - link "다음" [ref=f2e926] [cursor=pointer]:
+              - /url: "?nso=&page=2&query=%ED%95%8F%ED%83%80%EB%AF%BC&sm=tab_pge&start=1&where=web"
+              - generic [ref=f2e927]: 다음
+        - generic [ref=f2e931]:
+          - link "오늘의 경험, 클립으로 연결해요 클립 올리면 매월 포인트 최대 12만원" [ref=f2e932] [cursor=pointer]:
+            - /url: https://mkt.naver.com/p1/atrb?channel_id=naver_pcsearchmktbanner&campaign_id=2603-naverclip-001&target=https%3A%2F%2Fclipcreators.naver.com%2Fpromotion%2Ftoday%3Fdtm_source%3Dnaver_pcsearchmktbanner%26dtm_medium%3Dmktatrb_etc%26dtm_campaign%3D2603-naverclip-001
+            - generic [ref=f2e934]:
+              - strong [ref=f2e935]: 오늘의 경험, 클립으로 연결해요
+              - paragraph [ref=f2e936]: 클립 올리면 매월 포인트 최대 12만원
+          - link "체급이 다른 혜택! 라인업에 놀라고 특가에 기절하는 넾다세일!" [ref=f2e937] [cursor=pointer]:
+            - /url: https://mkt.naver.com/p1/atrb?channel_id=naver_pcsearchmktbanner&campaign_id=2606-shopping-002&material=top&target=https%3A%2F%2Fshopping.naver.com%2Ffesta%2Fshopping%2F69fc3bc09f9902753a857f07%3Fdtm_detail%3Dtop%26dtm_source%3Dnaver_pcsearchmktbanner%26dtm_medium%3Dmktatrb_etc%26dtm_campaign%3D2606-shopping-002
+            - generic [ref=f2e939]:
+              - strong [ref=f2e940]: 체급이 다른 혜택!
+              - paragraph [ref=f2e941]: 라인업에 놀라고 특가에 기절하는 넾다세일!
+          - link "열어보면 전부 내 취향, 노크잇 네이버 멤버십은 최대 1O% 적립!" [ref=f2e942] [cursor=pointer]:
+            - /url: https://mkt.naver.com/p1/atrb?channel_id=naver_pcsearchmktbanner&campaign_id=2606-knockit-001&target=https%3A%2F%2Fshopping.naver.com%2Fknockit%2Fhome%3Fdtm_source%3Dnaver_pcsearchmktbanner%26dtm_medium%3Dmktatrb_etc%26dtm_campaign%3D2606-knockit-001
+            - generic [ref=f2e944]:
+              - strong [ref=f2e945]: 열어보면 전부 내 취향, 노크잇
+              - paragraph [ref=f2e946]: 네이버 멤버십은 최대 1O% 적립!
+          - link "2026 FIFA 북중미 월드컵 네이버와 함께하세요" [ref=f2e947] [cursor=pointer]:
+            - /url: https://mkt.naver.com/p1/atrb?channel_id=naver_pcsearchmktbanner&campaign_id=2606-sports-001&material=naver_pcsearchmktbanner_001&target=https%3A%2F%2Fm.sports.naver.com%2Ffifaworldcup2026%3Fdtm_detail%3Dnaver_pcsearchmktbanner_001%26dtm_source%3Dnaver_pcsearchmktbanner%26dtm_medium%3Dmktatrb_etc%26dtm_campaign%3D2606-sports-001
+            - generic [ref=f2e949]:
+              - strong [ref=f2e950]: 2026 FIFA 북중미 월드컵
+              - paragraph [ref=f2e951]: 네이버와 함께하세요
+    - generic [ref=f2e952]:
+      - link "맨위로" [ref=f2e954] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=f2e955]: 맨위로
+      - generic [ref=f2e957]:
+        - link "전체서비스" [ref=f2e959] [cursor=pointer]:
+          - /url: https://www.naver.com/more.html
+        - link "이용약관" [ref=f2e961] [cursor=pointer]:
+          - /url: https://policy.naver.com/policy/service.html
+        - link "개인정보처리방침" [ref=f2e963] [cursor=pointer]:
+          - /url: https://policy.naver.com/policy/privacy.html
+          - strong [ref=f2e964]: 개인정보처리방침
+        - link "검색 고객센터" [ref=f2e966] [cursor=pointer]:
+          - /url: https://help.naver.com/alias/search/integration/main.naver
+        - link "© NAVER Corp." [ref=f2e968] [cursor=pointer]:
+          - /url: https://www.navercorp.com/

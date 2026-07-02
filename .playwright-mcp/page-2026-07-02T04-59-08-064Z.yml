@@ -1,0 +1,62 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - paragraph [ref=e5]:
+          - img [ref=e6]
+        - paragraph [ref=e19]: 매일 건강해지는 습관, 핏타민
+        - button "지금 앱 다운로드 하기" [ref=e21] [cursor=pointer]
+      - generic [ref=e24]:
+        - generic [ref=e25]:
+          - paragraph [ref=e26]: 앱을 다운로드 해주세요
+          - paragraph [ref=e27]: 핏타민은 모바일 앱으로 사용하실 수 있어요. 앱 다운로드 후 이용해주세요!
+        - button "확인" [ref=e29] [cursor=pointer]
+  - generic [ref=e32]:
+    - paragraph [ref=e34]: 로그인이 필요합니다.
+    - link "확인" [ref=e36] [cursor=pointer]:
+      - /url: javascript:void(0);
+    - link "" [ref=e37] [cursor=pointer]:
+      - /url: javascript:void(0);
+      - generic [ref=e38]: 
+  - generic [ref=e41]:
+    - paragraph [ref=e43]: 로그아웃 하시겠습니까?
+    - generic [ref=e44]:
+      - link "취소" [ref=e45] [cursor=pointer]:
+        - /url: javascript:void(0);
+      - link "확인" [ref=e46] [cursor=pointer]:
+        - /url: javascript:void(0);
+    - link "" [ref=e47] [cursor=pointer]:
+      - /url: javascript:void(0);
+      - generic [ref=e48]: 
+  - generic [ref=e51]:
+    - generic [ref=e52]:
+      - paragraph [ref=e53]:
+        - text: 자동결제에 실패하였습니다.
+        - text: 등록한 결제수단을 확인해주세요.
+      - paragraph [ref=e54]: 결제 실패 시 핏타민 수령이 불가합니다.
+    - generic [ref=e55]:
+      - button "오늘 그만보기" [ref=e56] [cursor=pointer]
+      - button "카드변경" [ref=e57] [cursor=pointer]
+  - generic [ref=e60]:
+    - paragraph [ref=e62]:
+      - text: 핏타민 최신 버전이 업데이트 되었습니다.
+      - text: 안정된 서비스 이용을 위해 업데이트 해주세요.
+    - generic [ref=e63]:
+      - link "나중에 하기" [ref=e64] [cursor=pointer]:
+        - /url: javascript:closeUpdatePopup();
+      - link "지금 업데이트" [ref=e65] [cursor=pointer]:
+        - /url: javascript:void(0);
+    - link "" [ref=e66] [cursor=pointer]:
+      - /url: javascript:closeUpdatePopup();
+      - generic [ref=e67]: 
+  - generic [ref=e70]:
+    - paragraph [ref=e72]:
+      - text: 핏타민 최신 버전이 업데이트 되었습니다.
+      - text: 안정된 서비스 이용을 위해 업데이트 해주세요.
+    - link "업데이트" [ref=e74] [cursor=pointer]:
+      - /url: javascript:void(0);
+  - paragraph [ref=e79]:
+    - text: 회원가입이 완료되었습니다.
+    - text: 추천인 코드는
+    - text: 회원정보수정 페이지에서 입력해주세요.
+  - text: X

@@ -1,0 +1,694 @@
+- generic [ref=f7e3]:
+  - generic [ref=f7e5]:
+    - generic [ref=f7e6]:
+      - img [ref=f7e8]
+      - generic [ref=f7e9] [cursor=pointer]: 영양제 질문
+      - generic [ref=f7e10] [cursor=pointer]: 맞춤설계
+      - generic [ref=f7e11] [cursor=pointer]: 건강분석
+    - generic [ref=f7e12]:
+      - generic [ref=f7e13] [cursor=pointer]:
+        - generic [ref=f7e14]: 앱으로 시작하기
+        - img [ref=f7e15]
+        - img [ref=f7e16]
+      - generic [ref=f7e17] [cursor=pointer]: 로그인/가입
+  - generic [ref=f7e18]:
+    - generic [ref=f7e20]:
+      - generic [ref=f7e21]:
+        - img [ref=f7e22]
+        - img [ref=f7e23]
+        - img [ref=f7e24]
+      - generic [ref=f7e25]:
+        - generic [ref=f7e26]:
+          - paragraph [ref=f7e27]:
+            - text: 내 혈압, 혈당
+            - text: 간 건강까지
+          - paragraph [ref=f7e28]: 건강검진 분석 받아요
+          - button "지금 나만의 맞춤 영양제 찾기" [ref=f7e29] [cursor=pointer]
+        - img "Lottie animation" [ref=f7e32]:
+          - img [ref=f7e34]
+      - generic [ref=f7e51]:
+        - img [ref=f7e52]
+        - img [ref=f7e53]
+        - img [ref=f7e54]
+    - generic:
+      - generic:
+        - generic:
+          - img
+          - generic:
+            - generic:
+              - img
+              - img
+            - generic:
+              - img
+            - generic: 나에게 꼭 맞게, 꼭 필요한 영양 성분을 설계해요
+            - generic:
+              - img
+              - img
+          - generic:
+            - img
+            - generic:
+              - generic:
+                - generic:
+                  - group "3 / 4":
+                    - img
+                  - group "4 / 4":
+                    - img
+                  - group "1 / 4":
+                    - img
+                  - group "2 / 4":
+                    - img
+                  - group "3 / 4":
+                    - img
+                  - group "4 / 4":
+                    - img
+                  - group "1 / 4":
+                    - img
+                  - group "2 / 4":
+                    - img
+          - generic:
+            - generic:
+              - generic:
+                - group "1 / 8":
+                  - img
+                - group "2 / 8":
+                  - img
+                - group "3 / 8":
+                  - img
+                - group "4 / 8":
+                  - img
+                - group "5 / 8":
+                  - img
+                - group "6 / 8":
+                  - img
+                - group "7 / 8":
+                  - img
+                - group "8 / 8":
+                  - img
+                - group "1 / 8":
+                  - img
+                - group "2 / 8":
+                  - img
+                - group "3 / 8":
+                  - img
+                - group "4 / 8":
+                  - img
+                - group "5 / 8":
+                  - img
+                - group "6 / 8":
+                  - img
+                - group "7 / 8":
+                  - img
+                - group "8 / 8":
+                  - img
+                - group "1 / 8":
+                  - img
+                - group "2 / 8":
+                  - img
+                - group "3 / 8":
+                  - img
+                - group "4 / 8":
+                  - img
+                - group "5 / 8":
+                  - img
+                - group "6 / 8":
+                  - img
+                - group "7 / 8":
+                  - img
+                - group "8 / 8":
+                  - img
+        - generic:
+          - generic:
+            - generic:
+              - img
+              - generic:
+                - paragraph: 100만+명
+              - paragraph: 누적 사용자수
+            - generic:
+              - img
+              - generic:
+                - paragraph: 15만+명
+              - paragraph: 섭취 기록 참여 수
+            - generic:
+              - img
+              - generic:
+                - paragraph: 15만+명
+              - paragraph: 설문 완료 수
+          - generic:
+            - paragraph: 2023년 1월 기준
+        - generic:
+          - generic:
+            - generic:
+              - group "4 / 4":
+                - generic:
+                  - img
+                  - img
+                  - generic:
+                    - generic:
+                      - generic: 꾸준히 섭취 가능하도록
+                      - generic: 데일리 섭취 케어
+              - group "1 / 4":
+                - generic:
+                  - img
+                  - img
+                  - generic:
+                    - generic:
+                      - generic: 50여가지 영양성분의
+                      - generic: 최적의 섭취 설계
+              - group "2 / 4":
+                - generic:
+                  - img
+                  - img
+                  - generic:
+                    - generic:
+                      - paragraph: 생활습관 분석
+                      - paragraph: 건강검진 의료데이터 분석
+                      - paragraph: 처방약 성분 분석
+              - group "3 / 4":
+                - generic:
+                  - img
+                  - img
+                  - generic:
+                    - generic:
+                      - generic: 섭취 중에도 궁금증이 생기면
+                      - generic: 약사와 실시간으로
+              - group "4 / 4":
+                - generic:
+                  - img
+                  - img
+                  - generic:
+                    - generic:
+                      - generic: 꾸준히 섭취 가능하도록
+                      - generic: 데일리 섭취 케어
+              - group "1 / 4":
+                - generic:
+                  - img
+                  - img
+                  - generic:
+                    - generic:
+                      - generic: 50여가지 영양성분의
+                      - generic: 최적의 섭취 설계
+        - generic:
+          - generic:
+            - generic:
+              - img
+              - img
+            - generic:
+              - text: 뭘 먹어야 할지 고민이라면
+              - text: 나만의 맞춤 영양제를 찾아보세요
+            - generic:
+              - img
+              - img
+          - generic:
+            - generic:
+              - generic:
+                - text: 지금 건강고민을 위한
+                - text: 필수 영양제를 추천해드릴게요
+              - img
+              - button "영양제 맞춤 설계"
+            - generic:
+              - generic:
+                - text: 영양제는 약사에게,
+                - text: 약사에게 상담받을 수 있어요
+              - img
+              - button "약사상담"
+          - generic:
+            - generic:
+              - img
+              - img
+            - img
+            - generic:
+              - img
+              - img
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - group "3 / 3":
+                    - generic:
+                      - generic:
+                        - img
+                        - generic:
+                          - paragraph:
+                            - text: 필요한만큼
+                            - text: 간편한 구독관리
+                          - paragraph: 필요한 만큼, 원하는 날짜에 맞춰 맘 편히 구독해요
+                  - group "1 / 3":
+                    - generic:
+                      - generic:
+                        - img
+                        - generic:
+                          - paragraph:
+                            - text: 섭취만 해도
+                            - text: 매월 최대 30% 할인
+                          - paragraph: 매일 섭취기록 하면 최대 30% 영양제가 할인돼요
+                  - group "2 / 3":
+                    - generic:
+                      - generic:
+                        - img
+                        - generic:
+                          - paragraph:
+                            - text: 실시간 약사상담
+                            - text: 평생 무료
+                          - paragraph: 핏타민 회원이라면 누구나, 약사와 1:1 무료상담
+                  - group "3 / 3":
+                    - generic:
+                      - generic:
+                        - img
+                        - generic:
+                          - paragraph:
+                            - text: 필요한만큼
+                            - text: 간편한 구독관리
+                          - paragraph: 필요한 만큼, 원하는 날짜에 맞춰 맘 편히 구독해요
+                  - group "1 / 3":
+                    - generic:
+                      - generic:
+                        - img
+                        - generic:
+                          - paragraph:
+                            - text: 섭취만 해도
+                            - text: 매월 최대 30% 할인
+                          - paragraph: 매일 섭취기록 하면 최대 30% 영양제가 할인돼요
+          - button "지금 앱으로 혜택 받기"
+        - generic:
+          - generic:
+            - generic:
+              - img
+              - img
+            - generic:
+              - paragraph: 오프라인에서도 맞춤 영양제
+              - paragraph: 핏타민 스토어 더현대 서울에서도 만날 수 있어요
+            - generic:
+              - img
+              - img
+          - generic:
+            - button "핏타민 스토어 방문 상담 예약하기":
+              - paragraph: 핏타민 스토어 방문 상담 예약하기
+              - img
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - img
+                - img
+              - generic:
+                - generic:
+                  - text: 맞춤 영양 설계를 위한
+                  - text: 검증된 전문 약사진
+                - generic:
+                  - text: 30명 이상의 전문 약사진이
+                  - text: 1:1로 영양제 고민을 해결해드려요
+              - generic:
+                - img
+                - img
+            - button "맞춤설계 신청하기"
+          - generic:
+            - generic:
+              - generic:
+                - group "2 / 4":
+                  - generic:
+                    - generic:
+                      - img
+                    - generic: 권기진 약사
+                    - generic: 수성온유 약국
+                    - generic: 상담 999+건
+                - group "3 / 4":
+                  - generic:
+                    - generic:
+                      - img
+                    - generic: 박선량 약사
+                    - generic: 마포삼성 약국
+                    - generic: 상담 999+건
+                - group "4 / 4":
+                  - generic:
+                    - generic:
+                      - img
+                    - generic: 변종석 약사
+                    - generic: 참바른 약국
+                    - generic: 상담 999+건
+                - group "1 / 4":
+                  - generic:
+                    - generic:
+                      - img
+                    - generic: 이준경 약사
+                    - generic: 삼성참약사 약국
+                    - generic: 상담 999+건
+                - group "2 / 4":
+                  - generic:
+                    - generic:
+                      - img
+                    - generic: 권기진 약사
+                    - generic: 수성온유 약국
+                    - generic: 상담 999+건
+                - group "3 / 4":
+                  - generic:
+                    - generic:
+                      - img
+                    - generic: 박선량 약사
+                    - generic: 마포삼성 약국
+                    - generic: 상담 999+건
+                - group "4 / 4":
+                  - generic:
+                    - generic:
+                      - img
+                    - generic: 변종석 약사
+                    - generic: 참바른 약국
+                    - generic: 상담 999+건
+                - group "1 / 4":
+                  - generic:
+                    - generic:
+                      - img
+                    - generic: 이준경 약사
+                    - generic: 삼성참약사 약국
+                    - generic: 상담 999+건
+                - group "2 / 4":
+                  - generic:
+                    - generic:
+                      - img
+                    - generic: 권기진 약사
+                    - generic: 수성온유 약국
+                    - generic: 상담 999+건
+                - group "3 / 4":
+                  - generic:
+                    - generic:
+                      - img
+                    - generic: 박선량 약사
+                    - generic: 마포삼성 약국
+                    - generic: 상담 999+건
+            - generic:
+              - generic:
+                - group "2 / 4":
+                  - generic:
+                    - generic:
+                      - img
+                    - generic: 김영안 약사
+                    - generic: 베리타스 약국
+                    - generic: 상담 192건
+                - group "3 / 4":
+                  - generic:
+                    - generic:
+                      - img
+                    - generic: 송정민 약사
+                    - generic: 핏타민 약국
+                    - generic: 상담 145건
+                - group "4 / 4":
+                  - generic:
+                    - generic:
+                      - img
+                    - generic: 민동준 약사
+                    - generic: 핏타민 약국
+                    - generic: 상담 64건
+                - group "1 / 4":
+                  - generic:
+                    - generic:
+                      - img
+                    - generic: 김정은 약사
+                    - generic: 가나안 약국
+                    - generic: 상담 232건
+                - group "2 / 4":
+                  - generic:
+                    - generic:
+                      - img
+                    - generic: 김영안 약사
+                    - generic: 베리타스 약국
+                    - generic: 상담 192건
+                - group "3 / 4":
+                  - generic:
+                    - generic:
+                      - img
+                    - generic: 송정민 약사
+                    - generic: 핏타민 약국
+                    - generic: 상담 145건
+                - group "4 / 4":
+                  - generic:
+                    - generic:
+                      - img
+                    - generic: 민동준 약사
+                    - generic: 핏타민 약국
+                    - generic: 상담 64건
+                - group "1 / 4":
+                  - generic:
+                    - generic:
+                      - img
+                    - generic: 김정은 약사
+                    - generic: 가나안 약국
+                    - generic: 상담 232건
+                - group "2 / 4":
+                  - generic:
+                    - generic:
+                      - img
+                    - generic: 김영안 약사
+                    - generic: 베리타스 약국
+                    - generic: 상담 192건
+                - group "3 / 4":
+                  - generic:
+                    - generic:
+                      - img
+                    - generic: 송정민 약사
+                    - generic: 핏타민 약국
+                    - generic: 상담 145건
+            - generic:
+              - generic:
+                - group "2 / 4":
+                  - generic:
+                    - generic:
+                      - img
+                    - generic: 이영주 약사
+                    - generic: 핏타민 약국
+                    - generic: 상담 63건
+                - group "3 / 4":
+                  - generic:
+                    - generic:
+                      - img
+                    - generic: 변지우 약사
+                    - generic: 핏타민 약국
+                    - generic: 상담 206건
+                - group "4 / 4":
+                  - generic:
+                    - generic:
+                      - img
+                    - generic: 남승연 약사
+                    - generic: 핏타민 약국
+                    - generic: 상담 295건
+                - group "1 / 4":
+                  - generic:
+                    - generic:
+                      - img
+                    - generic: 조현경 약사
+                    - generic: 핏타민 약국
+                    - generic: 상담 211건
+                - group "2 / 4":
+                  - generic:
+                    - generic:
+                      - img
+                    - generic: 이영주 약사
+                    - generic: 핏타민 약국
+                    - generic: 상담 63건
+                - group "3 / 4":
+                  - generic:
+                    - generic:
+                      - img
+                    - generic: 변지우 약사
+                    - generic: 핏타민 약국
+                    - generic: 상담 206건
+                - group "4 / 4":
+                  - generic:
+                    - generic:
+                      - img
+                    - generic: 남승연 약사
+                    - generic: 핏타민 약국
+                    - generic: 상담 295건
+                - group "1 / 4":
+                  - generic:
+                    - generic:
+                      - img
+                    - generic: 조현경 약사
+                    - generic: 핏타민 약국
+                    - generic: 상담 211건
+                - group "2 / 4":
+                  - generic:
+                    - generic:
+                      - img
+                    - generic: 이영주 약사
+                    - generic: 핏타민 약국
+                    - generic: 상담 63건
+                - group "3 / 4":
+                  - generic:
+                    - generic:
+                      - img
+                    - generic: 변지우 약사
+                    - generic: 핏타민 약국
+                    - generic: 상담 206건
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - img
+                - img
+              - generic:
+                - generic:
+                  - text: 언제 어디서든
+                  - text: 원하는 대로 맞춤 상담
+                - generic: 채팅, 화상으로 간편하게 상담할 수 있어요
+              - generic:
+                - img
+                - img
+            - button "지금 약사상담 신청하기"
+          - generic:
+            - img
+        - generic:
+          - generic:
+            - generic:
+              - img
+              - img
+            - generic:
+              - paragraph: 지성인보다 더 정확하게,
+              - paragraph: 전문 약사의 영양제 고민해결
+            - generic:
+              - img
+              - img
+          - generic:
+            - generic:
+              - paragraph: 새로 나온 질문을 확인해보세요!
+              - button "더보기 1/6":
+                - img
+                - paragraph: 더보기
+                - paragraph: 1/6
+            - generic:
+              - generic:
+                - generic: 관절/뼈 건강
+                - generic: Q. 직업상 무릎통증이 있어요
+                - generic: 택배일을 하면서 계단을 많이 오르락 내리락하는데 무릎 관절이랑 뼈쪽에 통증이 많이 보이고 있습니다. 관절이나 뼈쪽에 도움을 주는 영양제 어디 없을까요?
+                - generic:
+                  - generic:
+                    - generic:
+                      - img
+                      - img
+                      - img
+                    - paragraph: 약사가 답변을했어요!
+                  - generic: 2023.12.12
+              - generic:
+                - generic: 영양제 조합
+                - generic: Q. 임산부 영양제 조합 괜찮을까요
+                - generic: 임신 초기 입니다 5주 . 임신전부터 먹고있던 영양제에 임신 알고부터 비타민 d도 추가하였습니다 . 과한 부분이 있을까요?? 조절이 필요한 부분이 있으면 알려주세요
+                - generic:
+                  - generic:
+                    - generic:
+                      - img
+                    - paragraph: 약사의 답변을 기다리고 있어요
+                  - generic: 2023.12.9
+              - generic:
+                - generic: 영양제 조합
+                - generic: Q. 요산관리에 도움이 되는 영양제 추천해주세요
+                - generic: 비타민b가 운동에 도움이 된다하여 먹으려 했는데 비타민b6가 요산의 배출을 방해할 수 있다고 해서요 이런 경우에도 통풍이 걸릴 가능성이 있나요?
+                - generic:
+                  - generic:
+                    - generic:
+                      - img
+                    - paragraph: 약사의 답변을 기다리고 있어요
+                  - generic: 2023.11.21
+              - generic:
+                - generic: 영양제 조합
+                - generic: Q. 코큐텐의 효과가 무엇인가요?
+                - generic: 코큐텐의 정확한 효과 효능은 무엇인가요? 항산화성이 강하다는 말은 뭘 뜻하는지 궁금합니다.
+                - generic:
+                  - generic:
+                    - generic:
+                      - img
+                      - img
+                      - img
+                    - paragraph: 약사가 답변을했어요!
+                  - generic: 2023.11.20
+          - generic:
+            - button "더 많은 영양제 질문 보기"
+            - button "영양제 질문 남기기"
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - img
+                - img
+              - generic:
+                - img
+                - paragraph: 꼭 먹어야할 권장 섭취시간에 잊지 않고 챙길 수 있게
+              - generic:
+                - img
+                - img
+            - generic:
+              - generic:
+                - paragraph:
+                  - text: 아무리 좋은 영양제라도
+                  - text: 꾸준히 먹어야 보배!
+                - paragraph: 섭취하기만 해도 영양제 가격이 할인돼요
+                - img
+              - generic:
+                - img
+            - generic:
+              - generic:
+                - paragraph: 영양성분별 권장 섭취시간
+                - paragraph:
+                  - text: 영양성분별 섭취 시간과
+                  - text: 도움이 되는 조합을 알려드려요
+              - generic:
+                - img
+            - generic:
+              - generic:
+                - paragraph: 섭취한 날 만큼 1% 할인
+                - paragraph:
+                  - text: 매일 섭취하고 기록하면
+                  - text: 최대 30% 영양제가 할인돼요
+              - generic:
+                - img
+        - generic:
+          - generic:
+            - generic:
+              - img
+              - img
+            - generic:
+              - generic: 지금 핏타민에서 맞춤 영양제를 시작해보세요
+            - generic:
+              - img
+              - img
+          - generic:
+            - generic:
+              - group "3 / 3":
+                - img
+              - group "1 / 3":
+                - img
+              - group "2 / 3":
+                - img
+              - group "3 / 3":
+                - img
+              - group "1 / 3":
+                - img
+            - generic:
+              - button:
+                - img
+              - button:
+                - img
+        - generic:
+          - generic:
+            - button:
+              - img
+            - button:
+              - img
+          - generic:
+            - generic: 고객센터 (평일 오전 9시 - 오후 5시 운영)
+            - generic:
+              - generic:
+                - paragraph: 문의전화
+                - paragraph: 고객전용 이메일
+                - paragraph: 사업제휴 이메일
+              - generic:
+                - paragraph: 1661-4739
+                - paragraph: help.fitamin@kthd.co.kr
+                - paragraph: fitamin.biz@kthd.co.kr
+          - generic:
+            - generic [ref=f7e55]:
+              - paragraph [ref=f7e56]: 핏타민 사업자정보
+              - img [ref=f7e57]
+            - generic:
+              - paragraph: 이용약관
+              - separator
+              - paragraph: 개인정보처리방침
+              - separator
+              - paragraph: 규제특례 고지사항
