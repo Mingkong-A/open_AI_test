@@ -10,3 +10,4 @@ __pycache__/
 *.db-wal
 *.joblib
 SYNTHETIC_PHR_MEDICAL_v4_FINAL_KR_HEADER.csv
+.playwright-mcp/
