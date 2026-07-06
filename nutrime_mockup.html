@@ -426,7 +426,7 @@
         <h1>Nutri<span>.</span>Me</h1>
       </div>
     </div>
-    <p><b>검진 데이터로 판단하고, 생활 데이터로 보정하며, 약사가 최종 확인하는 맞춤 영양제 관리 서비스.</b> OCR · 웨어러블 · KNHANES ML 기반.</p>
+    <p><b>건강보험 검진 데이터로 초기 기준선을 만들고, 생활 모니터링으로 추천과 정기배송 구성을 계속 조정하는 AI 영양제 관리 플랫폼</b> 건강보험 API · 웨어러블 · KNHANES ML · 생활 모니터링 기반</p>
     <span class="tag">발표용 목업 · v2.8</span>
   </header>
 
@@ -459,7 +459,7 @@
 
             <div class="card upload">
               <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></div>
-              <div class="tx"><b>검진 결과지 올리기</b><small>사진 찍으면 수치를 자동으로 읽어요</small></div>
+              <div class="tx"><b>건강보험 검진 데이터 연동</b><small>간편인증 후 최근 건강검진 수치를 불러와요</small></div>
               <span class="go">›</span>
             </div>
 
@@ -593,6 +593,84 @@
 
             <button class="cta">추천 조합 담기 · 42,000원</button>
             <button class="cta ghost">1:1 약사 상담 예약</button>
+
+            <div class="card tight">
+              <div class="card-h"><span class="t">AI 추천 등급</span><span class="m">A~E 5단계</span></div>
+              <div style="display:flex;gap:3px;margin-bottom:8px">
+                <span style="flex:1;text-align:center;font-size:10px;font-weight:700;padding:5px 2px;border-radius:6px;background:#2BA37C;color:#fff">A<br><small style="font-weight:400;font-size:9px">적극추천</small></span>
+                <span style="flex:1;text-align:center;font-size:10px;font-weight:700;padding:5px 2px;border-radius:6px;background:#4A90D9;color:#fff">B<br><small style="font-weight:400;font-size:9px">추천가능</small></span>
+                <span style="flex:1;text-align:center;font-size:10px;font-weight:700;padding:5px 2px;border-radius:6px;background:#8A968F;color:#fff">C<br><small style="font-weight:400;font-size:9px">현상유지</small></span>
+                <span style="flex:1;text-align:center;font-size:10px;font-weight:700;padding:5px 2px;border-radius:6px;background:#C98A22;color:#fff">D<br><small style="font-weight:400;font-size:9px">추가 구매 비권장</small></span>
+                <span style="flex:1;text-align:center;font-size:10px;font-weight:700;padding:5px 2px;border-radius:6px;background:#B4584A;color:#fff">E<br><small style="font-weight:400;font-size:9px">약사 확인 필요</small></span>
+              </div>
+              <div style="font-size:11px;color:var(--ink-soft)">
+                <div style="display:flex;justify-content:space-between;padding:3px 0"><span>비타민 D</span><span style="font-weight:600;color:var(--jade)">A · 우선 제안</span></div>
+                <div style="display:flex;justify-content:space-between;padding:3px 0"><span>오메가-3</span><span style="font-weight:600;color:var(--jade)">A · 우선 제안</span></div>
+                <div style="display:flex;justify-content:space-between;padding:3px 0"><span>마그네슘</span><span style="font-weight:600;color:#4A90D9">B · 선택 가능</span></div>
+                <div style="display:flex;justify-content:space-between;padding:3px 0"><span>유산균</span><span style="font-weight:600;color:#8A968F">C · 현상 유지</span></div>
+                <div style="display:flex;justify-content:space-between;padding:3px 0;border-bottom:0"><span>비타민 C 고용량</span><span style="font-weight:600;color:#C98A22">D · 추가 구매 비권장</span></div>
+              </div>
+            </div>
+
+            <div class="card tight" style="border:2px solid var(--jade);background:var(--jade-soft)">
+              <div class="card-h"><span class="t" style="color:var(--brand)">📦 3개월 정기배송 패키지</span><span class="m" style="color:var(--jade);font-weight:700">16% 할인</span></div>
+              <div style="display:flex;align-items:baseline;gap:6px;margin:6px 0">
+                <span style="font-family:var(--mono);font-size:22px;font-weight:600;color:var(--brand)">32,000</span><span style="font-size:12px;color:var(--ink-soft)">원/월</span>
+                <span style="font-size:11px;color:var(--ink-faint);text-decoration:line-through;margin-left:auto">38,000원</span>
+              </div>
+              <div style="font-size:10.5px;color:var(--ink-soft);margin-bottom:8px">비타민D + 오메가-3 + 마그네슘 · 3개월분</div>
+              <div style="display:flex;gap:4px;margin-bottom:8px">
+                <button style="flex:1;border:1px solid var(--line-soft);border-radius:8px;padding:6px;font-family:var(--sans);font-size:11px;font-weight:600;background:var(--surface);color:var(--ink-soft);cursor:pointer">1개월</button>
+                <button style="flex:1;border:1px solid var(--jade);border-radius:8px;padding:6px;font-family:var(--sans);font-size:11px;font-weight:600;background:var(--jade-soft);color:var(--brand);cursor:pointer">3개월</button>
+                <button style="flex:1;border:1px solid var(--line-soft);border-radius:8px;padding:6px;font-family:var(--sans);font-size:11px;font-weight:600;background:var(--surface);color:var(--ink-soft);cursor:pointer">6개월</button>
+              </div>
+              <div style="font-size:10.5px;color:var(--ink-soft);margin-bottom:6px;line-height:1.7">
+                <div>📦 <b>다음 배송일:</b> 2026.01.15</div>
+                <div>📐 <b>다음 재측정:</b> D-12</div>
+                <div>💊 <b>복용률:</b> 71% · 구성 조정은 재측정 이후 자동 제안</div>
+              </div>
+              <div style="display:flex;gap:6px;margin-bottom:6px">
+                <button style="flex:1;border:0;border-radius:8px;padding:7px;font-family:var(--sans);font-size:10px;font-weight:600;background:rgba(255,255,255,0.5);color:var(--brand);cursor:pointer">⏸ 일시정지</button>
+                <button style="flex:1;border:0;border-radius:8px;padding:7px;font-family:var(--sans);font-size:10px;font-weight:600;background:rgba(255,255,255,0.5);color:var(--brand);cursor:pointer">⚙ 구성 변경</button>
+                <button style="flex:1;border:0;border-radius:8px;padding:7px;font-family:var(--sans);font-size:10px;font-weight:600;background:rgba(255,255,255,0.5);color:var(--brand);cursor:pointer">👤 약사 검토</button>
+              </div>
+              <button class="cta" style="background:var(--brand);font-size:12px;padding:11px">정기배송 시작하기</button>
+            </div>
+
+            <div class="card tight">
+              <div class="card-h"><span class="t">📊 추천 점수 상세</span><span class="m">비타민D</span></div>
+              <div style="font-size:10.5px;line-height:1.8;color:var(--ink-soft)">
+                <div style="display:flex;justify-content:space-between"><span>H 건강보험 검진 기반</span><span style="font-family:var(--mono);font-weight:600;color:var(--ink)">5</span></div>
+                <div style="display:flex;justify-content:space-between"><span>L 생활습관 문진</span><span style="font-family:var(--mono);font-weight:600;color:var(--ink)">9</span></div>
+                <div style="display:flex;justify-content:space-between"><span>M 생활 모니터링 보정</span><span style="font-family:var(--mono);font-weight:600;color:var(--ink)">6</span></div>
+                <div style="display:flex;justify-content:space-between"><span>G 사용자 목표</span><span style="font-family:var(--mono);font-weight:600;color:var(--ink)">5</span></div>
+                <div style="display:flex;justify-content:space-between"><span>P ML 부족 가능성</span><span style="font-family:var(--mono);font-weight:600;color:var(--ink)">10.8</span></div>
+                <div style="display:flex;justify-content:space-between"><span>R 근거 신뢰도</span><span style="font-family:var(--mono);font-weight:600;color:var(--ink)">4</span></div>
+                <div style="display:flex;justify-content:space-between"><span>O 중복 섭취 감점</span><span style="font-family:var(--mono);font-weight:600;color:var(--clay)">-10</span></div>
+                <div style="display:flex;justify-content:space-between;border-bottom:1px solid var(--line-soft);padding-bottom:4px"><span>U 과다 섭취 감점</span><span style="font-family:var(--mono);font-weight:600;color:var(--ink)">0</span></div>
+                <div style="display:flex;justify-content:space-between;padding-top:4px"><span style="font-weight:700;color:var(--brand)">Final Score</span><span style="font-family:var(--mono);font-weight:700;color:var(--brand);font-size:13px">29.8</span></div>
+              </div>
+              <div style="font-size:10px;color:var(--ink-faint);padding:6px 8px;background:var(--surface-2);border-radius:8px;margin-top:6px">
+                D등급 · 추가 구매 비권장 / 실측 확인 또는 약사 검토 권장<br>
+                ML이 부족 가능성을 높게 예측하더라도, 이미 복용 중이거나 근거 신뢰도가 낮으면 추가 구매를 권하지 않습니다.
+              </div>
+            </div>
+
+            <div class="card tight">
+              <div class="card-h"><span class="t">🏷 제품 매칭 근거</span><span class="m">비타민D 1000IU</span></div>
+              <div style="font-size:10.5px;line-height:1.8;color:var(--ink-soft)">
+                <div style="display:flex;justify-content:space-between"><span>성분 적합성</span><span style="font-family:var(--mono);font-weight:600;color:var(--jade)">35/35</span></div>
+                <div style="display:flex;justify-content:space-between"><span>함량 적절성</span><span style="font-family:var(--mono);font-weight:600;color:var(--jade)">22/25</span></div>
+                <div style="display:flex;justify-content:space-between"><span>중복 최소화</span><span style="font-family:var(--mono);font-weight:600;color:var(--jade)">15/15</span></div>
+                <div style="display:flex;justify-content:space-between"><span>가격 효율성</span><span style="font-family:var(--mono);font-weight:600;color:var(--jade)">8/10</span></div>
+                <div style="display:flex;justify-content:space-between"><span>복용 편의성</span><span style="font-family:var(--mono);font-weight:600;color:var(--jade)">9/10</span></div>
+                <div style="display:flex;justify-content:space-between"><span>주의 문구 안전성</span><span style="font-family:var(--mono);font-weight:600;color:var(--jade)">5/5</span></div>
+                <div style="display:flex;justify-content:space-between;border-top:1px solid var(--line-soft);padding-top:4px;margin-top:2px"><span style="font-weight:600;color:var(--brand)">총점</span><span style="font-family:var(--mono);font-weight:700;color:var(--brand)">94점</span></div>
+              </div>
+              <div style="font-size:10px;color:var(--ink-faint);padding:6px 8px;background:var(--surface-2);border-radius:8px;margin-top:6px">
+                성분 필요성 점수가 높은 후보만 제품 DB와 매칭되며, 함량·중복·가격·주의문구를 비교해 실제 구매 후보를 선정합니다.
+              </div>
+            </div>
           </div>
           <nav class="nav">
             <a href="#"><svg viewBox="0 0 24 24" fill="none"><path d="M3 10l9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>홈</a>
@@ -604,16 +682,16 @@
       </div>
     </section>
 
-    <!-- ========== 04 재측정 증명 ========== -->
+    <!-- ========== 04 재측정 리포트 ========== -->
     <section class="cell">
-      <div class="eyebrow"><span class="no">04</span><span class="lbl">재측정 증명</span><span class="sub">실측 변화</span></div>
+      <div class="eyebrow"><span class="no">04</span><span class="lbl">재측정 리포트</span><span class="sub">실측 변화</span></div>
       <div class="phone">
         <div class="screen">
           <div class="statusbar"><span>9:41</span><span class="dots"><i></i><i></i><i></i><span class="bat"></span></span></div>
           <div class="view sr-scroll">
-            <div class="apptop"><div><div class="hi">3개월 후 재측정</div><div class="nm">수치가 이렇게 바뀌었어요</div></div></div>
+            <div class="apptop"><div><div class="hi">3개월 후 재측정</div><div class="nm">3개월 전후 수치 변화를 확인해요</div></div></div>
 
-            <div class="delta"><span class="chip">2개 지표 기준 범위 도달</span> 09.10 → 12.10</div>
+            <div class="delta"><span class="chip">2개 지표 기준 범위에 가까워짐</span> 09.10 → 12.10</div>
 
             <div class="card">
               <div class="gauge" style="margin-top:2px">
@@ -671,50 +749,73 @@
       </div>
     </section>
 
-    <!-- ========== 05 검진 결과 OCR 업로드 ========== -->
+    <!-- ========== 05 건강보험 검진 연동 ========== -->
     <section class="cell">
-      <div class="eyebrow"><span class="no">05</span><span class="lbl">검진 결과 OCR</span><span class="sub">건강검진 연동</span></div>
+      <div class="eyebrow"><span class="no">05</span><span class="lbl">건강보험 검진 연동</span><span class="sub">건강보험 연동</span></div>
       <div class="phone">
         <div class="screen">
           <div class="statusbar"><span>9:41</span><span class="dots"><i></i><i></i><i></i><span class="bat"></span></span></div>
           <div class="view sr-scroll">
             <div class="apptop">
-              <div><div class="hi">건강검진 결과</div><div class="nm">결과지 업로드</div></div>
+              <div><div class="hi">건강보험 검진 연동</div><div class="nm">간편인증으로 최근 검진 데이터를 불러옵니다</div></div>
               <span class="badge user">사용자</span>
             </div>
 
-            <div class="ocr-frame">
-              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
-              <span class="hint">검진 결과지를 사진으로 찍어주세요</span>
-              <span class="corner tl"></span><span class="corner tr"></span>
-              <span class="corner bl"></span><span class="corner br"></span>
-            </div>
-            <div class="ocr-before">
-              <span class="btn-line">📷 사진 촬영</span>
-              <span class="btn-line" style="margin-left:8px">📁 앨범에서 선택</span>
-            </div>
-
-            <div class="ocr-loading">
-              <span class="spinner"></span> AI가 수치를 읽고 있습니다...
+            <div class="card brand" style="padding:16px 14px">
+              <div style="text-align:center">
+                <div style="font-size:28px;margin-bottom:6px">🔐</div>
+                <div style="font-size:13px;font-weight:700;margin-bottom:4px">본인인증 및 연동</div>
+                <div style="font-size:10.5px;opacity:0.8">건강보험공단 마이헬스웨이를 통해<br>최근 건강검진 데이터를 불러옵니다</div>
+              </div>
+              <div style="display:flex;flex-direction:column;gap:4px;margin-top:10px;font-size:10.5px">
+                <div style="display:flex;gap:6px;align-items:center;padding:4px 0;border-bottom:1px solid rgba(255,255,255,0.12)">
+                  <span style="display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;background:var(--jade);color:#fff;font-size:9px;font-weight:700;flex:none">1</span>
+                  <span>본인인증</span>
+                  <span style="margin-left:auto;font-size:9px;color:var(--jade-soft)">✅ 완료</span>
+                </div>
+                <div style="display:flex;gap:6px;align-items:center;padding:4px 0;border-bottom:1px solid rgba(255,255,255,0.12)">
+                  <span style="display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;background:var(--jade);color:#fff;font-size:9px;font-weight:700;flex:none">2</span>
+                  <span>데이터 활용 동의</span>
+                  <span style="margin-left:auto;font-size:9px;color:var(--jade-soft)">✅ 완료</span>
+                </div>
+                <div style="display:flex;gap:6px;align-items:center;padding:4px 0;border-bottom:1px solid rgba(255,255,255,0.12)">
+                  <span style="display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;background:var(--jade);color:#fff;font-size:9px;font-weight:700;flex:none">3</span>
+                  <span>최근 건강검진 데이터 수신</span>
+                  <span style="margin-left:auto;font-size:9px;color:var(--jade-soft)">✅ 완료</span>
+                </div>
+                <div style="display:flex;gap:6px;align-items:center;padding:4px 0;border-bottom:1px solid rgba(255,255,255,0.12)">
+                  <span style="display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;background:var(--jade);color:#fff;font-size:9px;font-weight:700;flex:none">4</span>
+                  <span>내부 표준 항목 매핑</span>
+                  <span style="margin-left:auto;font-size:9px;color:var(--jade-soft)">✅ 완료</span>
+                </div>
+                <div style="display:flex;gap:6px;align-items:center;padding:4px 0">
+                  <span style="display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;background:var(--jade);color:#fff;font-size:9px;font-weight:700;flex:none">5</span>
+                  <span>단위 및 기준 범위 정규화</span>
+                  <span style="margin-left:auto;font-size:9px;color:var(--jade-soft)">✅ 완료</span>
+                </div>
+              </div>
             </div>
 
             <div class="card tight">
-              <div class="card-h"><span class="t">추출된 검진 수치</span><span class="m">확인 후 수정 가능</span></div>
+              <div class="card-h"><span class="t">📋 연동된 검진 수치</span><span class="m">2025 건강검진</span></div>
               <table class="ocr-table">
-                <tr><th>항목</th><th>결과</th><th>정상</th></tr>
-                <tr><td>공복혈당</td><td class="val"><span class="edit">108</span></td><td style="color:var(--sun)">70-100</td></tr>
-                <tr><td>총콜레스테롤</td><td class="val"><span class="edit">224</span></td><td style="color:var(--sun)">125-200</td></tr>
+                <tr><th>항목</th><th>결과값</th><th>참고 범위</th></tr>
+                <tr><td>공복혈당</td><td class="val">108</td><td style="color:var(--sun)">70-100</td></tr>
+                <tr><td>총콜레스테롤</td><td class="val">224</td><td style="color:var(--sun)">125-200</td></tr>
                 <tr><td>HDL</td><td class="val">48</td><td style="color:var(--jade)">40-60</td></tr>
+                <tr><td>LDL</td><td class="val">142</td><td style="color:var(--sun)">0-130</td></tr>
                 <tr><td>중성지방</td><td class="val">132</td><td style="color:var(--jade)">50-150</td></tr>
-                <tr><td>AST</td><td class="val">22</td><td style="color:var(--jade)">0-40</td></tr>
-                <tr><td>ALT</td><td class="val">18</td><td style="color:var(--jade)">0-40</td></tr>
+                <tr><td>AST (GOT)</td><td class="val">22</td><td style="color:var(--jade)">0-40</td></tr>
+                <tr><td>ALT (GPT)</td><td class="val">18</td><td style="color:var(--jade)">0-40</td></tr>
+                <tr><td>γ-GTP</td><td class="val">24</td><td style="color:var(--jade)">0-64</td></tr>
                 <tr><td>크레아티닌</td><td class="val">0.9</td><td style="color:var(--jade)">0.7-1.2</td></tr>
+                <tr><td>eGFR</td><td class="val">87</td><td style="color:var(--jade)">60+</td></tr>
+                <tr><td style="border:0">BMI</td><td class="val" style="border:0">23.1</td><td style="border:0;color:var(--jade)">18.5-24.9</td></tr>
               </table>
             </div>
 
-            <div class="card tight" style="border:1px dashed var(--jade)">
-              <div class="rowline"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>마이헬스웨이 연동 <span class="badge v2">v2 예정</span></div>
-              <div style="font-size:11px;color:var(--ink-soft);margin-top:4px">건강보험공단 검진·투약 데이터를 자동으로 불러옵니다</div>
+            <div style="font-size:10.5px;color:var(--ink-faint);padding:6px 8px;background:var(--surface-2);border-radius:8px;text-align:center">
+              연동이 어려운 경우 <b style="color:var(--brand);cursor:pointer">결과지 직접 입력</b> 또는 <b style="color:var(--brand);cursor:pointer">OCR 업로드</b>
             </div>
 
             <button class="cta">AI 분석 시작하기</button>
@@ -773,7 +874,7 @@
             <div class="card tight">
               <div class="card-h"><span class="t">간소화 리포트</span></div>
               <div class="nut"><span class="dot d-low"></span><span class="nm">비타민 D<small>추정 12 ng/mL</small></span><span class="pill p-low">부족</span></div>
-              <div class="nut"><span class="dot d-low"></span><span class="nm">오메가-3<small>HDL 개선 도움</small></span><span class="pill p-low">부족</span></div>
+              <div class="nut"><span class="dot d-low"></span><span class="nm">오메가-3<small>HDL 변화 도움</small></span><span class="pill p-low">부족</span></div>
               <div class="nut" style="border:0"><span class="dot d-ok"></span><span class="nm">비타민 B12<small>충분</small></span><span class="pill p-ok">충분</span></div>
             </div>
 
@@ -891,12 +992,12 @@
             <div class="card tight">
               <div class="card-h"><span class="t">2024 → 2025 변화</span></div>
               <div class="compare-row">
-                <div class="ci"><div class="cn">공복혈당</div><div class="cv" style="color:var(--jade)">112→108</div><div class="cy">↓ 개선</div></div>
-                <div class="ci"><div class="cn">총콜레스테롤</div><div class="cv" style="color:var(--clay)">236→224</div><div class="cy">↓ 개선중</div></div>
-                <div class="ci"><div class="cn">HDL</div><div class="cv" style="color:var(--jade)">44→48</div><div class="cy">↑ 개선</div></div>
+                <div class="ci"><div class="cn">공복혈당</div><div class="cv" style="color:var(--jade)">112→108</div><div class="cy">↓ 변화</div></div>
+                <div class="ci"><div class="cn">총콜레스테롤</div><div class="cv" style="color:var(--clay)">236→224</div><div class="cy">↓ 변화중</div></div>
+                <div class="ci"><div class="cn">HDL</div><div class="cv" style="color:var(--jade)">44→48</div><div class="cy">↑ 변화</div></div>
               </div>
               <div class="compare-row" style="border:0">
-                <div class="ci"><div class="cn">중성지방</div><div class="cv" style="color:var(--jade)">178→142</div><div class="cy">↓ 개선</div></div>
+                <div class="ci"><div class="cn">중성지방</div><div class="cv" style="color:var(--jade)">178→142</div><div class="cy">↓ 변화</div></div>
                 <div class="ci"><div class="cn">BMI</div><div class="cv" style="color:var(--ink)">23.5→23.1</div><div class="cy">→ 유지</div></div>
                 <div class="ci"></div>
               </div>
@@ -914,9 +1015,308 @@
       </div>
     </section>
 
+    <!-- ========== 09 데이터 통합 파이프라인 ========== -->
+    <section class="cell">
+      <div class="eyebrow"><span class="no">09</span><span class="lbl">데이터 파이프라인</span><span class="sub">4대 통합</span></div>
+      <div class="phone">
+        <div class="screen">
+          <div class="statusbar"><span>9:41</span><span class="dots"><i></i><i></i><i></i><span class="bat"></span></span></div>
+          <div class="view sr-scroll">
+            <div class="apptop">
+              <div><div class="hi">데이터 통합 파이프라인</div><div class="nm">4대 데이터 → 통합 분석</div></div>
+              <span class="badge user">사용자</span>
+            </div>
+
+            <div style="font-size:11px;color:var(--ink-soft);margin-bottom:10px;text-align:center;font-weight:600">4대 데이터 소스 → 통합 건강 프로파일</div>
+
+            <div class="card tight" style="padding:10px 14px;background:var(--surface)">
+              <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px">
+                <span style="font-size:18px">🏥</span>
+                <div><b style="font-size:12px">건강보험 API</b><br><small style="font-size:10px;color:var(--ink-soft)">건강검진 + 투약 이력</small></div>
+                <span style="margin-left:auto;font-size:11px;color:var(--jade)">→</span>
+              </div>
+              <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px">
+                <span style="font-size:18px">⌚</span>
+                <div><b style="font-size:12px">웨어러블</b><br><small style="font-size:10px;color:var(--ink-soft)">Health API · 수면/활동량/HRV</small></div>
+                <span style="margin-left:auto;font-size:11px;color:var(--jade)">→</span>
+              </div>
+              <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px">
+                <span style="font-size:18px">💬</span>
+                <div><b style="font-size:12px">LLM 문진</b><br><small style="font-size:10px;color:var(--ink-soft)">생활습관 · 식단 · 복용약</small></div>
+                <span style="margin-left:auto;font-size:11px;color:var(--jade)">→</span>
+              </div>
+              <div style="display:flex;align-items:center;gap:8px;margin-bottom:0">
+                <span style="font-size:18px">💊</span>
+                <div><b style="font-size:12px">성분 DB</b><br><small style="font-size:10px;color:var(--ink-soft)">현재 영양제 성분 분석</small></div>
+                <span style="margin-left:auto;font-size:11px;color:var(--jade)">→</span>
+              </div>
+            </div>
+
+            <div class="card brand" style="text-align:center;padding:12px">
+              <div style="font-size:13px;font-weight:700;margin-bottom:4px">통합 건강 프로파일 DB</div>
+              <div style="font-size:10.5px;opacity:0.8">Single User Health Profile</div>
+              <div style="display:flex;gap:6px;margin-top:8px;justify-content:center">
+                <span style="font-size:10px;background:rgba(255,255,255,0.15);padding:3px 8px;border-radius:999px">실측값 판정</span>
+                <span style="font-size:10px;background:rgba(255,255,255,0.15);padding:3px 8px;border-radius:999px">추천 점수화</span>
+                <span style="font-size:10px;background:rgba(255,255,255,0.15);padding:3px 8px;border-radius:999px">XGBoost</span>
+              </div>
+            </div>
+
+            <div style="display:flex;align-items:center;gap:8px;padding:4px 0;justify-content:center">
+              <span style="font-size:14px;color:var(--jade)">⬇</span>
+              <span style="font-size:11px;color:var(--ink-soft)">AI 분석 엔진</span>
+              <span style="font-size:14px;color:var(--jade)">⬇</span>
+              <span style="font-size:11px;color:var(--ink-soft)">약사 검토 (HITL)</span>
+            </div>
+
+            <div style="font-size:10px;color:var(--ink-faint);padding:6px 8px;background:var(--surface-2);border-radius:8px;margin-top:2px">
+              <div>📥 입력: 검진 주요 수치 + 검진 6종 + 생활습관 5종 + 복용약</div>
+              <div>🧠 엔진: KNHANES XGBoost + SHAP · 정확도 84%</div>
+              <div>📤 출력: 성분별 필요 가능성 · 섭취 후보 용량 · 약사 확인 리포트</div>
+            </div>
+
+            <button class="cta ghost">전체 데이터 소스 보기</button>
+          </div>
+          <nav class="nav">
+            <a href="#"><svg viewBox="0 0 24 24" fill="none"><path d="M3 10l9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>홈</a>
+            <a href="#"><svg viewBox="0 0 24 24" fill="none"><path d="M4 19V5M4 19h16M8 15v-4M12 15V8M16 15v-6"/></svg>분석</a>
+            <a href="#" class="on"><svg viewBox="0 0 24 24" fill="none"><path d="M10.5 3.5l10 10a5 5 0 0 1-7 7l-10-10a5 5 0 0 1 7-7zM7 7l10 10"/></svg>추천</a>
+            <a href="#"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>기록</a>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 10 약사 대시보드 ========== -->
+    <section class="cell">
+      <div class="eyebrow"><span class="no">10</span><span class="lbl">약사 대시보드</span><span class="sub">전문가 검토</span></div>
+      <div class="phone">
+        <div class="screen">
+          <div class="statusbar"><span>9:41</span><span class="dots"><i></i><i></i><i></i><span class="bat"></span></span></div>
+          <div class="view sr-scroll">
+            <div class="apptop">
+              <div><div class="hi">약사 대시보드</div><div class="nm">온누리약점 · 김약사</div></div>
+              <span style="font-size:11px;color:var(--ink-faint)">2026.07.02</span>
+            </div>
+
+            <div style="display:flex;gap:8px;margin-bottom:10px">
+              <div style="flex:1;text-align:center;padding:8px;background:var(--surface);border:1px solid var(--line-soft);border-radius:10px">
+                <div style="font-family:var(--mono);font-size:20px;font-weight:600;color:var(--brand)">3</div>
+                <div style="font-size:10px;color:var(--ink-soft)">방문 고객</div>
+              </div>
+              <div style="flex:1;text-align:center;padding:8px;background:var(--surface);border:1px solid var(--line-soft);border-radius:10px">
+                <div style="font-family:var(--mono);font-size:20px;font-weight:600;color:var(--sun)">2</div>
+                <div style="font-size:10px;color:var(--ink-soft)">분석 대기</div>
+              </div>
+              <div style="flex:1;text-align:center;padding:8px;background:var(--surface);border:1px solid var(--line-soft);border-radius:10px">
+                <div style="font-family:var(--mono);font-size:20px;font-weight:600;color:var(--jade)">182</div>
+                <div style="font-size:10px;color:var(--ink-soft)">금주 매출(만)</div>
+              </div>
+            </div>
+
+            <div class="card tight" style="border-left:3px solid var(--sun)">
+              <div class="card-h"><span class="t">⏳ 대기 분석</span><span class="m">2건</span></div>
+              <div style="display:flex;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid var(--line-soft)">
+                <span style="font-size:12px;font-weight:600;flex:1">김수진 · 42세</span>
+                <span style="font-size:10px;color:var(--ink-faint)">ML 분석 완료</span>
+                <span style="font-size:10px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--sun-soft);color:var(--sun)">검토</span>
+              </div>
+              <div style="display:flex;align-items:center;gap:8px;padding:6px 0;border:0">
+                <span style="font-size:12px;font-weight:600;flex:1">박민준 · 38세</span>
+                <span style="font-size:10px;color:var(--ink-faint)">검진 데이터 확인 완료</span>
+                <span style="font-size:10px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--jade-soft);color:var(--jade)">완료</span>
+              </div>
+            </div>
+
+            <div class="card tight">
+              <div class="card-h"><span class="t">👤 환자 통합 정보</span><span class="m">김수진</span></div>
+              <div style="font-size:11px;line-height:1.8">
+                <div style="display:flex;justify-content:space-between"><span style="color:var(--ink-soft)">보유 질환</span><span>없음 <small style="color:var(--jade)">✅ 공단 확인</small></span></div>
+                <div style="display:flex;justify-content:space-between"><span style="color:var(--ink-soft)">복용 약물</span><span>비타민C 1000mg</span></div>
+                <div style="display:flex;justify-content:space-between"><span style="color:var(--ink-soft)">알레르기</span><span>유당 불내증</span></div>
+                <div style="display:flex;justify-content:space-between"><span style="color:var(--ink-soft)">기존 영양제</span><span>비타민C · 유산균</span></div>
+              </div>
+            </div>
+
+            <div style="background:var(--surface-2);border:1px solid var(--line-soft);border-radius:12px;padding:10px">
+              <div style="font-size:11px;font-weight:700;color:var(--brand);margin-bottom:6px">🧠 AI 분석 결과 요약</div>
+              <div style="display:flex;justify-content:space-between;font-size:11px;margin-bottom:4px">
+                <span>ML 종합 점수</span><span style="font-weight:600;color:var(--sun)">64 / 100</span>
+              </div>
+              <div style="font-size:10.5px;color:var(--ink-soft);line-height:1.7">
+                <div>· <b>비타민 D</b> — SHAP 영향도 23.4% (최우선)</div>
+                <div>· <b>마그네슘</b> — SHAP 영향도 15.7%</div>
+                <div>· <b>오메가-3</b> — 중성지방 변화 도움</div>
+                <div style="margin-top:4px;padding:4px 6px;background:var(--sun-soft);border-radius:6px;font-size:10px;color:var(--sun)">
+                  ⚠️ 유당 불내증 · 마그네슘 제품 중 무유당 선택 필요
+                </div>
+              </div>
+            </div>
+
+            <div class="card tight" style="background:var(--surface-2)">
+              <div class="card-h"><span class="t">🤖 AI 추천안 vs 💊 약사 수정안</span></div>
+              <div style="display:flex;gap:8px;font-size:10.5px">
+                <div style="flex:1;padding:8px;background:var(--surface);border-radius:8px;border:1px solid var(--line-soft)">
+                  <div style="font-weight:700;color:var(--ink-soft);margin-bottom:4px">AI 제안</div>
+                  <div>비타민D 2000IU</div>
+                  <div>1일 1정 · 3개월</div>
+                </div>
+                <div style="flex:1;padding:8px;background:var(--surface);border-radius:8px;border:1px solid var(--jade)">
+                  <div style="font-weight:700;color:var(--brand);margin-bottom:4px">약사 수정</div>
+                  <div style="font-weight:600;color:var(--brand)">비타민D 1000IU</div>
+                  <div>1일 1정 · 3개월</div>
+                </div>
+              </div>
+              <div style="font-size:10px;color:var(--ink-faint);margin-top:6px;padding:6px 8px;background:var(--sun-soft);border-radius:6px">
+                ✏️ 수정 사유: 현재 종합비타민에 비타민D가 포함되어 있어 초기 용량을 낮춤
+              </div>
+            </div>
+
+            <div style="background:var(--surface);border:1px solid var(--line-soft);border-radius:10px;padding:8px 10px;font-size:10px;color:var(--ink-soft)">
+              <div style="font-weight:600;margin-bottom:4px">🔒 Safety Gate</div>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px">
+                <span>✅ DUR 충돌 없음</span>
+                <span>✅ 알레르기 주의 없음</span>
+                <span>✅ 상한 섭취량 초과 없음</span>
+                <span style="color:var(--sun)">⚠️ 복용 중 성분 중복 있음</span>
+              </div>
+            </div>
+
+            <div style="display:flex;gap:6px;margin:6px 0">
+              <button style="flex:1;border:0;border-radius:8px;padding:9px;font-family:var(--sans);font-size:11px;font-weight:700;background:var(--jade);color:#fff;cursor:pointer">✅ 승인</button>
+              <button style="flex:1;border:0;border-radius:8px;padding:9px;font-family:var(--sans);font-size:11px;font-weight:700;background:var(--sun-soft);color:var(--sun);cursor:pointer">✏️ 수정</button>
+              <button style="flex:1;border:0;border-radius:8px;padding:9px;font-family:var(--sans);font-size:11px;font-weight:700;background:var(--clay-soft);color:var(--clay);cursor:pointer">❌ 반려</button>
+            </div>
+
+            <div style="border:1px solid var(--line-soft);border-radius:10px;padding:8px 10px;font-size:11px;color:var(--ink-faint);background:var(--surface);min-height:36px">
+              약사 코멘트: 비타민D 1000IU로 시작, 3개월 후 재측정 권장
+            </div>
+          </div>
+          <nav class="nav">
+            <a href="#" class="on"><svg viewBox="0 0 24 24" fill="none"><path d="M3 10l9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>대시</a>
+            <a href="#"><svg viewBox="0 0 24 24" fill="none"><path d="M4 19V5M4 19h16M8 15v-4M12 15V8M16 15v-6"/></svg>분석</a>
+            <a href="#"><svg viewBox="0 0 24 24" fill="none"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>고객</a>
+            <a href="#"><svg viewBox="0 0 24 24" fill="none"><path d="M4 19V5M4 19h16M8 15v-4M12 15V8M16 15v-6"/></svg>통계</a>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ========== 11 생활 모니터링 ========== -->
+    <section class="cell">
+      <div class="eyebrow"><span class="no">11</span><span class="lbl">생활 모니터링</span><span class="sub">지속 추적 보정</span></div>
+      <div class="phone">
+        <div class="screen">
+          <div class="statusbar"><span>9:41</span><span class="dots"><i></i><i></i><i></i><span class="bat"></span></span></div>
+          <div class="view sr-scroll">
+            <div class="apptop">
+              <div><div class="hi">생활 모니터링</div><div class="nm">수면 · 활동 · 복용을 지속 추적합니다</div></div>
+              <span class="badge user">사용자</span>
+            </div>
+
+            <div class="card brand" style="padding:12px 14px">
+              <div style="font-size:11px;opacity:0.85;margin-bottom:6px">오늘의 생활 신호</div>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px">
+                <div style="background:rgba(255,255,255,0.10);border-radius:8px;padding:8px;text-align:center">
+                  <div style="font-size:9px;opacity:0.7">평균 수면</div>
+                  <div style="font-family:var(--mono);font-size:17px;font-weight:600">5.8<small style="font-size:11px;font-weight:400">h</small></div>
+                  <div style="font-size:8px;opacity:0.6">최근 14일 · 규칙성 낮음</div>
+                </div>
+                <div style="background:rgba(255,255,255,0.10);border-radius:8px;padding:8px;text-align:center">
+                  <div style="font-size:9px;opacity:0.7">걸음 수</div>
+                  <div style="font-family:var(--mono);font-size:17px;font-weight:600">-28<small style="font-size:11px;font-weight:400">%</small></div>
+                  <div style="font-size:8px;opacity:0.6">전월 대비 · 주 1회 운동</div>
+                </div>
+                <div style="background:rgba(255,255,255,0.10);border-radius:8px;padding:8px;text-align:center">
+                  <div style="font-size:9px;opacity:0.7">HRV</div>
+                  <div style="font-family:var(--mono);font-size:17px;font-weight:600;color:var(--clay-soft)">↓</div>
+                  <div style="font-size:8px;opacity:0.6">최근 2주 하락세</div>
+                </div>
+                <div style="background:rgba(255,255,255,0.10);border-radius:8px;padding:8px;text-align:center">
+                  <div style="font-size:9px;opacity:0.7">안정시 심박수</div>
+                  <div style="font-family:var(--mono);font-size:17px;font-weight:600;color:var(--sun-soft)">↑</div>
+                  <div style="font-size:8px;opacity:0.6">소폭 상승</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card tight">
+              <div class="card-h"><span class="t">💊 이번 주 복용 기록</span><span class="m" style="font-family:var(--mono);font-weight:600;color:var(--sun)">71%</span></div>
+              <div style="font-size:11px;line-height:1.9">
+                <div style="display:flex;align-items:center;gap:6px">
+                  <span style="font-size:10px;font-weight:600;min-width:60px">비타민 D</span>
+                  <div style="flex:1;height:6px;border-radius:3px;background:var(--line)"><div style="height:100%;width:86%;border-radius:3px;background:var(--jade)"></div></div>
+                  <span style="font-family:var(--mono);font-size:10px;color:var(--ink-soft)">6/7</span>
+                </div>
+                <div style="display:flex;align-items:center;gap:6px">
+                  <span style="font-size:10px;font-weight:600;min-width:60px">오메가-3</span>
+                  <div style="flex:1;height:6px;border-radius:3px;background:var(--line)"><div style="height:100%;width:57%;border-radius:3px;background:var(--sun)"></div></div>
+                  <span style="font-family:var(--mono);font-size:10px;color:var(--ink-soft)">4/7</span>
+                </div>
+                <div style="display:flex;align-items:center;gap:6px;margin-bottom:6px">
+                  <span style="font-size:10px;font-weight:600;min-width:60px">마그네슘</span>
+                  <div style="flex:1;height:6px;border-radius:3px;background:var(--line)"><div style="height:100%;width:71%;border-radius:3px;background:var(--sun)"></div></div>
+                  <span style="font-family:var(--mono);font-size:10px;color:var(--ink-soft)">5/7</span>
+                </div>
+              </div>
+              <div style="font-size:10px;color:var(--ink-faint);padding:6px 8px;background:var(--surface-2);border-radius:8px">
+                ⏰ 오메가-3 3일 누락 · 복용 알림 재설정 권장<br>
+                복용률은 다음 추천 조정과 약사 검토 시 참고됩니다.
+              </div>
+            </div>
+
+            <div class="card tight">
+              <div class="card-h"><span class="t">📝 사용자 피드백</span><span class="m">이번주</span></div>
+              <div style="display:flex;gap:8px;font-size:11px">
+                <div style="flex:1;text-align:center;padding:6px;background:var(--surface-2);border-radius:8px">
+                  <div style="font-weight:600">피로감</div>
+                  <div style="font-family:var(--mono);font-size:16px;color:var(--sun)">7</div>
+                  <div style="font-size:9px;color:var(--ink-faint)">/10</div>
+                </div>
+                <div style="flex:1;text-align:center;padding:6px;background:var(--surface-2);border-radius:8px">
+                  <div style="font-weight:600">속 불편</div>
+                  <div style="font-family:var(--mono);font-size:16px;color:var(--clay)">2</div>
+                  <div style="font-size:9px;color:var(--ink-faint)">회</div>
+                </div>
+                <div style="flex:1;text-align:center;padding:6px;background:var(--surface-2);border-radius:8px">
+                  <div style="font-weight:600">수면 만족</div>
+                  <div style="font-family:var(--mono);font-size:16px;color:var(--sun)">낮음</div>
+                  <div style="font-size:9px;color:var(--ink-faint)">2주</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card tight" style="background:var(--jade-soft);border:1px solid var(--jade)">
+              <div class="card-h"><span class="t" style="color:var(--brand)">🔄 추천 점수 반영</span></div>
+              <div style="font-size:10.5px;color:var(--ink-soft);line-height:1.8">
+                <div>· 수면 부족 → 생활 모니터링 보정 <b style="color:var(--brand)">M +3</b></div>
+                <div>· 활동량 저하 → 생활관리 알림 생성</div>
+                <div>· 복용률 낮음 → 정기배송 변경 전 복용 습관 확인</div>
+                <div>· 불편감 입력 → <b style="color:var(--clay)">약사 검토 Flag</b> 생성</div>
+              </div>
+            </div>
+
+            <div style="font-size:10.5px;color:var(--ink-faint);padding:8px;text-align:center;font-weight:500">
+              생활 변화가 감지되면 추천 점수와 정기배송 구성을 자동 보정합니다.
+            </div>
+
+            <button class="cta ghost">생활 데이터 연동 설정</button>
+          </div>
+          <nav class="nav">
+            <a href="#"><svg viewBox="0 0 24 24" fill="none"><path d="M3 10l9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>홈</a>
+            <a href="#" class="on"><svg viewBox="0 0 24 24" fill="none"><path d="M4 19V5M4 19h16M8 15v-4M12 15V8M16 15v-6"/></svg>분석</a>
+            <a href="#"><svg viewBox="0 0 24 24" fill="none"><path d="M10.5 3.5l10 10a5 5 0 0 1-7 7l-10-10a5 5 0 0 1 7-7zM7 7l10 10"/></svg>추천</a>
+            <a href="#"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>기록</a>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+
   </main>
 
-  <p class="foot"><b>Nutri.Me</b> · 발표용 정적 목업입니다. 표시 수치·이름은 예시이며 실제 데이터가 아닙니다.<br>본 목업은 검진 OCR · 웨어러블 연동 · 약사 검토 · 낭비 리포트 · 재측정 루프 등 핵심 기능을 시각화합니다.<br>건강기능식품 규제 준수 (질병 치료·예방 효능 표현 금지).</p>
+  <p class="foot"><b>Nutri.Me</b> · 발표용 정적 목업입니다. 표시 수치·이름은 예시이며 실제 데이터가 아닙니다.<br>본 목업은 건강보험 검진 연동 · 생활 모니터링 · 약사 검토 · 낭비 리포트 · 재측정 루프 등 핵심 기능을 시각화합니다.<br>건강기능식품 규제 준수 (질병 치료·예방 효능 표현 금지).</p>
 
 </div>
 </body>
